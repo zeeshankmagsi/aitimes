@@ -5,7 +5,9 @@ name: News Watch — AITimes
 # fetcher rebuilds the front page and this workflow publishes it —
 # no waiting for a fixed morning edition. If nothing new has arrived,
 # the run ends quietly without a commit, so the site only ever changes
-# when there is genuinely new news.
+# when there is genuinely new news. The same run rotates the featured
+# article daily and regenerates sitemap.xml + robots.txt, keeping the
+# site's SEO in step with every edition.
 on:
   schedule:
     - cron: "0 * * * *" # top of every hour, UTC (GitHub Actions uses UTC)
@@ -42,7 +44,7 @@ jobs:
         run: |
           git config user.name "AITimes Auto-Update"
           git config user.email "actions@github.com"
-          git add index.html news.json
+          git add index.html news.json articles.json sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "No new stories this hour — site unchanged."
           else
