@@ -209,6 +209,42 @@
   .btn.ghost{background:none;color:var(--ink);border:1px solid var(--rule-dark)}
   .btn.ghost:hover{background:var(--chip);filter:none}
 
+  /* ---------- auto-update center ---------- */
+  .auto-band{margin:36px 0 6px;border:1px solid var(--rule-dark);border-radius:4px;background:var(--paper-2);padding:26px 24px}
+  .auto-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--rule-dark);padding-bottom:10px;margin-bottom:18px}
+  .auto-head h2{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem;font-weight:800;margin:0}
+  .auto-head .note{color:var(--ink-2);font-size:.9rem}
+  .auto-head .note b{color:var(--ink)}
+  .auto-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+  @media (max-width:1000px){.auto-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.auto-grid{grid-template-columns:1fr}.auto-band{padding:20px 16px}}
+  .auto-card{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:16px 18px;box-shadow:var(--shadow)}
+  .auto-card h3{font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 12px}
+  .status-line{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.02rem;margin:0 0 10px}
+  .status-dot{width:11px;height:11px;border-radius:50%;background:#1e7d32;flex:none;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .auto-card dl{margin:0;font-size:.9rem}
+  .auto-card dl div{display:flex;gap:10px;padding:6px 0;border-top:1px solid var(--rule)}
+  .auto-card dt{color:var(--ink-3);flex:none;width:92px}
+  .auto-card dd{margin:0;color:var(--ink);font-weight:600}
+  .countdown{font-variant-numeric:tabular-nums}
+  .auto-card ol{margin:0;padding-left:20px;font-size:.93rem;color:var(--ink-2)}
+  .auto-card ol li{margin-bottom:9px}
+  .auto-card ol li b{color:var(--ink)}
+  .auto-card code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82em;background:var(--chip);border-radius:3px;padding:1px 5px;word-break:break-all}
+  .dl-row{display:flex;flex-direction:column;gap:9px}
+  .dl-btn{
+    display:inline-flex;align-items:center;gap:8px;background:none;color:var(--ink);border:1px solid var(--rule-dark);
+    border-radius:4px;font:inherit;font-weight:700;font-size:.9rem;padding:10px 14px;cursor:pointer;
+    min-height:2.75rem;text-decoration:none;
+  }
+  .dl-btn:hover{background:var(--chip)}
+  .dl-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .dl-btn.primary:hover{filter:brightness(1.1);background:var(--accent)}
+  .dl-btn svg{width:15px;height:15px;flex:none}
+  .auto-fine{margin:16px 0 0;font-size:.83rem;color:var(--ink-3)}
+  .snap .live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#1e7d32;margin-right:5px;vertical-align:1px}
+
   /* ---------- sources / newsletter ---------- */
   .two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0 6px}
   @media (max-width:820px){.two-col{grid-template-columns:1fr}}
@@ -274,7 +310,7 @@
   }
   #toTop.show{display:inline-flex}
   #toTop svg{width:18px;height:18px}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.status-dot{animation:none}}
 </style>
 </head>
 <body>
@@ -287,7 +323,7 @@
       <span class="date">Friday, December 11, 2026</span>
       <span>Global Edition</span>
       <span class="spacer"></span>
-      <span class="snap">Edition compiled Thu Dec 10, 2026 · 7:33 PM UTC</span>
+      <span class="snap"><span class="live-dot" style="background:#b26a00" aria-hidden="true"></span>Auto-update kit ready · Hourly checks · Setup required — files below</span>
       <button class="icon-btn" id="searchToggle" aria-expanded="false" aria-controls="searchRow">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
         Search
@@ -315,6 +351,7 @@
       <button class="nav-btn" data-nav="Security" aria-current="false">Security</button>
       <button class="nav-btn" data-nav="guide" aria-current="false">Guides</button>
       <button class="nav-btn" data-nav="saved" aria-current="false">Saved<span class="count" id="savedCount" hidden>0</span></button>
+      <button class="nav-btn" id="autoNavBtn" aria-current="false">Auto-Update</button>
     </div>
   </nav>
 
@@ -415,6 +452,57 @@
       </div>
     </div>
 
+    <!-- Auto-update center -->
+    <section class="auto-band" id="autoUpdateBlock" aria-label="Auto-update center">
+      <div class="auto-head">
+        <h2>Auto-Update Center</h2>
+        <span class="note">Not switched on yet — install the two files below in the repo and, from then on, the workflow checks every verified source <b>every hour</b>: the moment an important story breaks, the site updates. No waiting for a morning edition.</span>
+      </div>
+      <div class="auto-grid">
+        <div class="auto-card">
+          <h3>Workflow status</h3>
+          <p class="status-line"><span class="status-dot" style="background:#b26a00" aria-hidden="true"></span>Not yet switched on — setup required</p>
+          <dl>
+            <div><dt>Checks</dt><dd>Every hour, 24/7 — once installed</dd></div>
+            <div><dt>Next slot</dt><dd class="countdown" id="nextCheck">—</dd></div>
+            <div><dt>Publishes</dt><dd>Only when new stories arrive</dd></div>
+            <div><dt>Sources</dt><dd>10 verified RSS feeds</dd></div>
+            <div><dt>This edition</dt><dd>Thu Dec 10, 2026 · 7:33 PM UTC</dd></div>
+          </dl>
+        </div>
+        <div class="auto-card">
+          <h3>How it works</h3>
+          <ol>
+            <li><b>Every hour</b>, GitHub Actions wakes up on its own — no computer or phone needs to stay on.</li>
+            <li>It runs <code>fetch_news.py</code>, which reads the fresh feeds from BBC, Guardian, Verge, Ars Technica, WIRED, MIT Tech Review, OpenAI, Google AI, DeepMind &amp; NVIDIA.</li>
+            <li><b>New story found?</b> The front page is rebuilt and published within minutes. <b>Nothing new?</b> The run ends quietly — the site is never touched without real news.</li>
+          </ol>
+        </div>
+        <div class="auto-card">
+          <h3>Workflow files</h3>
+          <div class="dl-row">
+            <a class="dl-btn primary" href="data:application/octet-stream;base64,bmFtZTogTmV3cyBXYXRjaCDigJQgQUlUaW1lcwoKIyBBSVRpbWVzIGF1dG8tdXBkYXRlOiBjaGVja3MgZm9yIG5ldyBzdG9yaWVzIEVWRVJZIEhPVVIsIGFyb3VuZCB0aGUgY2xvY2suCiMgQXMgc29vbiBhcyBhIG5ldyBpbXBvcnRhbnQgc3RvcnkgYXBwZWFycyBpbiBhbnkgdmVyaWZpZWQgZmVlZCwgdGhlCiMgZmV0Y2hlciByZWJ1aWxkcyB0aGUgZnJvbnQgcGFnZSBhbmQgdGhpcyB3b3JrZmxvdyBwdWJsaXNoZXMgaXQg4oCUCiMgbm8gd2FpdGluZyBmb3IgYSBmaXhlZCBtb3JuaW5nIGVkaXRpb24uIElmIG5vdGhpbmcgbmV3IGhhcyBhcnJpdmVkLAojIHRoZSBydW4gZW5kcyBxdWlldGx5IHdpdGhvdXQgYSBjb21taXQsIHNvIHRoZSBzaXRlIG9ubHkgZXZlciBjaGFuZ2VzCiMgd2hlbiB0aGVyZSBpcyBnZW51aW5lbHkgbmV3IG5ld3MuCm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiMCAqICogKiAqIiAjIHRvcCBvZiBldmVyeSBob3VyLCBVVEMgKEdpdEh1YiBBY3Rpb25zIHVzZXMgVVRDKQogIHdvcmtmbG93X2Rpc3BhdGNoOiAjIG1hbnVhbCBydW4gZnJvbSB0aGUgQWN0aW9ucyB0YWIsIGlmIGV2ZXIgbmVlZGVkCgpwZXJtaXNzaW9uczoKICBjb250ZW50czogd3JpdGUgIyB0aGUgam9iIGNvbW1pdHMgdGhlIHJlZnJlc2hlZCBpbmRleC5odG1sIGJhY2sgdG8gdGhlIHJlcG8KCmNvbmN1cnJlbmN5OgogIGdyb3VwOiBhaXRpbWVzLW5ld3Mtd2F0Y2gKICBjYW5jZWwtaW4tcHJvZ3Jlc3M6IGZhbHNlICMgbmV2ZXIgbGV0IHR3byBjaGVja3Mgb3ZlcmxhcAoKam9iczoKICBjaGVjay1uZXdzOgogICAgbmFtZTogQ2hlY2sgdmVyaWZpZWQgZmVlZHMgYW5kIHB1Ymxpc2ggYW55IG5ldyBzdG9yaWVzCiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDEwCiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVjayBvdXQgdGhlIHNpdGUKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CgogICAgICAtIG5hbWU6IFNldCB1cCBQeXRob24KICAgICAgICB1c2VzOiBhY3Rpb25zL3NldHVwLXB5dGhvbkB2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBweXRob24tdmVyc2lvbjogIjMuMTIiCgogICAgICAtIG5hbWU6IEluc3RhbGwgdGhlIGZlZWQgcmVhZGVyCiAgICAgICAgcnVuOiBwaXAgaW5zdGFsbCBmZWVkcGFyc2VyCgogICAgICAtIG5hbWU6IEZldGNoIHRoZSBsYXRlc3Qgc3RvcmllcyBmcm9tIHRoZSB2ZXJpZmllZCBzb3VyY2VzCiAgICAgICAgcnVuOiBweXRob24gZmV0Y2hfbmV3cy5weQoKICAgICAgLSBuYW1lOiBQdWJsaXNoIChvbmx5IGlmIG5ldyBzdG9yaWVzIGFjdHVhbGx5IGFycml2ZWQpCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIubmFtZSAiQUlUaW1lcyBBdXRvLVVwZGF0ZSIKICAgICAgICAgIGdpdCBjb25maWcgdXNlci5lbWFpbCAiYWN0aW9uc0BnaXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBpbmRleC5odG1sIG5ld3MuanNvbgogICAgICAgICAgaWYgZ2l0IGRpZmYgLS1jYWNoZWQgLS1xdWlldDsgdGhlbgogICAgICAgICAgICBlY2hvICJObyBuZXcgc3RvcmllcyB0aGlzIGhvdXIg4oCUIHNpdGUgdW5jaGFuZ2VkLiIKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgZ2l0IGNvbW1pdCAtbSAiTmV3cyB1cGRhdGUg4oCUICQoZGF0ZSAtdSArJyVZLSVtLSVkICVIOiVNIFVUQycpIgogICAgICAgICAgICBnaXQgcHVzaAogICAgICAgICAgICBlY2hvICJOZXcgc3RvcmllcyBwdWJsaXNoZWQuIEdpdEh1YiBQYWdlcyB3aWxsIHJlZGVwbG95IGF1dG9tYXRpY2FsbHkuIgogICAgICAgICAgZmkK" download="update-news.yml">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+              Workflow — update-news.yml
+            </a>
+            <a class="dl-btn" href="data:application/octet-stream;base64,IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKQUlUaW1lcyBob3VybHkgbmV3cyB3YXRjaGVyLgoKUnVucyBldmVyeSBob3VyIGZyb20gR2l0SHViIEFjdGlvbnMgKC5naXRodWIvd29ya2Zsb3dzL3VwZGF0ZS1uZXdzLnltbCkuCkVhY2ggcnVuIHJlYWRzIHRoZSBSU1MgZmVlZHMgb2YgQUlUaW1lcycgdmVyaWZpZWQgc291cmNlczsgd2hlbiBuZXcKc3RvcmllcyBoYXZlIGFycml2ZWQgaXQgcmVidWlsZHMgdGhlIFNUT1JJRVMgbGlzdCBpbnNpZGUgaW5kZXguaHRtbCwKcmVmcmVzaGVzIHRoZSBlZGl0aW9uIHRpbWVzdGFtcHMsIGFuZCBhcmNoaXZlcyB0aGUgZWRpdGlvbiB0bwpuZXdzLmpzb24uIFRoZSB3b3JrZmxvdyBjb21taXRzIG9ubHkgd2hlbiBzb21ldGhpbmcgYWN0dWFsbHkgY2hhbmdlZCwKc28gdGhlIHNpdGUgdXBkYXRlcyB0aGUgbW9tZW50IGltcG9ydGFudCBuZXdzIGFwcGVhcnMg4oCUIGFuZCBzdGF5cwp1bnRvdWNoZWQgaW4gcXVpZXQgaG91cnMuCgpPbmx5IHRoZSBQeXRob24gc3RhbmRhcmQgbGlicmFyeSBwbHVzIGBmZWVkcGFyc2VyYCBhcmUgdXNlZAoodGhlIHdvcmtmbG93IGluc3RhbGxzIGZlZWRwYXJzZXIgYmVmb3JlIHJ1bm5pbmcgdGhpcyBzY3JpcHQpLgoiIiIKCmltcG9ydCBodG1sCmltcG9ydCBqc29uCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lem9uZQoKdHJ5OgogICAgaW1wb3J0IGZlZWRwYXJzZXIKZXhjZXB0IEltcG9ydEVycm9yOgogICAgc3lzLmV4aXQoImZlZWRwYXJzZXIgaXMgbm90IGluc3RhbGxlZCDigJQgcnVuOiBwaXAgaW5zdGFsbCBmZWVkcGFyc2VyIikKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBmZWVkcwojIEV2ZXJ5IHNvdXJjZSBpcyBhbiBlc3RhYmxpc2hlZCBuZXdzcm9vbSBvciBhbiBvZmZpY2lhbCBjb21wYW55IGxhYi4KRkVFRFMgPSBbCiAgICAoIkJCQyBOZXdzIiwgICAgICAgICAgICAgICAiaHR0cHM6Ly9mZWVkcy5iYmNpLmNvLnVrL25ld3MvdGVjaG5vbG9neS9yc3MueG1sIiksCiAgICAoIlRoZSBHdWFyZGlhbiIsICAgICAgICAgICAiaHR0cHM6Ly93d3cudGhlZ3VhcmRpYW4uY29tL3RlY2hub2xvZ3kvcnNzIiksCiAgICAoIlRoZSBWZXJnZSIsICAgICAgICAgICAgICAiaHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3Jzcy9pbmRleC54bWwiKSwKICAgICgiQXJzIFRlY2huaWNhIiwgICAgICAgICAgICJodHRwczovL2ZlZWRzLmFyc3RlY2huaWNhLmNvbS9hcnN0ZWNobmljYS9pbmRleCIpLAogICAgKCJXSVJFRCIsICAgICAgICAgICAgICAgICAgImh0dHBzOi8vd3d3LndpcmVkLmNvbS9mZWVkL3JzcyIpLAogICAgKCJNSVQgVGVjaG5vbG9neSBSZXZpZXciLCAgImh0dHBzOi8vd3d3LnRlY2hub2xvZ3lyZXZpZXcuY29tL2ZlZWQvIiksCiAgICAoIk9wZW5BSSIsICAgICAgICAgICAgICAgICAiaHR0cHM6Ly9vcGVuYWkuY29tL25ld3MvcnNzLnhtbCIpLAogICAgKCJHb29nbGUgQUkgQmxvZyIsICAgICAgICAgImh0dHBzOi8vYmxvZy5nb29nbGUvdGVjaG5vbG9neS9haS9yc3MvIiksCiAgICAoIkdvb2dsZSBEZWVwTWluZCIsICAgICAgICAiaHR0cHM6Ly9kZWVwbWluZC5nb29nbGUvYmxvZy9yc3MueG1sIiksCiAgICAoIk5WSURJQSBCbG9nIiwgICAgICAgICAgICAiaHR0cHM6Ly9ibG9ncy5udmlkaWEuY29tL2ZlZWQvIiksCl0KCk1BWF9TVE9SSUVTID0gMTYgICAgICAjIHN0b3JpZXMgc2hvd24gaW4gdGhlIFRvcCBTdG9yaWVzIGdyaWQKU1VNTUFSWV9DSEFSUyA9IDI0MCAgICMga2VlcCBzdW1tYXJpZXMgdG8gb25lIHByb2Zlc3Npb25hbCBsZW5ndGgKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBoZWxwZXJzCkFJX1dPUkRTID0gKCJhaSIsICJhcnRpZmljaWFsIGludGVsbGlnZW5jZSIsICJjaGF0Z3B0IiwgImdwdCIsICJnZW1pbmkiLAogICAgICAgICAgICAiY2xhdWRlIiwgImxsbSIsICJtYWNoaW5lIGxlYXJuaW5nIiwgIm5ldXJhbCIsICJvcGVuYWkiLAogICAgICAgICAgICAiYW50aHJvcGljIiwgImRlZXBtaW5kIiwgIm1vZGVsIiwgInJvYm90IiwgImFnZW50IikKU0NJX1dPUkRTID0gKCJzY2llbmNlIiwgInNwYWNlIiwgIm5hc2EiLCAiY2xpbWF0ZSIsICJlbmVyZ3kiLCAicXVhbnR1bSIsCiAgICAgICAgICAgICAicHJvdGVpbiIsICJyZXNlYXJjaGVycyIsICJzdHVkeSIsICJwbGFuZXQiLCAic29sYXIiKQpTRUNfV09SRFMgPSAoImhhY2siLCAiYnJlYWNoIiwgImN5YmVyIiwgInNjYW0iLCAibWFsd2FyZSIsICJyYW5zb213YXJlIiwKICAgICAgICAgICAgICJwaGlzaGluZyIsICJwYXNzd29yZCIsICJkYXRhIHN0b2xlbiIsICJ2dWxuZXJhYmlsaXR5IikKCgpkZWYgY2F0ZWdvcmlzZSh0aXRsZSwgc3VtbWFyeSk6CiAgICB0ZXh0ID0gKHRpdGxlICsgIiAiICsgc3VtbWFyeSkubG93ZXIoKQogICAgaWYgYW55KHcgaW4gdGV4dCBmb3IgdyBpbiBTRUNfV09SRFMpOgogICAgICAgIHJldHVybiAiU2VjdXJpdHkiCiAgICBpZiBhbnkodyBpbiB0ZXh0IGZvciB3IGluIEFJX1dPUkRTKToKICAgICAgICByZXR1cm4gIkFJIgogICAgaWYgYW55KHcgaW4gdGV4dCBmb3IgdyBpbiBTQ0lfV09SRFMpOgogICAgICAgIHJldHVybiAiU2NpZW5jZSIKICAgIHJldHVybiAiVGVjaCIKCgpkZWYgY2xlYW5fdGV4dChyYXcpOgogICAgdGV4dCA9IHJlLnN1YihyIjxbXj5dKz4iLCAiICIsIHJhdyBvciAiIikKICAgIHRleHQgPSBodG1sLnVuZXNjYXBlKHRleHQpCiAgICByZXR1cm4gcmUuc3ViKHIiXHMrIiwgIiAiLCB0ZXh0KS5zdHJpcCgpCgoKZGVmIGVudHJ5X2ltYWdlKGVudHJ5KToKICAgICIiIkJlc3QgaW1hZ2UgVVJMIGZvciBhIGZlZWQgZW50cnksIG9yICcnIHdoZW4gdGhlIGZlZWQgaGFzIG5vbmUuIiIiCiAgICBmb3IgbWVkaWEgaW4gZW50cnkuZ2V0KCJtZWRpYV9jb250ZW50IiwgW10pIG9yIFtdOgogICAgICAgIGlmIG1lZGlhLmdldCgidXJsIik6CiAgICAgICAgICAgIHJldHVybiBtZWRpYVsidXJsIl0KICAgIGZvciBsaW5rIGluIGVudHJ5LmdldCgibGlua3MiLCBbXSkgb3IgW106CiAgICAgICAgaWYgbGluay5nZXQoInJlbCIpID09ICJlbmNsb3N1cmUiIGFuZCAiaW1hZ2UiIGluIChsaW5rLmdldCgidHlwZSIpIG9yICIiKToKICAgICAgICAgICAgcmV0dXJuIGxpbmsuZ2V0KCJocmVmIiwgIiIpCiAgICBtYXRjaCA9IHJlLnNlYXJjaChyJzxpbWdbXj5dK3NyYz0iKFteIl0rKSInLCBlbnRyeS5nZXQoInN1bW1hcnkiLCAiIikgb3IgIiIpCiAgICByZXR1cm4gbWF0Y2guZ3JvdXAoMSkgaWYgbWF0Y2ggZWxzZSAiIgoKCmRlZiBlbnRyeV9kYXRlKGVudHJ5KToKICAgIHBhcnNlZCA9IGVudHJ5LmdldCgicHVibGlzaGVkX3BhcnNlZCIpIG9yIGVudHJ5LmdldCgidXBkYXRlZF9wYXJzZWQiKQogICAgaWYgbm90IHBhcnNlZDoKICAgICAgICByZXR1cm4gTm9uZQogICAgcmV0dXJuIGRhdGV0aW1lKCpwYXJzZWRbOjZdLCB0emluZm89dGltZXpvbmUudXRjKQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGZldGNoCmRlZiBmZXRjaF9zdG9yaWVzKCk6CiAgICBzdG9yaWVzLCBzZWVuID0gW10sIHNldCgpCiAgICBmb3Igc291cmNlLCB1cmwgaW4gRkVFRFM6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBmZWVkID0gZmVlZHBhcnNlci5wYXJzZSh1cmwpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6ICAjIG9uZSBkZWFkIGZlZWQgbXVzdCBub3Qgc3RvcCB0aGUgZWRpdGlvbgogICAgICAgICAgICBwcmludChmIldBUk5JTkc6IGNvdWxkIG5vdCByZWFkIHtzb3VyY2V9OiB7ZXhjfSIpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZm9yIGVudHJ5IGluIGZlZWQuZW50cmllczoKICAgICAgICAgICAgbGluayA9IGVudHJ5LmdldCgibGluayIsICIiKQogICAgICAgICAgICBpZiBub3QgbGluayBvciBsaW5rIGluIHNlZW46CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBzZWVuLmFkZChsaW5rKQogICAgICAgICAgICB0aXRsZSA9IGNsZWFuX3RleHQoZW50cnkuZ2V0KCJ0aXRsZSIsICIiKSkKICAgICAgICAgICAgc3VtbWFyeSA9IGNsZWFuX3RleHQoZW50cnkuZ2V0KCJzdW1tYXJ5IiwgIiIpKVs6U1VNTUFSWV9DSEFSU10ucnN0cmlwKCkKICAgICAgICAgICAgaWYgc3VtbWFyeSBhbmQgbm90IHN1bW1hcnkuZW5kc3dpdGgoKCIuIiwgIiEiLCAiPyIpKToKICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBzdW1tYXJ5LnJzcGxpdCgiICIsIDEpWzBdICsgIuKApiIKICAgICAgICAgICAgd2hlbiA9IGVudHJ5X2RhdGUoZW50cnkpCiAgICAgICAgICAgIGlmIG5vdCB0aXRsZSBvciB3aGVuIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBzdG9yaWVzLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAic3JjIjogc291cmNlLAogICAgICAgICAgICAgICAgInRpdGxlIjogdGl0bGUsCiAgICAgICAgICAgICAgICAic3VtIjogc3VtbWFyeSwKICAgICAgICAgICAgICAgICJsaW5rIjogbGluaywKICAgICAgICAgICAgICAgICJpbWciOiBlbnRyeV9pbWFnZShlbnRyeSksCiAgICAgICAgICAgICAgICAiZGF0ZSI6IHdoZW4sCiAgICAgICAgICAgICAgICAiY2F0IjogY2F0ZWdvcmlzZSh0aXRsZSwgc3VtbWFyeSksCiAgICAgICAgICAgIH0pCiAgICBzdG9yaWVzLnNvcnQoa2V5PWxhbWJkYSBzOiBzWyJkYXRlIl0sIHJldmVyc2U9VHJ1ZSkKICAgIHJldHVybiBzdG9yaWVzWzpNQVhfU1RPUklFU10KCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHJlbmRlcgpkZWYganNfc3RvcnkoaW5kZXgsIHN0b3J5KToKICAgIGRlZiBlc2ModmFsdWUpOgogICAgICAgIHJldHVybiAodmFsdWUucmVwbGFjZSgiXFwiLCAiXFxcXCIpLnJlcGxhY2UoJyInLCAnXFwiJykKICAgICAgICAgICAgICAgICAgICAgLnJlcGxhY2UoIlxuIiwgIiAiKSkKICAgIGFsdCA9IGVzYyhzdG9yeVsidGl0bGUiXVs6MTEwXSkKICAgIHJldHVybiAoCiAgICAgICAgJyAgICB7aWQ6InMlZCIsIGNhdDoiJXMiLCBzcmM6IiVzIiwgaW1nOiIlcyIsIGFsdDoiJXMiLFxuJwogICAgICAgICcgICAgIHRpdGxlOiIlcyIsXG4nCiAgICAgICAgJyAgICAgc3VtOiIlcyIsXG4nCiAgICAgICAgJyAgICAgbGluazoiJXMiLCBkYXRlOiIlcyJ9JwogICAgKSAlICgKICAgICAgICBpbmRleCwgc3RvcnlbImNhdCJdLCBlc2Moc3RvcnlbInNyYyJdKSwgZXNjKHN0b3J5WyJpbWciXSksIGFsdCwKICAgICAgICBlc2Moc3RvcnlbInRpdGxlIl0pLCBlc2Moc3RvcnlbInN1bSJdKSwgZXNjKHN0b3J5WyJsaW5rIl0pLAogICAgICAgIHN0b3J5WyJkYXRlIl0uc3RyZnRpbWUoIiVZLSVtLSVkVCVIOiVNOiVTWiIpLAogICAgKQoKCmRlZiBtYWluKCk6CiAgICBzdG9yaWVzID0gZmV0Y2hfc3RvcmllcygpCiAgICBpZiBsZW4oc3RvcmllcykgPCA1OgogICAgICAgIHN5cy5leGl0KGYiT25seSB7bGVuKHN0b3JpZXMpfSBzdG9yaWVzIGZldGNoZWQg4oCUIGtlZXBpbmcgdGhlIGN1cnJlbnQgIgogICAgICAgICAgICAgICAgICJlZGl0aW9uIHJhdGhlciB0aGFuIHB1Ymxpc2hpbmcgYSB0aGluIG9uZS4iKQoKICAgIHdpdGggb3BlbigiaW5kZXguaHRtbCIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGZoOgogICAgICAgIHBhZ2UgPSBmaC5yZWFkKCkKCiAgICBibG9jayA9ICJ2YXIgU1RPUklFUyA9IFtcbiIgKyAiLFxuIi5qb2luKAogICAgICAgIGpzX3N0b3J5KGksIHMpIGZvciBpLCBzIGluIGVudW1lcmF0ZShzdG9yaWVzKSkgKyAiXG4gIF07IgogICAgcGFnZSwgY291bnQgPSByZS5zdWJuKHIidmFyIFNUT1JJRVMgPSBcWy4qP1xuICBcXTsiLCBibG9jaywgcGFnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICBjb3VudD0xLCBmbGFncz1yZS5TKQogICAgaWYgY291bnQgPT0gMDoKICAgICAgICBzeXMuZXhpdCgiQ291bGQgbm90IGZpbmQgdGhlIFNUT1JJRVMgbGlzdCBpbiBpbmRleC5odG1sIOKAlCBhYm9ydGluZy4iKQoKICAgIG5vdyA9IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpCiAgICBzdGFtcF9sb25nID0gbm93LnN0cmZ0aW1lKCIlYSAlYiAlLWQsICVZIMK3ICUtSTolTSAlcCBVVEMiKQogICAgc3RhbXBfZmluZSA9IG5vdy5zdHJmdGltZSgiJWIgJS1kLCAlWSIpCiAgICBwYWdlID0gcmUuc3ViKHIiRWRpdGlvbiBjb21waWxlZCBbXjxdKyIsIGYiRWRpdGlvbiBjb21waWxlZCB7c3RhbXBfbG9uZ30iLCBwYWdlKQogICAgcGFnZSA9IHJlLnN1YihyIlRoaXMgZWRpdGlvbiB3YXMgY29tcGlsZWQgb24gW14uXSsiLAogICAgICAgICAgICAgICAgICBmIlRoaXMgZWRpdGlvbiB3YXMgY29tcGlsZWQgb24ge3N0YW1wX2ZpbmV9IiwgcGFnZSkKCiAgICB3aXRoIG9wZW4oImluZGV4Lmh0bWwiLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGZoOgogICAgICAgIGZoLndyaXRlKHBhZ2UpCgogICAgYXJjaGl2ZSA9IFt7CiAgICAgICAgInNvdXJjZSI6IHNbInNyYyJdLCAiY2F0ZWdvcnkiOiBzWyJjYXQiXSwgInRpdGxlIjogc1sidGl0bGUiXSwKICAgICAgICAic3VtbWFyeSI6IHNbInN1bSJdLCAibGluayI6IHNbImxpbmsiXSwgImltYWdlIjogc1siaW1nIl0sCiAgICAgICAgInB1Ymxpc2hlZCI6IHNbImRhdGUiXS5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVNaIiksCiAgICB9IGZvciBzIGluIHN0b3JpZXNdCiAgICB3aXRoIG9wZW4oIm5ld3MuanNvbiIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAganNvbi5kdW1wKHsiZWRpdGlvbiI6IG5vdy5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVNaIiksCiAgICAgICAgICAgICAgICAgICAic3RvcmllcyI6IGFyY2hpdmV9LCBmaCwgaW5kZW50PTIsIGVuc3VyZV9hc2NpaT1GYWxzZSkKCiAgICBwcmludChmIkVkaXRpb24gcmVidWlsdDoge2xlbihzdG9yaWVzKX0gc3RvcmllcyBmcm9tICIKICAgICAgICAgIGYie2xlbih7c1snc3JjJ10gZm9yIHMgaW4gc3Rvcmllc30pfSBzb3VyY2VzLiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=" download="fetch_news.py">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+              News fetcher — fetch_news.py
+            </a>
+            <button class="dl-btn" id="copyWorkflow" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyWorkflowLabel">Copy the workflow</span>
+            </button>
+            <a class="dl-btn" href="data:application/octet-stream;base64,IyBBSVRpbWVzIOKAlCBzd2l0Y2hpbmcgb24gdGhlIGhvdXJseSBhdXRvLXVwZGF0ZQoKVGhlIHNpdGUgd2F0Y2hlcyBpdHMgc291cmNlcyAqKmV2ZXJ5IGhvdXIsIGFyb3VuZCB0aGUgY2xvY2sqKi4gQXMgc29vbgphcyBhIG5ldyBpbXBvcnRhbnQgc3RvcnkgYXBwZWFycyBpbiBhbnkgdmVyaWZpZWQgZmVlZCwgdGhlIG5leHQgaG91cmx5CmNoZWNrIHBpY2tzIGl0IHVwLCByZWJ1aWxkcyB0aGUgZnJvbnQgcGFnZSBhbmQgcHVibGlzaGVzIGl0IOKAlCB0aGVyZSBpcwpubyBmaXhlZCBtb3JuaW5nIGVkaXRpb24gdG8gd2FpdCBmb3IuIEluIGEgcXVpZXQgaG91ciB3aXRoIG5vIG5ldwpzdG9yaWVzLCBub3RoaW5nIGlzIHB1Ymxpc2hlZCBhbmQgdGhlIHNpdGUgc3RheXMgZXhhY3RseSBhcyBpdCB3YXMuCgpZb3UgbmVlZCB0d28gZmlsZXMgZnJvbSB0aGlzIHBhZ2UgKHVzZSB0aGUgZG93bmxvYWQgYnV0dG9ucyBpbiB0aGUKQXV0by1VcGRhdGUgQ2VudGVyKToKCnwgRmlsZSB5b3UgZG93bmxvYWQgfCBXaGVyZSBpdCBnb2VzIGluIHRoZSBgYWl0aW1lc2AgcmVwbyB8CnwgLS0tIHwgLS0tIHwKfCBgdXBkYXRlLW5ld3MueW1sYCB8IGAuZ2l0aHViL3dvcmtmbG93cy91cGRhdGUtbmV3cy55bWxgIHwKfCBgZmV0Y2hfbmV3cy5weWAgfCByZXBvIHJvb3QsIG5leHQgdG8gYGluZGV4Lmh0bWxgIHwKCiMjIFN0ZXBzCgoxLiBJbiB0aGUgcmVwbywgb3BlbiAqKkFkZCBmaWxlIOKGkiBDcmVhdGUgbmV3IGZpbGUqKiwgbmFtZSBpdAogICBgLmdpdGh1Yi93b3JrZmxvd3MvdXBkYXRlLW5ld3MueW1sYCwgcGFzdGUgdGhlIGRvd25sb2FkZWQgd29ya2Zsb3cKICAgZmlsZSdzIGNvbnRlbnRzLCBhbmQgY29tbWl0LgoyLiBBZ2FpbiAqKkFkZCBmaWxlIOKGkiBVcGxvYWQgZmlsZXMqKiwgdXBsb2FkIGBmZXRjaF9uZXdzLnB5YCwgYW5kIGNvbW1pdC4KMy4gT3BlbiB0aGUgcmVwbydzICoqQWN0aW9ucyoqIHRhYi4gSWYgR2l0SHViIGFza3MsIGVuYWJsZSB3b3JrZmxvd3MuCiAgIFVzZSAqKlJ1biB3b3JrZmxvdyoqIG9uY2UgdG8gdGVzdCDigJQgaWYgbmV3IHN0b3JpZXMgYXJlIHdhaXRpbmcsIHRoZQogICBmcm9udCBwYWdlIHJlZnJlc2hlcyBhbmQgYSBjb21taXQgbmFtZWQgIk5ld3MgdXBkYXRlIiBhcHBlYXJzLgo0LiBEb25lLiBGcm9tIHRoZW4gb24sIEdpdEh1YiBBY3Rpb25zIHdha2VzIHVwIGF0IHRoZSB0b3Agb2YgZXZlcnkKICAgaG91ciwgcnVucyBgZmV0Y2hfbmV3cy5weWAsIHdoaWNoIHJlYWRzIHRoZSBSU1MgZmVlZHMgb2YgdGhlIDEwCiAgIHZlcmlmaWVkIHNvdXJjZXMgKEJCQywgVGhlIEd1YXJkaWFuLCBUaGUgVmVyZ2UsIEFycyBUZWNobmljYSwKICAgV0lSRUQsIE1JVCBUZWNobm9sb2d5IFJldmlldywgT3BlbkFJLCBHb29nbGUgQUkgQmxvZywKICAgR29vZ2xlIERlZXBNaW5kLCBOVklESUEpLCByZWJ1aWxkcyB0aGUgc3RvcnkgbGlzdCBpbiBgaW5kZXguaHRtbGAsCiAgIGFuZCBjb21taXRzIGl0LiBHaXRIdWIgUGFnZXMgdGhlbiByZWRlcGxveXMgdGhlIHNpdGUgYXV0b21hdGljYWxseS4KCiMjIEdvb2QgdG8ga25vdwoKLSBBIHN0b3J5IHRoYXQgYnJlYWtzIGF0LCBzYXksIDI6MjAgUE0gaXMgcGlja2VkIHVwIGJ5IHRoZSAzOjAwIFBNCiAgY2hlY2sgYXQgdGhlIGxhdGVzdCDigJQgdXN1YWxseSB0aGUgc2l0ZSBpcyB1cGRhdGVkIHdpdGhpbiB0aGUgaG91cgogIG9mIHRoZSBzdG9yeSBhcHBlYXJpbmcuCi0gSWYgYW4gaG91ciBicmluZ3Mgbm8gZ2VudWluZWx5IG5ldyBzdG9yaWVzLCB0aGUgcnVuIGVuZHMgd2l0aG91dCBhCiAgY29tbWl0IGFuZCB0aGUgY3VycmVudCBlZGl0aW9uIHN0YXlzIHVwLgotIElmIGZld2VyIHRoYW4gNSBzdG9yaWVzIGNhbiBiZSBmZXRjaGVkIChmb3IgZXhhbXBsZSwgc2V2ZXJhbCBmZWVkcwogIGFyZSBkb3duKSwgdGhlIHNjcmlwdCBrZWVwcyB0aGUgY3VycmVudCBlZGl0aW9uIGluc3RlYWQgb2YKICBwdWJsaXNoaW5nIGEgdGhpbiBvbmUuCi0gRXZlcnkgcHVibGlzaGVkIGVkaXRpb24gaXMgYWxzbyBhcmNoaXZlZCBhcyBgbmV3cy5qc29uYCBpbiB0aGUgcmVwby4KLSBUaGUgc2NoZWR1bGUgbGl2ZXMgaW4gb25lIGxpbmUgb2YgdGhlIHdvcmtmbG93IGZpbGU6CiAgYGNyb246ICIwICogKiAqICoiYCDigJQgdGhlIHRvcCBvZiBldmVyeSBob3VyIChVVEMpLiBUbyBjaGVjayBldmVyeQogIDMwIG1pbnV0ZXMgaW5zdGVhZCwgY2hhbmdlIGl0IHRvIGAiKi8zMCAqICogKiAqImAuCg==" download="SETUP-AUTO-UPDATE.md">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+              Setup guide (3 steps)
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="auto-fine">To switch it on in the live repo: put <code>update-news.yml</code> in <code>.github/workflows/</code> and <code>fetch_news.py</code> next to <code>index.html</code>, then enable Actions. From that moment the hourly watch runs by itself. This preview page is a fixed snapshot — the workflow files above are what keep the live GitHub Pages site fresh.</p>
+    </section>
+
     <!-- Sources + newsletter -->
     <div class="two-col">
       <div>
@@ -477,6 +565,7 @@
         <span>© 2026 AITimes. All stories © their respective publishers.</span>
         <span class="spacer"></span>
         <span>This edition was compiled on Dec 11, 2026, 12:33 AM PKT (Dec 10, 7:33 PM UTC) from the sources listed above.</span>
+        <span>Auto-update kit included on this page: hourly GitHub Actions checks once installed in the repo — the site then refreshes whenever new stories arrive.</span>
       </div>
     </div>
   </footer>
@@ -821,7 +910,11 @@
     if (!email) return;
     var subject = encodeURIComponent("Subscribe — AITimes Morning Briefing");
     var body = encodeURIComponent("Please subscribe this address to the AITimes Morning Briefing:\n\n" + email);
-    window.location.href = "mailto:subscribe@aitimes.news?subject=" + subject + "&body=" + body;
+    var mailLink = document.createElement("a");
+    mailLink.href = "mailto:subscribe@aitimes.news?subject=" + subject + "&body=" + body;
+    document.body.appendChild(mailLink);
+    mailLink.click();
+    mailLink.remove();
     document.getElementById("newsNote").textContent = "Your email app should now open with the subscription request ready to send.";
   });
 
@@ -837,6 +930,38 @@
     toTop.classList.toggle("show", window.scrollY > 700);
   }, {passive:true});
   toTop.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+
+  /* ---------- auto-update: countdown + workflow copy ---------- */
+  var nextMini = document.getElementById("nextMini");
+  var nextCheck = document.getElementById("nextCheck");
+  function paintCountdown(){
+    var now = new Date();
+    var next = new Date(now.getTime());
+    next.setMinutes(60, 0, 0); // checks run at the top of every hour
+    var secs = Math.max(0, Math.round((next - now) / 1000));
+    var m = Math.floor(secs / 60), s = secs % 60;
+    var short = m + " min " + (s < 10 ? "0" : "") + s + " sec";
+    if (nextMini) nextMini.textContent = short;
+    if (nextCheck) nextCheck.textContent = next.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}) + " (in " + short + ", once installed)";
+  }
+  paintCountdown();
+  setInterval(paintCountdown, 1000);
+  document.getElementById("autoNavBtn").addEventListener("click", function(){
+    document.getElementById("autoUpdateBlock").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  var copyBtn = document.getElementById("copyWorkflow");
+  var copyLabel = document.getElementById("copyWorkflowLabel");
+  copyBtn.addEventListener("click", function(){
+    function done(ok){
+      copyLabel.textContent = ok ? "Copied — paste it in the repo" : "Copy failed — use the download instead";
+      setTimeout(function(){ copyLabel.textContent = "Copy the workflow"; }, 3200);
+    }
+    fetch("data:application/octet-stream;base64,bmFtZTogTmV3cyBXYXRjaCDigJQgQUlUaW1lcwoKIyBBSVRpbWVzIGF1dG8tdXBkYXRlOiBjaGVja3MgZm9yIG5ldyBzdG9yaWVzIEVWRVJZIEhPVVIsIGFyb3VuZCB0aGUgY2xvY2suCiMgQXMgc29vbiBhcyBhIG5ldyBpbXBvcnRhbnQgc3RvcnkgYXBwZWFycyBpbiBhbnkgdmVyaWZpZWQgZmVlZCwgdGhlCiMgZmV0Y2hlciByZWJ1aWxkcyB0aGUgZnJvbnQgcGFnZSBhbmQgdGhpcyB3b3JrZmxvdyBwdWJsaXNoZXMgaXQg4oCUCiMgbm8gd2FpdGluZyBmb3IgYSBmaXhlZCBtb3JuaW5nIGVkaXRpb24uIElmIG5vdGhpbmcgbmV3IGhhcyBhcnJpdmVkLAojIHRoZSBydW4gZW5kcyBxdWlldGx5IHdpdGhvdXQgYSBjb21taXQsIHNvIHRoZSBzaXRlIG9ubHkgZXZlciBjaGFuZ2VzCiMgd2hlbiB0aGVyZSBpcyBnZW51aW5lbHkgbmV3IG5ld3MuCm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiMCAqICogKiAqIiAjIHRvcCBvZiBldmVyeSBob3VyLCBVVEMgKEdpdEh1YiBBY3Rpb25zIHVzZXMgVVRDKQogIHdvcmtmbG93X2Rpc3BhdGNoOiAjIG1hbnVhbCBydW4gZnJvbSB0aGUgQWN0aW9ucyB0YWIsIGlmIGV2ZXIgbmVlZGVkCgpwZXJtaXNzaW9uczoKICBjb250ZW50czogd3JpdGUgIyB0aGUgam9iIGNvbW1pdHMgdGhlIHJlZnJlc2hlZCBpbmRleC5odG1sIGJhY2sgdG8gdGhlIHJlcG8KCmNvbmN1cnJlbmN5OgogIGdyb3VwOiBhaXRpbWVzLW5ld3Mtd2F0Y2gKICBjYW5jZWwtaW4tcHJvZ3Jlc3M6IGZhbHNlICMgbmV2ZXIgbGV0IHR3byBjaGVja3Mgb3ZlcmxhcAoKam9iczoKICBjaGVjay1uZXdzOgogICAgbmFtZTogQ2hlY2sgdmVyaWZpZWQgZmVlZHMgYW5kIHB1Ymxpc2ggYW55IG5ldyBzdG9yaWVzCiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDEwCiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVjayBvdXQgdGhlIHNpdGUKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CgogICAgICAtIG5hbWU6IFNldCB1cCBQeXRob24KICAgICAgICB1c2VzOiBhY3Rpb25zL3NldHVwLXB5dGhvbkB2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBweXRob24tdmVyc2lvbjogIjMuMTIiCgogICAgICAtIG5hbWU6IEluc3RhbGwgdGhlIGZlZWQgcmVhZGVyCiAgICAgICAgcnVuOiBwaXAgaW5zdGFsbCBmZWVkcGFyc2VyCgogICAgICAtIG5hbWU6IEZldGNoIHRoZSBsYXRlc3Qgc3RvcmllcyBmcm9tIHRoZSB2ZXJpZmllZCBzb3VyY2VzCiAgICAgICAgcnVuOiBweXRob24gZmV0Y2hfbmV3cy5weQoKICAgICAgLSBuYW1lOiBQdWJsaXNoIChvbmx5IGlmIG5ldyBzdG9yaWVzIGFjdHVhbGx5IGFycml2ZWQpCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIubmFtZSAiQUlUaW1lcyBBdXRvLVVwZGF0ZSIKICAgICAgICAgIGdpdCBjb25maWcgdXNlci5lbWFpbCAiYWN0aW9uc0BnaXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBpbmRleC5odG1sIG5ld3MuanNvbgogICAgICAgICAgaWYgZ2l0IGRpZmYgLS1jYWNoZWQgLS1xdWlldDsgdGhlbgogICAgICAgICAgICBlY2hvICJObyBuZXcgc3RvcmllcyB0aGlzIGhvdXIg4oCUIHNpdGUgdW5jaGFuZ2VkLiIKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgZ2l0IGNvbW1pdCAtbSAiTmV3cyB1cGRhdGUg4oCUICQoZGF0ZSAtdSArJyVZLSVtLSVkICVIOiVNIFVUQycpIgogICAgICAgICAgICBnaXQgcHVzaAogICAgICAgICAgICBlY2hvICJOZXcgc3RvcmllcyBwdWJsaXNoZWQuIEdpdEh1YiBQYWdlcyB3aWxsIHJlZGVwbG95IGF1dG9tYXRpY2FsbHkuIgogICAgICAgICAgZmkK").then(function(r){ return r.text(); }).then(function(text){
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+      } else { done(false); }
+    }).catch(function(){ done(false); });
+  });
 
   render();
 })();
