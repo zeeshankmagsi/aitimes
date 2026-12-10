@@ -1,0 +1,149 @@
+{
+  "edition": "2026-12-10T20:06:20Z",
+  "stories": [
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an…",
+      "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "image": "",
+      "published": "2026-12-10T20:00:01Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Is Nvidia Too Big to Fail?",
+      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "image": "",
+      "published": "2026-12-10T19:58:19Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "published": "2026-12-10T19:48:22Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users…",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "image": "",
+      "published": "2026-12-10T19:29:32Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
+      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person…",
+      "link": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
+      "image": "https://i.guim.co.uk/img/media/844db83de842ed8efe9ca5b988c20eb17bc051c5/0_0_1899_1520/master/1899.jpg?width=140&quality=85&auto=format&fit=max&s=7fe22b5c6b181000c4c332866a1a071a",
+      "published": "2026-12-10T19:15:35Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
+      "published": "2026-12-10T19:06:48Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel…",
+      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg",
+      "published": "2026-12-10T18:41:42Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "image": "",
+      "published": "2026-12-10T18:38:50Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities…",
+      "link": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "image": "",
+      "published": "2026-12-10T18:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+      "summary": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now have another chance to…",
+      "link": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "image": "",
+      "published": "2026-12-10T17:55:08Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press…",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "image": "",
+      "published": "2026-12-10T17:37:01Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at…",
+      "link": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "image": "",
+      "published": "2026-12-10T17:30:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "published": "2026-12-10T17:25:57Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "Tech",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "image": "",
+      "published": "2026-12-10T17:06:40Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise…",
+      "link": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "image": "",
+      "published": "2026-12-10T17:01:08Z"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "category": "AI",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries…",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
+      "published": "2026-12-10T17:00:35Z"
+    }
+  ]
+}
