@@ -1,0 +1,52 @@
+name: News Watch — AITimes
+
+# AITimes auto-update: checks for new stories EVERY HOUR, around the clock.
+# As soon as a new important story appears in any verified feed, the
+# fetcher rebuilds the front page and this workflow publishes it —
+# no waiting for a fixed morning edition. If nothing new has arrived,
+# the run ends quietly without a commit, so the site only ever changes
+# when there is genuinely new news.
+on:
+  schedule:
+    - cron: "0 * * * *" # top of every hour, UTC (GitHub Actions uses UTC)
+  workflow_dispatch: # manual run from the Actions tab, if ever needed
+
+permissions:
+  contents: write # the job commits the refreshed index.html back to the repo
+
+concurrency:
+  group: aitimes-news-watch
+  cancel-in-progress: false # never let two checks overlap
+
+jobs:
+  check-news:
+    name: Check verified feeds and publish any new stories
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the feed reader
+        run: pip install feedparser
+
+      - name: Fetch the latest stories from the verified sources
+        run: python fetch_news.py
+
+      - name: Publish (only if new stories actually arrived)
+        run: |
+          git config user.name "AITimes Auto-Update"
+          git config user.email "actions@github.com"
+          git add index.html news.json
+          if git diff --cached --quiet; then
+            echo "No new stories this hour — site unchanged."
+          else
+            git commit -m "News update — $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+            echo "New stories published. GitHub Pages will redeploy automatically."
+          fi
