@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-11",
+  "articles": [
+    {
+      "slug": "ai-voice-scams",
+      "title": "The Voice on the Phone Sounds Like Family. It Might Be a Clone.",
+      "category": "Security",
+      "published": "2026-12-11",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/ai-voice-scams"
+    },
+    {
+      "slug": "slow-laptop-fix",
+      "title": "Your Laptop Is Slow. Here Is the 10-Minute Fix.",
+      "category": "Everyday Tech",
+      "published": "2026-12-11",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/slow-laptop-fix"
+    },
+    {
+      "slug": "spot-ai-photos",
+      "title": "How to Tell If a Photo or Video Was Made by AI",
+      "category": "AI Literacy",
+      "published": "2026-12-10",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/spot-ai-photos"
+    },
+    {
+      "slug": "passkeys-explained",
+      "title": "Passkeys, Explained: Life After Passwords",
+      "category": "Security",
+      "published": "2026-12-10",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/passkeys-explained"
+    },
+    {
+      "slug": "phone-battery-drain",
+      "title": "Your Phone Battery Dies by Lunch. These Are the Real Reasons.",
+      "category": "Everyday Tech",
+      "published": "2026-12-09",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/phone-battery-drain"
+    },
+    {
+      "slug": "wifi-dead-zones",
+      "title": "Wi-Fi Dead Zones: Fix Your Home Coverage Before You Buy Anything",
+      "category": "Home Tech",
+      "published": "2026-12-08",
+      "url": "https://zeeshankmagsi.github.io/aitimes/#article/wifi-dead-zones"
+    }
+  ]
+}
