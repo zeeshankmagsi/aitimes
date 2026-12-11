@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-11T18:33:08Z",
+  "edition": "2026-12-11T18:52:54Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Netflix will stream the next two FIFA World Cups in the US",
+      "summary": "The platform scooped the contract away from Fox Sports.",
+      "link": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
+      "image": "https://www.engadget.com/img/gallery/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/l-intro-1797014504.jpg",
+      "published": "2026-12-11T18:42:21Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
+      "published": "2026-12-11T18:41:06Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Burnham promises ‘tangible benefits’ for struggling families in 10-year plan",
+      "summary": "Exclusive: Downing Street prepare series of ‘everyday fixes’ as PM vows to set out formal process for EU reset Andy Burnham has promised to provide more cost of living support so that struggling families will start to feel the “tangible…",
+      "link": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "image": "https://i.guim.co.uk/img/media/731a815989c969d0b4dccbc4415037c25f77b65e/575_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=89e8c28334363a8d34ac916ebb30bb8f",
+      "published": "2026-12-11T18:40:14Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+      "summary": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
+      "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
+      "image": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
+      "published": "2026-12-11T18:25:15Z"
+    },
     {
       "source": "MIT Technology Review",
       "category": "Tech",
@@ -59,7 +95,7 @@
       "source": "The Verge",
       "category": "Tech",
       "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-      "summary": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the…",
+      "summary": "Netflix will stream the 2030 and 2034 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the…",
       "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
       "image": "",
       "published": "2026-12-11T17:49:08Z"
@@ -108,42 +144,6 @@
       "link": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
       "image": "https://image.theregister.com/?imageId=5309512&width=800",
       "published": "2026-12-11T17:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Google Now Lets You Buy Products Directly From YouTube Ads",
-      "summary": "Shoppers can make a purchase instantly, before they have a second thought.",
-      "link": "https://www.cnet.com/tech/services-and-software/google-ucp-buy-products-youtube-ads/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/google-ai-youtube-GettyImages-2277898465.jpg",
-      "published": "2026-12-11T17:07:52Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
-      "summary": "The company also says it'll ask before training its AI systems on videos of your home.",
-      "link": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
-      "image": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
-      "published": "2026-12-11T16:56:07Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-      "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-      "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-      "image": "",
-      "published": "2026-12-11T16:50:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across…",
-      "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-      "image": "",
-      "published": "2026-12-11T16:40:45Z"
     }
   ]
 }
