@@ -8,9 +8,14 @@ name: News Watch — AITimes
 # when there is genuinely new news. The same run rotates the featured
 # article daily and regenerates sitemap.xml + robots.txt, keeping the
 # site's SEO in step with every edition.
+#
+# The checks run at :17 past the hour, NOT on the hour: the top of the
+# hour is GitHub Actions' busiest minute worldwide, and scheduled runs
+# queued then were being dropped before they ever started — the news
+# silently stayed old. Minute 17 is off-peak, so the checks fire.
 on:
   schedule:
-    - cron: "17 * * * *" # 17 minutes past every hour, UTC — off-peak minute, because GitHub drops queued jobs at the busy top of the hour
+    - cron: "17 * * * *" # 17 minutes past every hour, UTC (GitHub Actions uses UTC)
   workflow_dispatch: # manual run from the Actions tab, if ever needed
 
 permissions:
