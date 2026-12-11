@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-11T20:00:46Z",
+  "edition": "2026-12-11T20:54:29Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Matic is making a robot with arms",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.",
+      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "image": "",
+      "published": "2026-12-11T20:46:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Rocket Money Settles With FTC Over Deceptive Subscription Practices",
+      "summary": "The subscription canceling app pushed a premium model that was hard to cancel, according to the settlement.",
+      "link": "https://www.cnet.com/tech/services-and-software/rocket-money-settles-with-ftc-over-deceptive-subscription-practices/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Rocket-Money.jpg",
+      "published": "2026-12-11T20:10:05Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "summary": "Voyager 1 is now more than one light-day from Earth.",
+      "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+      "published": "2026-12-11T20:07:30Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "image": "",
+      "published": "2026-12-11T20:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +45,15 @@
       "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
       "image": "",
       "published": "2026-12-11T20:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Harry Potter Fans Can ‘Choose Your House’ to Prepare for the New HBO Series",
+      "summary": "Sort yourself into your favorite Hogwarts house with this new interactive tool.",
+      "link": "https://www.cnet.com/tech/services-and-software/harry-potter-fans-can-choose-your-house-to-prepare-for-the-new-hbo-series/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/janet-mcteer-john-lithgow1.jpg",
+      "published": "2026-12-11T19:59:48Z"
     },
     {
       "source": "The Verge",
@@ -99,51 +144,6 @@
       "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
       "image": "https://spectrum.ieee.org/media-library/a-group-of-black-adults-most-of-whom-are-wearing-nigerian-garb-posing-on-either-side-of-an-older-white-man.jpg?id=68899089&width=980",
       "published": "2026-12-11T19:00:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "image": "",
-      "published": "2026-12-11T19:00:00Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "image": "",
-      "published": "2026-12-11T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Netflix will stream the next two FIFA World Cups in the US",
-      "summary": "The platform scooped the contract away from Fox Sports.",
-      "link": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
-      "image": "https://www.engadget.com/img/gallery/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/l-intro-1797014504.jpg",
-      "published": "2026-12-11T18:42:21Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
-      "published": "2026-12-11T18:41:06Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-      "summary": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
-      "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
-      "image": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
-      "published": "2026-12-11T18:25:15Z"
     }
   ]
 }
