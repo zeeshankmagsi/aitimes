@@ -164,7 +164,7 @@ def parse_articles(page):
     block = page[start:end if end != -1 else len(page)]
     articles = []
     for chunk in block.split('{id:"')[1:]:
-        def field(name):
+    def field(name):
             match = re.search(name + r':"([^"]*)"', chunk)
             return match.group(1) if match else ""
         slug = chunk.split('"', 1)[0]
@@ -195,7 +195,7 @@ def write_seo_files(articles, today):
              for a in articles]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for loc, freq, prio in urls:
+    for loc, freq, prio in urls:
         lines += ["  <url>", f"    <loc>{loc}</loc>",
                   f"    <lastmod>{lastmod}</lastmod>",
                   f"    <changefreq>{freq}</changefreq>",
