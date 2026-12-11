@@ -184,6 +184,8 @@ def rotate_featured(page, articles, today):
     stamp = today.strftime("%b %-d, %Y")
     page = re.sub(r'<span id="artUpdated">[^<]*</span>',
                   f'<span id="artUpdated">{stamp}</span>', page, count=1)
+    # Remove the Sources row from the Auto-Update Center.
+    page = re.sub(r'[ \t]*<div>\s*<dt>Sources</dt>\s*<dd>10 verified RSS feeds</dd>\s*</div>\n?', '', page, count=1)
     return page
 
 
