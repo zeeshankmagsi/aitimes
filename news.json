@@ -1,12 +1,120 @@
 {
-  "edition": "2026-12-11T19:00:43Z",
+  "edition": "2026-12-11T20:00:46Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and…",
+      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "image": "",
+      "published": "2026-12-11T20:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring…",
+      "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "image": "",
+      "published": "2026-12-11T19:55:45Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
+      "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
+      "published": "2026-12-11T19:49:32Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
+      "published": "2026-12-11T19:25:36Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+      "summary": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
+      "link": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "image": "",
+      "published": "2026-12-11T19:24:02Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+      "summary": "The AirPods team offers a glimpse into the development of Custom EQ.",
+      "link": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+      "image": "https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg",
+      "published": "2026-12-11T19:10:26Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Friday, Dec. 11",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Friday, Dec. 11.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-11-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-11T19:07:43Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics",
+      "summary": "A federal judge must approve the settlement before customer refunds can be issued.",
+      "link": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/65e12395-fb07-415b-915f-798ea57e3665.jpg",
+      "published": "2026-12-11T19:07:26Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the…",
+      "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "image": "",
+      "published": "2026-12-11T19:05:53Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg",
+      "published": "2026-12-11T19:05:47Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Tech",
+      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+      "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation .…",
+      "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "image": "https://spectrum.ieee.org/media-library/a-group-of-black-adults-most-of-whom-are-wearing-nigerian-garb-posing-on-either-side-of-an-older-white-man.jpg?id=68899089&width=980",
+      "published": "2026-12-11T19:00:01Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "image": "",
+      "published": "2026-12-11T19:00:00Z"
+    },
+    {
+      "source": "OpenAI",
+      "category": "AI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "image": "",
       "published": "2026-12-11T19:00:00Z"
     },
@@ -29,15 +137,6 @@
       "published": "2026-12-11T18:41:06Z"
     },
     {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Burnham promises ‘tangible benefits’ for struggling families in 10-year plan",
-      "summary": "Exclusive: Downing Street prepare series of ‘everyday fixes’ as PM vows to set out formal process for EU reset Andy Burnham has promised to provide more cost of living support so that struggling families will start to feel the “tangible…",
-      "link": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-      "image": "https://i.guim.co.uk/img/media/731a815989c969d0b4dccbc4415037c25f77b65e/575_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=89e8c28334363a8d34ac916ebb30bb8f",
-      "published": "2026-12-11T18:40:14Z"
-    },
-    {
       "source": "Engadget",
       "category": "AI",
       "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
@@ -45,105 +144,6 @@
       "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
       "image": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
       "published": "2026-12-11T18:25:15Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Tech",
-      "title": "Why dim software factories are the way forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end…",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "image": "",
-      "published": "2026-12-11T18:23:07Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-      "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
-      "published": "2026-12-11T18:13:47Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers,…",
-      "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "image": "",
-      "published": "2026-12-11T18:10:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no…",
-      "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "image": "",
-      "published": "2026-12-11T18:09:24Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
-      "summary": "Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.",
-      "link": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg",
-      "published": "2026-12-11T18:06:41Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget…",
-      "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-      "image": "",
-      "published": "2026-12-11T18:02:18Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-      "summary": "Netflix will stream the 2030 and 2034 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the…",
-      "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-      "image": "",
-      "published": "2026-12-11T17:49:08Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Phones, cars, cookers and more: How Xiaomi can make so many different products",
-      "summary": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
-      "link": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/",
-      "image": "https://www.engadget.com/img/gallery/phones-cars-cookers-and-more-how-xiaomi-can-make-so-many-different-products/l-intro-1796855082.jpg",
-      "published": "2026-12-11T17:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-      "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign…",
-      "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-      "image": "",
-      "published": "2026-12-11T17:23:51Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "What Counts As a Measles Death?",
-      "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
-      "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
-      "image": "",
-      "published": "2026-12-11T17:23:37Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-11T17:19:25Z"
     }
   ]
 }
