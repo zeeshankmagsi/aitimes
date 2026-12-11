@@ -1,149 +1,149 @@
 {
-  "edition": "2026-12-10T20:18:43Z",
+  "edition": "2026-12-11T04:06:38Z",
   "stories": [
     {
-      "source": "The Verge",
+      "source": "BBC News",
       "category": "Security",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an…",
-      "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "image": "",
-      "published": "2026-12-10T20:00:01Z"
+      "published": "2026-12-11T03:02:59Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly…",
+      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "image": "",
+      "published": "2026-12-11T02:57:18Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Fallout season 3 streams in the summer",
+      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute…",
+      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+      "image": "",
+      "published": "2026-12-11T01:59:20Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a…",
+      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "image": "",
+      "published": "2026-12-11T01:29:29Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza is ostensibly a…",
+      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "image": "",
+      "published": "2026-12-11T00:30:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-11T00:02:31Z"
     },
     {
       "source": "WIRED",
       "category": "AI",
-      "title": "Is Nvidia Too Big to Fail?",
-      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
       "image": "",
-      "published": "2026-12-10T19:58:19Z"
+      "published": "2026-12-11T00:00:13Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "image": "",
+      "published": "2026-12-10T23:21:20Z"
     },
     {
       "source": "Ars Technica",
-      "category": "AI",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
-      "published": "2026-12-10T19:48:22Z"
+      "category": "Tech",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
+      "published": "2026-12-10T22:31:22Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the…",
+      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "image": "",
+      "published": "2026-12-10T22:01:48Z"
     },
     {
       "source": "The Verge",
       "category": "AI",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users…",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as…",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "image": "",
-      "published": "2026-12-10T19:29:32Z"
+      "published": "2026-12-10T21:59:56Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame…",
+      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "image": "",
+      "published": "2026-12-10T21:57:50Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will…",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "image": "",
+      "published": "2026-12-10T21:28:16Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Security",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+      "published": "2026-12-10T21:02:53Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "image": "",
+      "published": "2026-12-10T20:31:32Z"
     },
     {
       "source": "The Guardian",
       "category": "Tech",
-      "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-      "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives The nine best personalized gifts The best gifts for minimalists We all have that frustrating (but beloved) person…",
-      "link": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
-      "image": "https://i.guim.co.uk/img/media/844db83de842ed8efe9ca5b988c20eb17bc051c5/0_0_1899_1520/master/1899.jpg?width=140&quality=85&auto=format&fit=max&s=7fe22b5c6b181000c4c332866a1a071a",
-      "published": "2026-12-10T19:15:35Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
-      "published": "2026-12-10T19:06:48Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel…",
-      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg",
-      "published": "2026-12-10T18:41:42Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "image": "",
-      "published": "2026-12-10T18:38:50Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Verge’s 2026 holiday gift guide for moms",
-      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities…",
-      "link": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-      "image": "",
-      "published": "2026-12-10T18:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-      "summary": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now have another chance to…",
-      "link": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-      "image": "",
-      "published": "2026-12-10T17:55:08Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press…",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "image": "",
-      "published": "2026-12-10T17:37:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at…",
-      "link": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-      "image": "",
-      "published": "2026-12-10T17:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
-      "published": "2026-12-10T17:25:57Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "Tech",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "image": "",
-      "published": "2026-12-10T17:06:40Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise…",
-      "link": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-      "image": "",
-      "published": "2026-12-10T17:01:08Z"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "category": "AI",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries…",
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-      "published": "2026-12-10T17:00:35Z"
+      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a…",
+      "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "image": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=140&quality=85&auto=format&fit=max&s=dd71664eabaf327d50868397bbe11425",
+      "published": "2026-12-10T20:24:42Z"
     }
   ]
 }
