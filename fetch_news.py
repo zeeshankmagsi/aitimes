@@ -44,6 +44,12 @@ FEEDS = [
     ("Google AI Blog",         "https://blog.google/technology/ai/rss/"),
     ("Google DeepMind",        "https://deepmind.google/blog/rss.xml"),
     ("NVIDIA Blog",            "https://blogs.nvidia.com/feed/"),
+    ("Engadget",               "https://www.engadget.com/rss.xml"),
+    ("CNET",                   "https://www.cnet.com/rss/news/"),
+    ("The Register",           "https://www.theregister.com/headlines.atom"),
+    ("ZDNet",                  "https://www.zdnet.com/news/rss.xml"),
+    ("IEEE Spectrum",          "https://spectrum.ieee.org/rss"),
+    ("Hugging Face Blog",      "https://huggingface.co/blog/feed.xml"),
 ]
 
 MAX_STORIES = 16      # stories shown in the Top Stories grid
@@ -185,8 +191,8 @@ def write_seo_files(articles, today):
     """Regenerate sitemap.xml and robots.txt for the live site root."""
     lastmod = today.strftime("%Y-%m-%d")
     urls = [(SITE_URL, "hourly", "1.0")]
-    # Sitemap lists only the homepage: article links are fragment URLs
-    # (#article/<slug>), which Google does not accept in sitemaps.
+        urls += [(f"{SITE_URL}#article/{a['id']}", "daily", "0.8")
+             for a in articles]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, freq, prio in urls:
