@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-11T18:52:54Z",
+  "edition": "2026-12-11T19:00:43Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "image": "",
+      "published": "2026-12-11T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "image": "",
       "published": "2026-12-11T17:19:25Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "summary": "A rounding error for Microsoft. A big deal for open source…",
-      "link": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "image": "https://image.theregister.com/?imageId=5309512&width=800",
-      "published": "2026-12-11T17:15:00Z"
     }
   ]
 }
