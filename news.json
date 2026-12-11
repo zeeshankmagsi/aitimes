@@ -1,149 +1,149 @@
 {
-  "edition": "2026-12-11T04:13:05Z",
+  "edition": "2026-12-11T16:14:05Z",
   "stories": [
     {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-11T03:02:59Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly…",
-      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "image": "",
-      "published": "2026-12-11T02:57:18Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Fallout season 3 streams in the summer",
-      "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute…",
-      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "image": "",
-      "published": "2026-12-11T01:59:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a…",
-      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "image": "",
-      "published": "2026-12-11T01:29:29Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza is ostensibly a…",
-      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "image": "",
-      "published": "2026-12-11T00:30:00Z"
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "We may have spotted the first exomoons",
+      "summary": "We're not sure if the planet they're orbiting orbits a star.",
+      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg",
+      "published": "2026-12-11T16:08:58Z"
     },
     {
       "source": "BBC News",
       "category": "Tech",
-      "title": "Why packaging is becoming collectable",
-      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
       "image": "",
-      "published": "2026-12-11T00:02:31Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "image": "",
-      "published": "2026-12-11T00:00:13Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "image": "",
-      "published": "2026-12-10T23:21:20Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
-      "published": "2026-12-10T22:31:22Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the…",
-      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "image": "",
-      "published": "2026-12-10T22:01:48Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as…",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "image": "",
-      "published": "2026-12-10T21:59:56Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame…",
-      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "image": "",
-      "published": "2026-12-10T21:57:50Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will…",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "image": "",
-      "published": "2026-12-10T21:28:16Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Security",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
-      "published": "2026-12-10T21:02:53Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "image": "",
-      "published": "2026-12-10T20:31:32Z"
+      "published": "2026-12-11T16:02:35Z"
     },
     {
       "source": "The Guardian",
+      "category": "AI",
+      "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+      "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need troubled games shipped, you call Rod…",
+      "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
+      "image": "https://i.guim.co.uk/img/media/d3a3f7f7b573659492f86ee7c8dfec504e50a35f/284_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=cf00fcb2044a982c119578c74e69e47a",
+      "published": "2026-12-11T16:00:47Z"
+    },
+    {
+      "source": "The Verge",
       "category": "Tech",
-      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
-      "summary": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed regret as he appeared before a…",
-      "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
-      "image": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=140&quality=85&auto=format&fit=max&s=dd71664eabaf327d50868397bbe11425",
-      "published": "2026-12-10T20:24:42Z"
+      "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
+      "summary": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the digital photo frame in…",
+      "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
+      "image": "",
+      "published": "2026-12-11T15:42:37Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
+      "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black…",
+      "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
+      "image": "",
+      "published": "2026-12-11T15:03:52Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his…",
+      "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+      "image": "",
+      "published": "2026-12-11T15:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The minimalist phones are starting to figure it out",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of…",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "image": "",
+      "published": "2026-12-11T15:00:00Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "Tech",
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "published": "2026-12-11T14:59:34Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Android Auto’s big redesign is starting to roll out",
+      "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system,…",
+      "link": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+      "image": "",
+      "published": "2026-12-11T14:52:05Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
+      "link": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "image": "",
+      "published": "2026-12-11T14:26:56Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Everything looks like GTA VI now",
+      "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the police that seem to…",
+      "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+      "image": "",
+      "published": "2026-12-11T14:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-11T13:53:36Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_port_brownsville-1152x648.jpg",
+      "published": "2026-12-11T13:34:23Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "image": "",
+      "published": "2026-12-11T13:10:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your…",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "image": "",
+      "published": "2026-12-11T13:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and…",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "image": "",
+      "published": "2026-12-11T13:00:00Z"
     }
   ]
 }
