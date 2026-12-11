@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-11T18:22:16Z",
+  "edition": "2026-12-11T18:33:08Z",
   "stories": [
+    {
+      "source": "MIT Technology Review",
+      "category": "Tech",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "image": "",
+      "published": "2026-12-11T18:23:07Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
       "image": "",
       "published": "2026-12-11T16:40:45Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
-      "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
-      "link": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg",
-      "published": "2026-12-11T16:27:12Z"
     }
   ]
 }
