@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-11T18:00:42Z",
+  "edition": "2026-12-11T18:22:16Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
+      "published": "2026-12-11T18:13:47Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers,…",
+      "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "image": "",
+      "published": "2026-12-11T18:10:38Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no…",
+      "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "image": "",
+      "published": "2026-12-11T18:09:24Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
+      "summary": "Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.",
+      "link": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg",
+      "published": "2026-12-11T18:06:41Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+      "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget…",
+      "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+      "image": "",
+      "published": "2026-12-11T18:02:18Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -9,6 +54,15 @@
       "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
       "image": "",
       "published": "2026-12-11T17:49:08Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Phones, cars, cookers and more: How Xiaomi can make so many different products",
+      "summary": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
+      "link": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/",
+      "image": "https://www.engadget.com/img/gallery/phones-cars-cookers-and-more-how-xiaomi-can-make-so-many-different-products/l-intro-1796855082.jpg",
+      "published": "2026-12-11T17:45:00Z"
     },
     {
       "source": "The Verge",
@@ -38,6 +92,33 @@
       "published": "2026-12-11T17:19:25Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "summary": "A rounding error for Microsoft. A big deal for open source…",
+      "link": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "image": "https://image.theregister.com/?imageId=5309512&width=800",
+      "published": "2026-12-11T17:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Google Now Lets You Buy Products Directly From YouTube Ads",
+      "summary": "Shoppers can make a purchase instantly, before they have a second thought.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-ucp-buy-products-youtube-ads/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/google-ai-youtube-GettyImages-2277898465.jpg",
+      "published": "2026-12-11T17:07:52Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
+      "summary": "The company also says it'll ask before training its AI systems on videos of your home.",
+      "link": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
+      "image": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
+      "published": "2026-12-11T16:56:07Z"
+    },
+    {
       "source": "WIRED",
       "category": "Tech",
       "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
@@ -56,94 +137,13 @@
       "published": "2026-12-11T16:40:45Z"
     },
     {
-      "source": "Ars Technica",
+      "source": "ZDNet",
       "category": "Tech",
-      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of…",
-      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg",
-      "published": "2026-12-11T16:25:10Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-11T16:21:44Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "We may have spotted the first exomoons",
-      "summary": "We're not sure if the planet they're orbiting orbits a star.",
-      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg",
-      "published": "2026-12-11T16:08:58Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that…",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "image": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
-      "published": "2026-12-11T16:07:57Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-11T16:02:35Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-      "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori When you need troubled games shipped, you call Rod…",
-      "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-      "image": "https://i.guim.co.uk/img/media/d3a3f7f7b573659492f86ee7c8dfec504e50a35f/284_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=cf00fcb2044a982c119578c74e69e47a",
-      "published": "2026-12-11T16:00:47Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-      "summary": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the digital photo frame in…",
-      "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-      "image": "",
-      "published": "2026-12-11T15:42:37Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-      "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black…",
-      "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
-      "image": "",
-      "published": "2026-12-11T15:03:52Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Science",
-      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his…",
-      "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-      "image": "",
-      "published": "2026-12-11T15:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The minimalist phones are starting to figure it out",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of…",
-      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "image": "",
-      "published": "2026-12-11T15:00:00Z"
+      "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+      "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
+      "link": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg",
+      "published": "2026-12-11T16:27:12Z"
     }
   ]
 }
