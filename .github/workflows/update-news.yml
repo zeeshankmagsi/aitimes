@@ -10,7 +10,7 @@ name: News Watch — AITimes
 # site's SEO in step with every edition.
 on:
   schedule:
-    - cron: "0 * * * *" # top of every hour, UTC (GitHub Actions uses UTC)
+    - cron: "17 * * * *" # 17 minutes past every hour, UTC — off-peak minute, because GitHub drops queued jobs at the busy top of the hour
   workflow_dispatch: # manual run from the Actions tab, if ever needed
 
 permissions:
