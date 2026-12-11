@@ -164,7 +164,7 @@ def parse_articles(page):
     block = page[start:end if end != -1 else len(page)]
     articles = []
     for chunk in block.split('{id:"')[1:]:
-    def field(name):
+        def field(name):
             match = re.search(name + r':"([^"]*)"', chunk)
             return match.group(1) if match else ""
         slug = chunk.split('"', 1)[0]
@@ -191,7 +191,7 @@ def write_seo_files(articles, today):
     """Regenerate sitemap.xml and robots.txt for the live site root."""
     lastmod = today.strftime("%Y-%m-%d")
     urls = [(SITE_URL, "hourly", "1.0")]
-        urls += [(f"{SITE_URL}#article/{a['id']}", "daily", "0.8")
+    urls += [(f"{SITE_URL}#article/{a['id']}", "daily", "0.8")
              for a in articles]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
