@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-11T20:54:29Z",
+  "edition": "2026-12-11T21:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-11T20:56:01Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg",
       "published": "2026-12-11T19:05:47Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-      "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation .…",
-      "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-      "image": "https://spectrum.ieee.org/media-library/a-group-of-black-adults-most-of-whom-are-wearing-nigerian-garb-posing-on-either-side-of-an-older-white-man.jpg?id=68899089&width=980",
-      "published": "2026-12-11T19:00:01Z"
     }
   ]
 }
