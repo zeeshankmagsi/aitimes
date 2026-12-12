@@ -1,13 +1,40 @@
 {
-  "edition": "2026-12-12T16:00:43Z",
+  "edition": "2026-12-12T17:00:47Z",
   "stories": [
     {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the…",
-      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "image": "",
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What's the difference between casting and screen mirroring on your TV?",
+      "summary": "One of these only projects the content from a single app of your choice, and the other will show everything on your screen.",
+      "link": "https://www.engadget.com/2337957/casting-vs-screen-mirroring-to-tv-differences/",
+      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-casting-and-screen-mirroring-on-your-tv/l-intro-1796659375.jpg",
+      "published": "2026-12-12T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 Nothing Phone features you should try after updating to Nothing OS 5.0",
+      "summary": "Nothing's OS 5.0 update may not have been groundbreaking, but it came with a bevy of new and exciting features that help improve the user experience.",
+      "link": "https://www.engadget.com/2337938/nothing-phone-os-5-features-you-should-try/",
+      "image": "https://www.engadget.com/img/gallery/5-nothing-phone-features-you-should-try-after-updating-to-nothing-os-5-0/l-intro-1796404170.jpg",
+      "published": "2026-12-12T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What the check marks and symbols next to your Android text message mean",
+      "summary": "If you've ever wondered why some Android text messages show check marks and others don't, here's what those symbols mean and what makes them appear.",
+      "link": "https://www.engadget.com/2337936/android-text-messages-check-marks-symbols-explained/",
+      "image": "https://www.engadget.com/img/gallery/what-the-check-marks-and-symbols-next-to-your-android-text-message-mean/l-intro-1796396777.jpg",
+      "published": "2026-12-12T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "UTP vs. STP Ethernet cables: What's the difference, and which should you use?",
+      "summary": "Not all network cables are built the same. Before your next installation, it's worth understanding the differences between UTP and STP Ethernet cables.",
+      "link": "https://www.engadget.com/2337933/utp-vs-stp-ethernet-cables-differences/",
+      "image": "https://www.engadget.com/img/gallery/utp-vs-stp-ethernet-cables-whats-the-difference-and-which-should-you-use/l-intro-1796405888.jpg",
       "published": "2026-12-12T16:00:00Z"
     },
     {
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
       "image": "https://www.engadget.com/img/gallery/why-your-windows-laptop-has-the-ran-into-a-problem-screen-and-how-to-fix-it/l-intro-1796506333.jpg",
       "published": "2026-12-12T13:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How much energy does one AI question actually use?",
-      "summary": "Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.",
-      "link": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
-      "image": "https://www.engadget.com/img/gallery/how-much-energy-does-one-ai-question-actually-use/l-intro-1796643182.jpg",
-      "published": "2026-12-12T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "7 great gifts for any iPhone user",
-      "summary": "If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.",
-      "link": "https://www.engadget.com/2343844/best-gifts-for-iphone-users/",
-      "image": "https://www.engadget.com/img/gallery/7-great-gifts-for-any-iphone-user/l-intro-1797015945.jpg",
-      "published": "2026-12-12T13:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it",
-      "summary": "Spotify says it has no plans to let matched listeners connect.",
-      "link": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
-      "image": "https://www.engadget.com/img/gallery/want-to-find-your-spotify-wrapped-audio-twin-so-do-many-others-and-theyre-petitioning-for-it/l-intro-1796911476.jpg",
-      "published": "2026-12-12T13:15:00Z"
     }
   ]
 }
