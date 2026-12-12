@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-12T15:00:49Z",
+  "edition": "2026-12-12T16:00:43Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the…",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "image": "",
+      "published": "2026-12-12T16:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Your iPhone has a built-in gyroscope - here's what it's for",
+      "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
+      "link": "https://www.engadget.com/2337929/iphone-built-in-gyroscope-what-for/",
+      "image": "https://www.engadget.com/img/gallery/your-iphone-has-a-built-in-gyroscope-heres-what-its-for/l-intro-1796336998.jpg",
+      "published": "2026-12-12T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
+      "summary": "Missing uploads from channels you follow on YouTube? Between the moved Subs tab and algorithmic feeds, here's how to find and fix your subscription list.",
+      "link": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
+      "image": "https://www.engadget.com/img/gallery/try-this-if-your-youtube-subscriptions-arent-showing-up-in-your-feed/l-intro-1796386903.jpg",
+      "published": "2026-12-12T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "6 tech gadgets that can help protect your packages from porch pirates",
+      "summary": "Video doorbells are just one way to keep your deliveries safe this season.",
+      "link": "https://www.engadget.com/2337912/tech-gadgets-protect-packages-from-porch-pirates/",
+      "image": "https://www.engadget.com/img/gallery/six-tech-gadgets-that-can-help-protect-your-packages-from-porch-pirates/l-intro-1796409329.jpg",
+      "published": "2026-12-12T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Director Brad Bird on Ray Gunn, AI and his advice to new animators",
+      "summary": "After more than 30 years, Bird's sci-fi noir is finally here.",
+      "link": "https://www.engadget.com/2344029/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/",
+      "image": "https://www.engadget.com/img/gallery/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/l-intro-1797022681.jpg",
+      "published": "2026-12-12T15:09:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between…",
+      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "image": "",
+      "published": "2026-12-12T15:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "Do solar panels need to be in direct sunlight?",
+      "summary": "If your home doesn't get direct sunlight all day, here's what that means for solar panels and how to judge whether they're still worth the investment for you.",
+      "link": "https://www.engadget.com/2337920/do-solar-panels-need-direct-sunlight/",
+      "image": "https://www.engadget.com/img/gallery/do-solar-panels-need-to-be-in-direct-sunlight/l-intro-1796563683.jpg",
+      "published": "2026-12-12T15:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -81,69 +144,6 @@
       "link": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
       "image": "https://www.engadget.com/img/gallery/want-to-find-your-spotify-wrapped-audio-twin-so-do-many-others-and-theyre-petitioning-for-it/l-intro-1796911476.jpg",
       "published": "2026-12-12T13:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Time to get back into Fortnite",
-      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
-      "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "image": "",
-      "published": "2026-12-12T13:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Security",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "image": "",
-      "published": "2026-12-12T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "We’re in a Golden Age of Phone Photography but AI Still Looms",
-      "summary": "I’ve tested every phone camera launched this year and there’s a lot for photographers to be excited about.",
-      "link": "https://www.cnet.com/tech/mobile/were-in-a-golden-age-of-phone-photography-but-ai-still-looms/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/iphone-18-pro-pixel-11-s26-ultra-lanxon-6.jpg",
-      "published": "2026-12-12T13:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "For sale: Custom space program, ready to launch",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
-      "published": "2026-12-12T12:11:14Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
-      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care…",
-      "link": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
-      "image": "https://i.guim.co.uk/img/media/5d846a3f46298f2a41ea445483977c96c84308b9/480_0_4982_3985/master/4982.jpg?width=140&quality=85&auto=format&fit=max&s=19da9b0309b197220a3ba2f0c6509b40",
-      "published": "2026-12-12T12:00:34Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "image": "",
-      "published": "2026-12-12T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-      "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-      "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "image": "",
-      "published": "2026-12-12T12:00:00Z"
     }
   ]
 }
