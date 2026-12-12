@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-12T17:00:47Z",
+  "edition": "2026-12-12T18:00:48Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
+      "summary": "The more severe flaw was uncovered with the help of AI, and attacks have already hit more than 3,000 servers.",
+      "link": "https://www.cnet.com/tech/services-and-software/microsoft-patches-2-major-bugs-exploited-hackers-this-week/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2304464253.jpg",
+      "published": "2026-12-12T17:57:59Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Set up this custom Siri shortcut for peace of mind while driving",
+      "summary": "See how a custom Siri shortcut can help protect you during a traffic stop, and learn how to set it up on your iPhone before the next time you're pulled over.",
+      "link": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
+      "image": "https://www.engadget.com/img/gallery/set-up-this-custom-siri-shortcut-for-peace-of-mind-while-driving/l-intro-1796559059.jpg",
+      "published": "2026-12-12T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Buying AirPods as a Christmas gift? Here's how to pick the right model",
+      "summary": "The right pick depends on the features you're after.",
+      "link": "https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/",
+      "image": "https://www.engadget.com/img/gallery/buying-airpods-as-a-christmas-gift-heres-how-to-pick-the-right-model/l-intro-1797095583.jpg",
+      "published": "2026-12-12T17:30:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "image": "",
+      "published": "2026-12-12T17:24:57Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Ledger tells Taproot users to move funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an…",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "image": "",
+      "published": "2026-12-12T17:20:14Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "10 popular gadgets and services that lost support in 2026",
+      "summary": "2026 brought a lot of changes to the tech landscape, including the sunsetting of various devices.",
+      "link": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
+      "image": "https://www.engadget.com/img/gallery/10-popular-gadgets-and-services-that-lost-support-in-2026/l-intro-1796230518.jpg",
+      "published": "2026-12-12T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These settings can help stop your smart TV from spying on you",
+      "summary": "In the alleged name of better recommendations and targeted ads, your smart TV is probably spying on you. Here's how to cut that off in the settings.",
+      "link": "https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/",
+      "image": "https://www.engadget.com/img/gallery/these-settings-can-help-stop-your-smart-tv-from-spying-on-you/l-intro-1796404926.jpg",
+      "published": "2026-12-12T17:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be…",
+      "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "image": "https://i.guim.co.uk/img/media/e0f396214eee36167d6dc43043c9013803feb65b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=052a36b1fb39e45986db705f668c7766",
+      "published": "2026-12-12T17:00:40Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to connect your Bluetooth headphones to your Nintendo Switch",
+      "summary": "Want to use Bluetooth headphones with your Nintendo Switch or Switch 2? Here's how to pair them, fix connection hiccups and work around mic and lag limits.",
+      "link": "https://www.engadget.com/2337940/how-to-connect-bluetooth-headphones-nintendo-switch/",
+      "image": "https://www.engadget.com/img/gallery/how-to-connect-your-bluetooth-headphones-to-your-nintendo-switch/l-intro-1796407658.jpg",
+      "published": "2026-12-12T17:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -29,6 +110,15 @@
       "published": "2026-12-12T16:15:00Z"
     },
     {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the…",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "image": "",
+      "published": "2026-12-12T16:00:00Z"
+    },
+    {
       "source": "Engadget",
       "category": "Tech",
       "title": "UTP vs. STP Ethernet cables: What's the difference, and which should you use?",
@@ -54,96 +144,6 @@
       "link": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
       "image": "https://www.engadget.com/img/gallery/try-this-if-your-youtube-subscriptions-arent-showing-up-in-your-feed/l-intro-1796386903.jpg",
       "published": "2026-12-12T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 tech gadgets that can help protect your packages from porch pirates",
-      "summary": "Video doorbells are just one way to keep your deliveries safe this season.",
-      "link": "https://www.engadget.com/2337912/tech-gadgets-protect-packages-from-porch-pirates/",
-      "image": "https://www.engadget.com/img/gallery/six-tech-gadgets-that-can-help-protect-your-packages-from-porch-pirates/l-intro-1796409329.jpg",
-      "published": "2026-12-12T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Director Brad Bird on Ray Gunn, AI and his advice to new animators",
-      "summary": "After more than 30 years, Bird's sci-fi noir is finally here.",
-      "link": "https://www.engadget.com/2344029/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/",
-      "image": "https://www.engadget.com/img/gallery/director-brad-bird-on-ray-gunn-ai-and-his-advice-to-new-animators/l-intro-1797022681.jpg",
-      "published": "2026-12-12T15:09:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Science",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between…",
-      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "image": "",
-      "published": "2026-12-12T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Do solar panels need to be in direct sunlight?",
-      "summary": "If your home doesn't get direct sunlight all day, here's what that means for solar panels and how to judge whether they're still worth the investment for you.",
-      "link": "https://www.engadget.com/2337920/do-solar-panels-need-direct-sunlight/",
-      "image": "https://www.engadget.com/img/gallery/do-solar-panels-need-to-be-in-direct-sunlight/l-intro-1796563683.jpg",
-      "published": "2026-12-12T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to use your phone to digitize old film negatives",
-      "summary": "With common household items and a phone, you can give film negatives new life.",
-      "link": "https://www.engadget.com/2337918/how-to-use-phone-digitize-old-film-negatives/",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-your-phone-to-digitize-old-film-negatives/l-intro-1796412773.jpg",
-      "published": "2026-12-12T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans?",
-      "summary": "While ChatGPT Plus and Pro subscriptions offer access to OpenAI's latest AI models and premium features, higher-priced tiers greatly expand what's included.",
-      "link": "https://www.engadget.com/2337907/chatgpt-plus-vs-pro-what-get-with-subscription-plans/",
-      "image": "https://www.engadget.com/img/gallery/chatgpt-plus-vs-pro-what-do-you-get-with-these-pricy-subscription-plans/l-intro-1796414692.jpg",
-      "published": "2026-12-12T14:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 new Googlebook features coming in the December 2026 software update",
-      "summary": "Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.",
-      "link": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
-      "image": "https://www.engadget.com/img/gallery/4-new-googlebook-features-coming-in-the-december-2026-software-update/l-intro-1796706452.jpg",
-      "published": "2026-12-12T14:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as…",
-      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "image": "",
-      "published": "2026-12-12T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What actually shows up on TSA's airport security body scanners?",
-      "summary": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
-      "link": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
-      "image": "https://www.engadget.com/img/gallery/what-actually-shows-up-on-tsas-airport-security-body-scanners/l-intro-1796411349.jpg",
-      "published": "2026-12-12T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your Windows laptop has the 'ran into a problem' screen and how to fix it",
-      "summary": "Here are some common issues that can cause it.",
-      "link": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
-      "image": "https://www.engadget.com/img/gallery/why-your-windows-laptop-has-the-ran-into-a-problem-screen-and-how-to-fix-it/l-intro-1796506333.jpg",
-      "published": "2026-12-12T13:45:00Z"
     }
   ]
 }
