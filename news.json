@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-12T18:00:48Z",
+  "edition": "2026-12-12T19:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
+      "summary": "Before launching into your next workout, you may want to understand what your Apple Watch's Readiness Score is trying to tell you about your body.",
+      "link": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+      "image": "https://www.engadget.com/img/gallery/dont-misread-your-apple-watchs-readiness-score-heres-what-it-means/l-intro-1796407168.jpg",
+      "published": "2026-12-12T18:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The hard drive shortage has a material cause you might not have expected",
+      "summary": "Data centers are the driving force, but a helium shortage isn't exactly helping.",
+      "link": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+      "image": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg",
+      "published": "2026-12-12T18:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "Should you disconnect portable solar panels from your power station overnight?",
+      "summary": "Putting your solar panels to bed is more trouble than it's worth.",
+      "link": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+      "image": "https://www.engadget.com/img/gallery/should-you-disconnect-portable-solar-panels-from-your-power-station-overnight/l-intro-1796243813.jpg",
+      "published": "2026-12-12T18:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.…",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "image": "",
+      "published": "2026-12-12T18:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "People are buying fewer PCs, and AMD is actually happy about this",
+      "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly.",
+      "link": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+      "image": "https://www.engadget.com/img/gallery/people-are-buying-fewer-pcs-and-amd-is-actually-happy-about-this/l-intro-1796799117.jpg",
+      "published": "2026-12-12T18:00:00Z"
+    },
     {
       "source": "CNET",
       "category": "Security",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2337938/nothing-phone-os-5-features-you-should-try/",
       "image": "https://www.engadget.com/img/gallery/5-nothing-phone-features-you-should-try-after-updating-to-nothing-os-5-0/l-intro-1796404170.jpg",
       "published": "2026-12-12T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What the check marks and symbols next to your Android text message mean",
-      "summary": "If you've ever wondered why some Android text messages show check marks and others don't, here's what those symbols mean and what makes them appear.",
-      "link": "https://www.engadget.com/2337936/android-text-messages-check-marks-symbols-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-the-check-marks-and-symbols-next-to-your-android-text-message-mean/l-intro-1796396777.jpg",
-      "published": "2026-12-12T16:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the…",
-      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "image": "",
-      "published": "2026-12-12T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "UTP vs. STP Ethernet cables: What's the difference, and which should you use?",
-      "summary": "Not all network cables are built the same. Before your next installation, it's worth understanding the differences between UTP and STP Ethernet cables.",
-      "link": "https://www.engadget.com/2337933/utp-vs-stp-ethernet-cables-differences/",
-      "image": "https://www.engadget.com/img/gallery/utp-vs-stp-ethernet-cables-whats-the-difference-and-which-should-you-use/l-intro-1796405888.jpg",
-      "published": "2026-12-12T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Your iPhone has a built-in gyroscope - here's what it's for",
-      "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
-      "link": "https://www.engadget.com/2337929/iphone-built-in-gyroscope-what-for/",
-      "image": "https://www.engadget.com/img/gallery/your-iphone-has-a-built-in-gyroscope-heres-what-its-for/l-intro-1796336998.jpg",
-      "published": "2026-12-12T15:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
-      "summary": "Missing uploads from channels you follow on YouTube? Between the moved Subs tab and algorithmic feeds, here's how to find and fix your subscription list.",
-      "link": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
-      "image": "https://www.engadget.com/img/gallery/try-this-if-your-youtube-subscriptions-arent-showing-up-in-your-feed/l-intro-1796386903.jpg",
-      "published": "2026-12-12T15:30:00Z"
     }
   ]
 }
