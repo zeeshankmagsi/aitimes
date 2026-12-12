@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-12T10:00:40Z",
+  "edition": "2026-12-12T11:00:42Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Security",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "image": "",
+      "published": "2026-12-12T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+      "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+      "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+      "image": "",
+      "published": "2026-12-12T10:30:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -102,28 +120,19 @@
     },
     {
       "source": "WIRED",
-      "category": "AI",
-      "title": "iRobot Promo Code: 15% Off",
-      "summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
-      "link": "https://www.wired.com/story/irobot-promo-code/",
+      "category": "Science",
+      "title": "Castlery Promo Codes: $600 Off for December 2026",
+      "summary": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
+      "link": "https://www.wired.com/story/castlery-promo-code/",
       "image": "",
       "published": "2026-12-12T06:00:00Z"
     },
     {
       "source": "WIRED",
       "category": "Tech",
-      "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
-      "summary": "Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and health products this…",
-      "link": "https://www.wired.com/story/walgreens-photo-coupon/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "50% Off Blue Apron Promo Codes | December 2026",
-      "summary": "Browse chef-curated meal plans, plus get $25 off with an exclusive Blue Apron coupon code, plus 50% off your first 2 orders, and more top coupons on WIRED.",
-      "link": "https://www.wired.com/story/blue-apron-coupon/",
+      "title": "Home Chef Promo Codes for December 2026",
+      "summary": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
+      "link": "https://www.wired.com/story/home-chef-promo-code/",
       "image": "",
       "published": "2026-12-12T06:00:00Z"
     },
@@ -133,15 +142,6 @@
       "title": "Ancestry Coupons│50% Off│December 2026",
       "summary": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
       "link": "https://www.wired.com/story/ancestry-coupon-codes/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Herman Miller Promo Codes: 40% Off December 2026",
-      "summary": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
-      "link": "https://www.wired.com/story/herman-miller-promo-code/",
       "image": "",
       "published": "2026-12-12T06:00:00Z"
     }
