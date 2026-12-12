@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-12T19:00:41Z",
+  "edition": "2026-12-12T20:00:50Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
+      "summary": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
+      "link": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+      "image": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/l-intro-1796661903.jpg",
+      "published": "2026-12-12T19:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "How do cybercriminals send spam emails from your own email address?",
+      "summary": "Got an email from your own address claiming you were hacked? Don't panic - here's how spoofing works and how to check if your account is safe.",
+      "link": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
+      "image": "https://www.engadget.com/img/gallery/how-do-cybercriminals-send-spam-emails-from-your-own-email-address/l-intro-1796661200.jpg",
+      "published": "2026-12-12T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
+      "summary": "Light up the world's nerdiest disco inferno.",
+      "link": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+      "image": "https://www.engadget.com/img/gallery/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/l-intro-1796415798.jpg",
+      "published": "2026-12-12T19:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image": "",
+      "published": "2026-12-12T19:13:02Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What does the toggle switch do on your GPU?",
+      "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
+      "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+      "image": "https://www.engadget.com/img/gallery/what-does-the-toggle-switch-do-on-your-gpu/l-intro-1796147370.jpg",
+      "published": "2026-12-12T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
       "image": "https://www.engadget.com/img/gallery/10-popular-gadgets-and-services-that-lost-support-in-2026/l-intro-1796230518.jpg",
       "published": "2026-12-12T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "These settings can help stop your smart TV from spying on you",
-      "summary": "In the alleged name of better recommendations and targeted ads, your smart TV is probably spying on you. Here's how to cut that off in the settings.",
-      "link": "https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/",
-      "image": "https://www.engadget.com/img/gallery/these-settings-can-help-stop-your-smart-tv-from-spying-on-you/l-intro-1796404926.jpg",
-      "published": "2026-12-12T17:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be…",
-      "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-      "image": "https://i.guim.co.uk/img/media/e0f396214eee36167d6dc43043c9013803feb65b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=052a36b1fb39e45986db705f668c7766",
-      "published": "2026-12-12T17:00:40Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to connect your Bluetooth headphones to your Nintendo Switch",
-      "summary": "Want to use Bluetooth headphones with your Nintendo Switch or Switch 2? Here's how to pair them, fix connection hiccups and work around mic and lag limits.",
-      "link": "https://www.engadget.com/2337940/how-to-connect-bluetooth-headphones-nintendo-switch/",
-      "image": "https://www.engadget.com/img/gallery/how-to-connect-your-bluetooth-headphones-to-your-nintendo-switch/l-intro-1796407658.jpg",
-      "published": "2026-12-12T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What's the difference between casting and screen mirroring on your TV?",
-      "summary": "One of these only projects the content from a single app of your choice, and the other will show everything on your screen.",
-      "link": "https://www.engadget.com/2337957/casting-vs-screen-mirroring-to-tv-differences/",
-      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-casting-and-screen-mirroring-on-your-tv/l-intro-1796659375.jpg",
-      "published": "2026-12-12T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 Nothing Phone features you should try after updating to Nothing OS 5.0",
-      "summary": "Nothing's OS 5.0 update may not have been groundbreaking, but it came with a bevy of new and exciting features that help improve the user experience.",
-      "link": "https://www.engadget.com/2337938/nothing-phone-os-5-features-you-should-try/",
-      "image": "https://www.engadget.com/img/gallery/5-nothing-phone-features-you-should-try-after-updating-to-nothing-os-5-0/l-intro-1796404170.jpg",
-      "published": "2026-12-12T16:30:00Z"
     }
   ]
 }
