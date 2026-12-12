@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-12T21:00:41Z",
+  "edition": "2026-12-12T22:00:40Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+      "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+      "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+      "image": "https://www.engadget.com/img/gallery/computers-hit-a-speed-wall-in-the-00s-but-the-tech-industry-adapted-heres-how/l-intro-1796672229.jpg",
+      "published": "2026-12-12T21:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
+      "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
+      "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-useful-one-ui-apps-built-into-your-samsung-galaxy-phone/l-intro-1796672023.jpg",
+      "published": "2026-12-12T21:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
+      "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
+      "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-ddr4-ram-over-ddr5-for-your-next-pc/l-intro-1796670752.jpg",
+      "published": "2026-12-12T21:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #811 on Sunday, Dec. 13, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-12T21:11:41Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "Are your smart home devices increasing your electric bill?",
+      "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
+      "link": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
+      "image": "https://www.engadget.com/img/gallery/are-your-smart-home-devices-increasing-your-electric-bill/l-intro-1796670098.jpg",
+      "published": "2026-12-12T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
       "image": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg",
       "published": "2026-12-12T18:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Should you disconnect portable solar panels from your power station overnight?",
-      "summary": "Putting your solar panels to bed is more trouble than it's worth.",
-      "link": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
-      "image": "https://www.engadget.com/img/gallery/should-you-disconnect-portable-solar-panels-from-your-power-station-overnight/l-intro-1796243813.jpg",
-      "published": "2026-12-12T18:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.…",
-      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "image": "",
-      "published": "2026-12-12T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "People are buying fewer PCs, and AMD is actually happy about this",
-      "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly.",
-      "link": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
-      "image": "https://www.engadget.com/img/gallery/people-are-buying-fewer-pcs-and-amd-is-actually-happy-about-this/l-intro-1796799117.jpg",
-      "published": "2026-12-12T18:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
-      "summary": "The more severe flaw was uncovered with the help of AI, and attacks have already hit more than 3,000 servers.",
-      "link": "https://www.cnet.com/tech/services-and-software/microsoft-patches-2-major-bugs-exploited-hackers-this-week/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2304464253.jpg",
-      "published": "2026-12-12T17:57:59Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Set up this custom Siri shortcut for peace of mind while driving",
-      "summary": "See how a custom Siri shortcut can help protect you during a traffic stop, and learn how to set it up on your iPhone before the next time you're pulled over.",
-      "link": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
-      "image": "https://www.engadget.com/img/gallery/set-up-this-custom-siri-shortcut-for-peace-of-mind-while-driving/l-intro-1796559059.jpg",
-      "published": "2026-12-12T17:45:00Z"
     }
   ]
 }
