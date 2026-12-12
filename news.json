@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-12T12:00:41Z",
+  "edition": "2026-12-12T13:00:42Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "For sale: Custom space program, ready to launch",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "published": "2026-12-12T12:11:14Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -12,12 +21,30 @@
     },
     {
       "source": "WIRED",
+      "category": "Science",
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+      "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "image": "",
+      "published": "2026-12-12T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
       "category": "AI",
       "title": "The Arctic Gets a Failing Report Card for 2026",
       "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
       "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
       "image": "",
       "published": "2026-12-12T11:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report…",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "image": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+      "published": "2026-12-12T11:22:22Z"
     },
     {
       "source": "BBC News",
@@ -65,6 +92,15 @@
       "published": "2026-12-12T10:30:00Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+      "summary": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastest-growing cities, it is normal for most…",
+      "link": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+      "image": "https://i.guim.co.uk/img/media/496157bb960f57455b6fa960faf442ec1e5f4250/160_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb65ff5c783ba53641725dacf12ea58c",
+      "published": "2026-12-12T10:00:33Z"
+    },
+    {
       "source": "The Register",
       "category": "Tech",
       "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
@@ -72,24 +108,6 @@
       "link": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
       "image": "https://image.theregister.com/?imageId=5316057&width=800",
       "published": "2026-12-12T08:33:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
-      "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
-      "link": "https://www.wired.com/story/uber-eats-promo-code/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
-      "summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
-      "link": "https://www.wired.com/story/adorama-promo-code/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
     },
     {
       "source": "WIRED",
@@ -124,24 +142,6 @@
       "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
       "summary": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
       "link": "https://www.wired.com/story/lowes-promo-code/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Reebok Discount Code: 15% Off: December 2026",
-      "summary": "Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.",
-      "link": "https://www.wired.com/story/reebok-discount-code/",
-      "image": "",
-      "published": "2026-12-12T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
-      "summary": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
-      "link": "https://www.wired.com/story/we-vibe-discount-code/",
       "image": "",
       "published": "2026-12-12T06:00:00Z"
     }
