@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-12T20:00:50Z",
+  "edition": "2026-12-12T21:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is considered a midrange graphics card?",
+      "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
+      "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
+      "image": "https://www.engadget.com/img/gallery/what-is-considered-a-midrange-graphics-card/l-intro-1796669200.jpg",
+      "published": "2026-12-12T20:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
+      "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
+      "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
+      "image": "https://www.engadget.com/img/gallery/your-iphone-can-work-with-carplay-to-track-your-parking-spots-heres-how/l-intro-1796667608.jpg",
+      "published": "2026-12-12T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
+      "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
+      "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
+      "image": "https://www.engadget.com/img/gallery/windows-has-a-hidden-god-mode-you-can-access-from-your-desktop/l-intro-1796664542.jpg",
+      "published": "2026-12-12T20:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to stop Apple Maps from using so much storage",
+      "summary": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
+      "link": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
+      "image": "https://www.engadget.com/img/gallery/how-to-stop-apple-maps-from-using-so-much-storage/l-intro-1796663401.jpg",
+      "published": "2026-12-12T20:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
       "image": "https://www.engadget.com/img/gallery/set-up-this-custom-siri-shortcut-for-peace-of-mind-while-driving/l-intro-1796559059.jpg",
       "published": "2026-12-12T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Buying AirPods as a Christmas gift? Here's how to pick the right model",
-      "summary": "The right pick depends on the features you're after.",
-      "link": "https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/",
-      "image": "https://www.engadget.com/img/gallery/buying-airpods-as-a-christmas-gift-heres-how-to-pick-the-right-model/l-intro-1797095583.jpg",
-      "published": "2026-12-12T17:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "image": "",
-      "published": "2026-12-12T17:24:57Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Ledger tells Taproot users to move funds",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an…",
-      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "image": "",
-      "published": "2026-12-12T17:20:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "10 popular gadgets and services that lost support in 2026",
-      "summary": "2026 brought a lot of changes to the tech landscape, including the sunsetting of various devices.",
-      "link": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
-      "image": "https://www.engadget.com/img/gallery/10-popular-gadgets-and-services-that-lost-support-in-2026/l-intro-1796230518.jpg",
-      "published": "2026-12-12T17:15:00Z"
     }
   ]
 }
