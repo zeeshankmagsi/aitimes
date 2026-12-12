@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-12T01:00:39Z",
+  "edition": "2026-12-12T02:00:48Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Tech Now",
+      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-12T01:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
@@ -81,15 +90,6 @@
       "link": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_c35ee6.jpg",
       "published": "2026-12-11T21:59:23Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin…",
-      "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "image": "https://image.theregister.com/?imageId=5298012&width=800",
-      "published": "2026-12-11T21:56:04Z"
     },
     {
       "source": "Engadget",
