@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-12T22:00:40Z",
+  "edition": "2026-12-12T23:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
+      "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
+      "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
+      "image": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
+      "published": "2026-12-12T22:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+      "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+      "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+      "image": "https://www.engadget.com/img/gallery/nothing-headphone-1-pro-vs-apple-airpods-max-2-how-do-they-compare/l-intro-1796422589.jpg",
+      "published": "2026-12-12T22:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+      "summary": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
+      "link": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+      "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-macbook-pro-battery/l-intro-1796672218.jpg",
+      "published": "2026-12-12T22:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "image": "",
       "published": "2026-12-12T19:13:02Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What does the toggle switch do on your GPU?",
-      "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
-      "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
-      "image": "https://www.engadget.com/img/gallery/what-does-the-toggle-switch-do-on-your-gpu/l-intro-1796147370.jpg",
-      "published": "2026-12-12T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
-      "summary": "Before launching into your next workout, you may want to understand what your Apple Watch's Readiness Score is trying to tell you about your body.",
-      "link": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
-      "image": "https://www.engadget.com/img/gallery/dont-misread-your-apple-watchs-readiness-score-heres-what-it-means/l-intro-1796407168.jpg",
-      "published": "2026-12-12T18:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The hard drive shortage has a material cause you might not have expected",
-      "summary": "Data centers are the driving force, but a helium shortage isn't exactly helping.",
-      "link": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
-      "image": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg",
-      "published": "2026-12-12T18:30:00Z"
     }
   ]
 }
