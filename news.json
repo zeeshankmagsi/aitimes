@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-11T23:00:53Z",
+  "edition": "2026-12-12T00:00:46Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "image": "",
+      "published": "2026-12-11T23:13:05Z"
+    },
     {
       "source": "CNET",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Matic-droid-close-up-crop.png",
       "published": "2026-12-11T21:19:18Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "image": "https://image.theregister.com/?imageId=5316242&width=800",
-      "published": "2026-12-11T21:14:28Z"
     }
   ]
 }
