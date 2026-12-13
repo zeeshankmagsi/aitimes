@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T11:00:45Z",
+  "edition": "2026-12-13T12:00:41Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "image": "",
+      "published": "2026-12-13T11:30:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -45,6 +54,15 @@
       "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
       "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=140&quality=85&auto=format&fit=max&s=fe7452e71949f63a20827cd3f742142f",
       "published": "2026-12-13T03:46:04Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "When is buying a smartwatch with a data plan worth the extra cost?",
+      "summary": "Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.",
+      "link": "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/",
+      "image": "https://www.engadget.com/img/gallery/when-is-buying-a-smartwatch-with-a-data-plan-worth-the-extra-cost/l-intro-1796324237.jpg",
+      "published": "2026-12-13T01:30:00Z"
     },
     {
       "source": "Engadget",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
       "image": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
       "published": "2026-12-12T22:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
-      "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
-      "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-      "image": "https://www.engadget.com/img/gallery/nothing-headphone-1-pro-vs-apple-airpods-max-2-how-do-they-compare/l-intro-1796422589.jpg",
-      "published": "2026-12-12T22:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
-      "summary": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
-      "link": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
-      "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-macbook-pro-battery/l-intro-1796672218.jpg",
-      "published": "2026-12-12T22:00:00Z"
     }
   ]
 }
