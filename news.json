@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T04:00:41Z",
+  "edition": "2026-12-13T05:00:44Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of…",
+      "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=140&quality=85&auto=format&fit=max&s=fe7452e71949f63a20827cd3f742142f",
+      "published": "2026-12-13T03:46:04Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
       "published": "2026-12-12T21:11:41Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Are your smart home devices increasing your electric bill?",
-      "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
-      "link": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
-      "image": "https://www.engadget.com/img/gallery/are-your-smart-home-devices-increasing-your-electric-bill/l-intro-1796670098.jpg",
-      "published": "2026-12-12T21:00:00Z"
     }
   ]
 }
