@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-13T18:00:41Z",
+  "edition": "2026-12-13T19:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your GPU is making noise (and when you need to worry)",
+      "summary": "GPUs will make noise when in use, but not all of these noises are desirable. Knowing why these noises occur can help you decide when it's a problem.",
+      "link": "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/",
+      "image": "https://www.engadget.com/img/gallery/why-your-gpu-is-making-noise-and-when-you-need-to-worry/l-intro-1796701332.jpg",
+      "published": "2026-12-13T18:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The reasons why you shouldn't use driver update software on your PC",
+      "summary": "With many drivers to maintain, using third-party software can be tempting, but that convenience may come with more headaches than they're worth.",
+      "link": "https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software/",
+      "image": "https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-use-driver-update-software-on-your-pc/l-intro-1796687878.jpg",
+      "published": "2026-12-13T18:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Some older Android phones just lost Android Auto privileges",
+      "summary": "You'll need Android 11 or higher to use Android Auto.",
+      "link": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
+      "image": "https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg",
+      "published": "2026-12-13T18:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to enable Secure Boot in Windows 11",
+      "summary": "A step-by-step guide to enabling Secure Boot.",
+      "link": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/",
+      "image": "https://www.engadget.com/img/gallery/how-to-enable-secure-boot-in-windows-11/l-intro-1796417773.jpg",
+      "published": "2026-12-13T18:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look",
+      "summary": "DJI’s Sky City stands out against the Shenzhen skyline. What’s inside is even more interesting.",
+      "link": "https://www.cnet.com/tech/dji-china-headquarters-sky-city/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_1256.jpg",
+      "published": "2026-12-13T18:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data/",
       "image": "https://www.engadget.com/img/gallery/6-unexpected-ways-companies-and-organizations-are-collecting-your-data/l-intro-1796640223.jpg",
       "published": "2026-12-13T15:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual…",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "image": "",
-      "published": "2026-12-13T15:34:23Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "My favorite albums of 2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as…",
-      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "image": "",
-      "published": "2026-12-13T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How much faster is an Apple TV over your smart TV's built-in hardware?",
-      "summary": "Now retailing for $299, the Apple TV is very often faster and nicer to use than the software that came with your smart TV - but how much faster is it exactly?",
-      "link": "https://www.engadget.com/2338792/how-much-faster-apple-tv-vs-smart-tv-built-in-hardware/",
-      "image": "https://www.engadget.com/img/gallery/how-much-faster-is-an-apple-tv-over-your-smart-tvs-built-in-hardware/l-intro-1796408847.jpg",
-      "published": "2026-12-13T15:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Science",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads:…",
-      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "image": "",
-      "published": "2026-12-13T15:28:44Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The common mistake that's filling your iPhone's storage (and how to fix it)",
-      "summary": "There are some obvious storage hogs on any iPhone, like photos and apps, but you might be forgetting one major source of storage-related headaches.",
-      "link": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/",
-      "image": "https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg",
-      "published": "2026-12-13T15:15:00Z"
     }
   ]
 }
