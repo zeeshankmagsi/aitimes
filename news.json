@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T08:00:45Z",
+  "edition": "2026-12-13T09:00:41Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "summary": "Have you tried turning it off and on again? Allow two days for a…",
+      "link": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "image": "https://image.theregister.com/?imageId=249462&width=800",
+      "published": "2026-12-13T08:33:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
       "image": "https://www.engadget.com/img/gallery/5-of-the-most-useful-one-ui-apps-built-into-your-samsung-galaxy-phone/l-intro-1796672023.jpg",
       "published": "2026-12-12T21:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
-      "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
-      "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-ddr4-ram-over-ddr5-for-your-next-pc/l-intro-1796670752.jpg",
-      "published": "2026-12-12T21:15:00Z"
     }
   ]
 }
