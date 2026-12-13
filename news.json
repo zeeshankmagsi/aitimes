@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-12T23:00:43Z",
+  "edition": "2026-12-13T00:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Change these accessibility settings on your MacBook for better pointer control",
+      "summary": "Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.",
+      "link": "https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/",
+      "image": "https://www.engadget.com/img/gallery/change-these-accessibility-settings-on-your-macbook-for-better-pointer-control/l-intro-1796676610.jpg",
+      "published": "2026-12-12T23:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What 'Ti' means on an NVIDIA graphics card",
+      "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
+      "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
+      "image": "https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
+      "published": "2026-12-12T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Security",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
       "image": "https://www.engadget.com/img/gallery/how-do-cybercriminals-send-spam-emails-from-your-own-email-address/l-intro-1796661200.jpg",
       "published": "2026-12-12T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
-      "summary": "Light up the world's nerdiest disco inferno.",
-      "link": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
-      "image": "https://www.engadget.com/img/gallery/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/l-intro-1796415798.jpg",
-      "published": "2026-12-12T19:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "image": "",
-      "published": "2026-12-12T19:13:02Z"
     }
   ]
 }
