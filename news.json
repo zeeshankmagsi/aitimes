@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-13T21:00:43Z",
+  "edition": "2026-12-13T22:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Is Amazon down or is it just your network? Here's how to check",
+      "summary": "Find out if an Amazon outage is behind your loading errors by checking user reports and official status pages, then work through simple fixes for your setup.",
+      "link": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/",
+      "image": "https://www.engadget.com/img/gallery/is-amazon-down-or-is-it-just-your-network-heres-how-to-check/l-intro-1796739618.jpg",
+      "published": "2026-12-13T21:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What to do if your Samsung Weather app is showing the wrong location",
+      "summary": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
+      "link": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
+      "image": "https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg",
+      "published": "2026-12-13T21:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
+      "summary": "Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.",
+      "link": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
+      "image": "https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg",
+      "published": "2026-12-13T21:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is Apple's iCloud Activation Lock and can it be removed?",
+      "summary": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
+      "link": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
+      "image": "https://www.engadget.com/img/gallery/what-is-apples-icloud-activation-lock-and-can-it-be-removed/l-intro-1796584447.jpg",
+      "published": "2026-12-13T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
       "image": "https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg",
       "published": "2026-12-13T18:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to enable Secure Boot in Windows 11",
-      "summary": "A step-by-step guide to enabling Secure Boot.",
-      "link": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/",
-      "image": "https://www.engadget.com/img/gallery/how-to-enable-secure-boot-in-windows-11/l-intro-1796417773.jpg",
-      "published": "2026-12-13T18:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look",
-      "summary": "DJI’s Sky City stands out against the Shenzhen skyline. What’s inside is even more interesting.",
-      "link": "https://www.cnet.com/tech/dji-china-headquarters-sky-city/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_1256.jpg",
-      "published": "2026-12-13T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What the little 'N' icon means on your Android device",
-      "summary": "If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.",
-      "link": "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg",
-      "published": "2026-12-13T17:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
-      "summary": "These little gifts prove good things come in small packages – no stocking required The best gifts under $10 The best gifts under $50 For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our full array of…",
-      "link": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
-      "image": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
-      "published": "2026-12-13T17:33:15Z"
     }
   ]
 }
