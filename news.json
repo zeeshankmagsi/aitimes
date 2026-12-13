@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-13T19:00:43Z",
+  "edition": "2026-12-13T20:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "What is Jellyfin used for?",
+      "summary": "Home media servers are all the rage now, aided by easy-to-use solutions like Plex and Emby. But there's a third option to consider: Jellyfin.",
+      "link": "https://www.engadget.com/2338960/what-jellyfin-used-for/",
+      "image": "https://www.engadget.com/img/gallery/what-is-jellyfin-used-for/l-intro-1796709456.jpg",
+      "published": "2026-12-13T19:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit…",
+      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "image": "",
+      "published": "2026-12-13T19:43:13Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 Android Auto settings that could be affecting your experience",
+      "summary": "Android Auto makes interacting with your phone on the go way easier, but a couple of settings tweaks here and there can make it even smoother.",
+      "link": "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/",
+      "image": "https://www.engadget.com/img/gallery/4-android-auto-settings-that-could-be-affecting-your-experience/l-intro-1796405795.jpg",
+      "published": "2026-12-13T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What to do when your Nintendo Switch won't charge",
+      "summary": "You can charge a Nintendo Switch by putting it on the dock or plugging in a cable but if neither works, here are some things to try before calling for help.",
+      "link": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
+      "image": "https://www.engadget.com/img/gallery/what-to-do-when-your-nintendo-switch-wont-charge/l-intro-1796399526.jpg",
+      "published": "2026-12-13T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to easily factory reset your MacBook Pro",
+      "summary": "Even Apple's flagship laptops can malfunction and a factory reset if the nuclear option when nothing else has worked. Thankfully, triggering one is easy.",
+      "link": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
+      "image": "https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg",
+      "published": "2026-12-13T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2338804/apple-said-macs-dont-need-touchscreens-what-changed/",
       "image": "https://www.engadget.com/img/gallery/apple-spent-years-saying-macs-didnt-need-touchscreens-so-what-changed/l-intro-1796679001.jpg",
       "published": "2026-12-13T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How much does it cost to replace an out-of-warranty Samsung Galaxy S25 battery?",
-      "summary": "A tired Galaxy S25 battery doesn't mean it's time for a new phone. Here's what a replacement runs once the warranty is over and what to know first.",
-      "link": "https://www.engadget.com/2338801/samsung-galaxy-s25-out-of-warranty-battery-replacement-cost/",
-      "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-samsung-galaxy-s25-battery/l-intro-1796419648.jpg",
-      "published": "2026-12-13T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The pros and cons to consider before installing smart home gadgets",
-      "summary": "Before you fill your home with connected lights, cameras and thermostats, here are the smart home pros and cons worth weighing so you spend your money wisely.",
-      "link": "https://www.engadget.com/2338800/consider-before-installing-smart-home-gadgets-pros-cons/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-to-consider-before-installing-smart-home-gadgets/l-intro-1796403701.jpg",
-      "published": "2026-12-13T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What the flashing orange light on your Ethernet port means",
-      "summary": "Your Ethernet port's blinking orange light isn't always a sign of trouble. Here's how to read the lights and check your real connection speed.",
-      "link": "https://www.engadget.com/2338798/ethernet-port-orange-flashing-light-meaning/",
-      "image": "https://www.engadget.com/img/gallery/what-the-flashing-orange-light-on-your-ethernet-port-means/l-intro-1796410125.jpg",
-      "published": "2026-12-13T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's how many security cameras you'll typically need for your home",
-      "summary": "There's no one-size-fits-all answer, but here's what to consider.",
-      "link": "https://www.engadget.com/2338796/amount-of-security-cameras-needed-for-home/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-many-security-cameras-youll-typically-need-for-your-home/l-intro-1796592710.jpg",
-      "published": "2026-12-13T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 unexpected ways companies and organizations are collecting your data",
-      "summary": "Think clearing browser cookies keeps you private? Your smart TV, car and grocery card are quietly logging your habits - here's how to limit it.",
-      "link": "https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data/",
-      "image": "https://www.engadget.com/img/gallery/6-unexpected-ways-companies-and-organizations-are-collecting-your-data/l-intro-1796640223.jpg",
-      "published": "2026-12-13T15:45:00Z"
     }
   ]
 }
