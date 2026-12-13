@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-13T10:00:41Z",
+  "edition": "2026-12-13T11:00:45Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+      "image": "",
+      "published": "2026-12-13T10:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+      "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs…",
+      "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+      "image": "",
+      "published": "2026-12-13T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
       "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-macbook-pro-battery/l-intro-1796672218.jpg",
       "published": "2026-12-12T22:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
-      "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
-      "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
-      "image": "https://www.engadget.com/img/gallery/computers-hit-a-speed-wall-in-the-00s-but-the-tech-industry-adapted-heres-how/l-intro-1796672229.jpg",
-      "published": "2026-12-12T21:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
-      "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
-      "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
-      "image": "https://www.engadget.com/img/gallery/5-of-the-most-useful-one-ui-apps-built-into-your-samsung-galaxy-phone/l-intro-1796672023.jpg",
-      "published": "2026-12-12T21:30:00Z"
     }
   ]
 }
