@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-13T20:00:41Z",
+  "edition": "2026-12-13T21:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 Android Auto apps for listening to music and podcasts",
+      "summary": "If you're looking for something to listen to on your next drive, there's more to Android Auto than just Spotify and YouTube Music.",
+      "link": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
+      "image": "https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg",
+      "published": "2026-12-13T20:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How far can Bluetooth actually reach? The real answer might surprise you",
+      "summary": "Bluetooth as it exists in most consumer electronics have an approximate range of 33 feet, but thick walls and other wireless devices nearby can hinder it.",
+      "link": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
+      "image": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
+      "published": "2026-12-13T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to listen to music on your Roku TV with the screen off",
+      "summary": "Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby.",
+      "link": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
+      "image": "https://www.engadget.com/img/gallery/how-to-listen-to-music-on-your-roku-tv-with-the-screen-off/l-intro-1796720227.jpg",
+      "published": "2026-12-13T20:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "What's the difference between malware, spyware and ransomware?",
+      "summary": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.",
+      "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
+      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg",
+      "published": "2026-12-13T20:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
       "image": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
       "published": "2026-12-13T17:33:15Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 ways to improve the audio quality on your Apple TV 4K",
-      "summary": "The Apple TV streaming box makes watching stuff simpler, but there are still a few settings that could make movies and shows sound a bit better.",
-      "link": "https://www.engadget.com/2338808/ways-to-improve-audio-quality-apple-tv-4k/",
-      "image": "https://www.engadget.com/img/gallery/4-ways-to-improve-the-audio-quality-on-your-apple-tv-4k/l-intro-1796415627.jpg",
-      "published": "2026-12-13T17:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "10 Samsung Galaxy tablet widgets you probably didn't realize existed",
-      "summary": "Aside from the obvious favorites, your Galaxy tablet has lots of widgets to make your home screen come alive with useful info and toggles.",
-      "link": "https://www.engadget.com/2337720/samsung-galaxy-tablet-widgets-didnt-realize-existed/",
-      "image": "https://www.engadget.com/img/gallery/10-samsung-galaxy-tablet-widgets-you-probably-didnt-realize-existed/l-intro-1796398255.jpg",
-      "published": "2026-12-13T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your CarPlay GPS is showing the wrong location (and how to fix it)",
-      "summary": "Find out why Apple CarPlay shows the wrong GPS location on your car screen, and learn what you can do to get your directions back on course for the next drive.",
-      "link": "https://www.engadget.com/2338807/apple-carplay-fix-wrong-gps-location/",
-      "image": "https://www.engadget.com/img/gallery/why-your-carplay-gps-is-showing-the-wrong-location-and-how-to-fix-it/l-intro-1796412534.jpg",
-      "published": "2026-12-13T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Apple spent years saying Macs didn't need touchscreens. So what changed?",
-      "summary": "Looks like Apple is in its experimental era.",
-      "link": "https://www.engadget.com/2338804/apple-said-macs-dont-need-touchscreens-what-changed/",
-      "image": "https://www.engadget.com/img/gallery/apple-spent-years-saying-macs-didnt-need-touchscreens-so-what-changed/l-intro-1796679001.jpg",
-      "published": "2026-12-13T17:00:00Z"
     }
   ]
 }
