@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-13T14:00:49Z",
+  "edition": "2026-12-13T15:00:42Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 limited-time perks you can get when you purchase a new Googlebook",
+      "summary": "Googlebook OS still has a long way to go to become a good laptop OS, but the devices come with perks that may remove some of the sting for early adopters.",
+      "link": "https://www.engadget.com/2338783/googlebook-limited-time-perks-buying-new/",
+      "image": "https://www.engadget.com/img/gallery/4-limited-time-perks-you-can-get-when-you-purchase-a-new-googlebook/l-intro-1796630371.jpg",
+      "published": "2026-12-13T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why iPhones sold in the US don't have a SIM card slot anymore (but European ones do)",
+      "summary": "Although Apple removed the SIM tray in the iPhone Duo globally, it's been gone from US models since the iPhone 14.",
+      "link": "https://www.engadget.com/2339154/iphones-sold-in-us-no-sim-card-reasons-why/",
+      "image": "https://www.engadget.com/img/gallery/why-iphones-sold-in-the-us-dont-have-a-sim-card-slot-anymore-but-european-ones-do/l-intro-1796720910.jpg",
+      "published": "2026-12-13T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How cold is too cold for your iPhone?",
+      "summary": "Using your iPhone in the freezing cold once or twice probably won't break it, but repeated exposure could mean premature battery replacement.",
+      "link": "https://www.engadget.com/2338777/iphone-too-cold-more-fragile-than-you-think/",
+      "image": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg",
+      "published": "2026-12-13T14:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Don't throw away your old Fire TV stick — use it for travel instead",
+      "summary": "Don't sit around watching basic cable on your next trip.",
+      "link": "https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel/",
+      "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fire-tv-stick-use-it-for-travel-instead/l-intro-1796580981.jpg",
+      "published": "2026-12-13T14:15:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -8,6 +44,15 @@
       "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd…",
       "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
       "image": "",
+      "published": "2026-12-13T14:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to clear your browser cache and cookies for just one website",
+      "summary": "You can clear the cache and cookies for a single site without wiping out your entire browser.",
+      "link": "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-and-cookies-for-just-one-website/l-intro-1796585600.jpg",
       "published": "2026-12-13T14:00:00Z"
     },
     {
@@ -99,51 +144,6 @@
       "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
       "image": "",
       "published": "2026-12-13T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "image": "",
-      "published": "2026-12-13T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-      "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "image": "",
-      "published": "2026-12-13T10:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs…",
-      "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "image": "",
-      "published": "2026-12-13T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Voyager 1 resumes talking to engineers after a computer reset",
-      "summary": "Have you tried turning it off and on again? Allow two days for a…",
-      "link": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
-      "image": "https://image.theregister.com/?imageId=249462&width=800",
-      "published": "2026-12-13T08:33:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Download with care: fake mobile apps can cost you dear",
-      "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him…",
-      "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-      "image": "https://i.guim.co.uk/img/media/c04fe207ec7c779f74130cd3c1ee1d624dde1649/1349_715_4090_3271/master/4090.jpg?width=140&quality=85&auto=format&fit=max&s=f055cff0c9576a0d4d77175d106e100c",
-      "published": "2026-12-13T07:00:01Z"
     }
   ]
 }
