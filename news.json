@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-13T00:00:44Z",
+  "edition": "2026-12-13T01:00:38Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+      "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+      "image": "https://www.engadget.com/img/gallery/which-nvidia-gpu-is-closest-to-the-xbox-series-x-the-answer-isnt-that-simple/l-intro-1796241677.jpg",
+      "published": "2026-12-13T00:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How cold is too cold for lithium-ion batteries?",
+      "summary": "Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous.",
+      "link": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+      "image": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-lithium-ion-batteries/l-intro-1796336049.jpg",
+      "published": "2026-12-13T00:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "8 iconic '90s and '00s phones every millennial remembers",
+      "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
+      "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+      "image": "https://www.engadget.com/img/gallery/8-iconic-90s-and-00s-phones-every-millennial-remembers/l-intro-1795813865.jpg",
+      "published": "2026-12-13T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 things you need to know before buying a drone",
+      "summary": "Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.",
+      "link": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+      "image": "https://www.engadget.com/img/gallery/4-things-you-need-to-know-before-buying-a-drone/l-intro-1796402917.jpg",
+      "published": "2026-12-13T00:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Ways to make your PlayStation 5 run faster",
+      "summary": "Your PlayStation 5 isn't broken. It just needs a few tweaks in the settings to run faster.",
+      "link": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
+      "image": "https://www.engadget.com/img/gallery/way-to-make-your-playstation-5-run-faster/l-intro-1795382851.jpg",
+      "published": "2026-12-12T23:45:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
       "image": "https://www.engadget.com/img/gallery/what-is-considered-a-midrange-graphics-card/l-intro-1796669200.jpg",
       "published": "2026-12-12T20:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
-      "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
-      "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
-      "image": "https://www.engadget.com/img/gallery/your-iphone-can-work-with-carplay-to-track-your-parking-spots-heres-how/l-intro-1796667608.jpg",
-      "published": "2026-12-12T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-      "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
-      "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
-      "image": "https://www.engadget.com/img/gallery/windows-has-a-hidden-god-mode-you-can-access-from-your-desktop/l-intro-1796664542.jpg",
-      "published": "2026-12-12T20:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to stop Apple Maps from using so much storage",
-      "summary": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
-      "link": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
-      "image": "https://www.engadget.com/img/gallery/how-to-stop-apple-maps-from-using-so-much-storage/l-intro-1796663401.jpg",
-      "published": "2026-12-12T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
-      "summary": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
-      "link": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-      "image": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/l-intro-1796661903.jpg",
-      "published": "2026-12-12T19:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "How do cybercriminals send spam emails from your own email address?",
-      "summary": "Got an email from your own address claiming you were hacked? Don't panic - here's how spoofing works and how to check if your account is safe.",
-      "link": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
-      "image": "https://www.engadget.com/img/gallery/how-do-cybercriminals-send-spam-emails-from-your-own-email-address/l-intro-1796661200.jpg",
-      "published": "2026-12-12T19:30:00Z"
     }
   ]
 }
