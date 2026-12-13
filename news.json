@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-13T17:00:42Z",
+  "edition": "2026-12-13T17:43:32Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
+      "summary": "These little gifts prove good things come in small packages – no stocking required The best gifts under $10 The best gifts under $50 For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our full array of…",
+      "link": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
+      "image": "https://i.guim.co.uk/img/media/44c544f3191c03d4623fc5f337df69386680fd45/0_0_1999_1600/master/1999.jpg?width=140&quality=85&auto=format&fit=max&s=d2ffcc0dc2cf8cf6c64482948a337db0",
+      "published": "2026-12-13T17:33:15Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 ways to improve the audio quality on your Apple TV 4K",
+      "summary": "The Apple TV streaming box makes watching stuff simpler, but there are still a few settings that could make movies and shows sound a bit better.",
+      "link": "https://www.engadget.com/2338808/ways-to-improve-audio-quality-apple-tv-4k/",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-improve-the-audio-quality-on-your-apple-tv-4k/l-intro-1796415627.jpg",
+      "published": "2026-12-13T17:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "10 Samsung Galaxy tablet widgets you probably didn't realize existed",
+      "summary": "Aside from the obvious favorites, your Galaxy tablet has lots of widgets to make your home screen come alive with useful info and toggles.",
+      "link": "https://www.engadget.com/2337720/samsung-galaxy-tablet-widgets-didnt-realize-existed/",
+      "image": "https://www.engadget.com/img/gallery/10-samsung-galaxy-tablet-widgets-you-probably-didnt-realize-existed/l-intro-1796398255.jpg",
+      "published": "2026-12-13T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your CarPlay GPS is showing the wrong location (and how to fix it)",
+      "summary": "Find out why Apple CarPlay shows the wrong GPS location on your car screen, and learn what you can do to get your directions back on course for the next drive.",
+      "link": "https://www.engadget.com/2338807/apple-carplay-fix-wrong-gps-location/",
+      "image": "https://www.engadget.com/img/gallery/why-your-carplay-gps-is-showing-the-wrong-location-and-how-to-fix-it/l-intro-1796412534.jpg",
+      "published": "2026-12-13T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Apple spent years saying Macs didn't need touchscreens. So what changed?",
+      "summary": "Looks like Apple is in its experimental era.",
+      "link": "https://www.engadget.com/2338804/apple-said-macs-dont-need-touchscreens-what-changed/",
+      "image": "https://www.engadget.com/img/gallery/apple-spent-years-saying-macs-didnt-need-touchscreens-so-what-changed/l-intro-1796679001.jpg",
+      "published": "2026-12-13T17:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
       "image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
       "published": "2026-12-13T15:00:07Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers…",
-      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "image": "",
-      "published": "2026-12-13T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What the small water drop icon means on your Samsung Galaxy phone",
-      "summary": "Here's how to fix the problem.",
-      "link": "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/",
-      "image": "https://www.engadget.com/img/gallery/what-the-small-water-drop-icon-means-on-your-samsung-galaxy-phone/l-intro-1796508943.jpg",
-      "published": "2026-12-13T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 limited-time perks you can get when you purchase a new Googlebook",
-      "summary": "Googlebook OS still has a long way to go to become a good laptop OS, but the devices come with perks that may remove some of the sting for early adopters.",
-      "link": "https://www.engadget.com/2338783/googlebook-limited-time-perks-buying-new/",
-      "image": "https://www.engadget.com/img/gallery/4-limited-time-perks-you-can-get-when-you-purchase-a-new-googlebook/l-intro-1796630371.jpg",
-      "published": "2026-12-13T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why iPhones sold in the US don't have a SIM card slot anymore (but European ones do)",
-      "summary": "Although Apple removed the SIM tray in the iPhone Duo globally, it's been gone from US models since the iPhone 14.",
-      "link": "https://www.engadget.com/2339154/iphones-sold-in-us-no-sim-card-reasons-why/",
-      "image": "https://www.engadget.com/img/gallery/why-iphones-sold-in-the-us-dont-have-a-sim-card-slot-anymore-but-european-ones-do/l-intro-1796720910.jpg",
-      "published": "2026-12-13T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How cold is too cold for your iPhone?",
-      "summary": "Using your iPhone in the freezing cold once or twice probably won't break it, but repeated exposure could mean premature battery replacement.",
-      "link": "https://www.engadget.com/2338777/iphone-too-cold-more-fragile-than-you-think/",
-      "image": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg",
-      "published": "2026-12-13T14:30:00Z"
     }
   ]
 }
