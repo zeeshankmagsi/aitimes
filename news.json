@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-13T12:00:41Z",
+  "edition": "2026-12-13T13:00:43Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday…",
+      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "image": "",
+      "published": "2026-12-13T13:00:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
+      "published": "2026-12-13T12:05:14Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "link": "https://www.wired.com/review/rocco-essential-fridge/",
+      "image": "",
+      "published": "2026-12-13T12:04:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+      "link": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+      "image": "",
+      "published": "2026-12-13T12:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
       "image": "https://www.engadget.com/img/gallery/4-things-you-need-to-know-before-buying-a-drone/l-intro-1796402917.jpg",
       "published": "2026-12-13T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Ways to make your PlayStation 5 run faster",
-      "summary": "Your PlayStation 5 isn't broken. It just needs a few tweaks in the settings to run faster.",
-      "link": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/",
-      "image": "https://www.engadget.com/img/gallery/way-to-make-your-playstation-5-run-faster/l-intro-1795382851.jpg",
-      "published": "2026-12-12T23:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Change these accessibility settings on your MacBook for better pointer control",
-      "summary": "Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.",
-      "link": "https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/",
-      "image": "https://www.engadget.com/img/gallery/change-these-accessibility-settings-on-your-macbook-for-better-pointer-control/l-intro-1796676610.jpg",
-      "published": "2026-12-12T23:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What 'Ti' means on an NVIDIA graphics card",
-      "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
-      "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-      "image": "https://www.engadget.com/img/gallery/what-ti-means-on-an-nvidia-graphics-card/l-intro-1796418509.jpg",
-      "published": "2026-12-12T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
-      "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
-      "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
-      "image": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
-      "published": "2026-12-12T22:30:00Z"
     }
   ]
 }
