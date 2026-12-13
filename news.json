@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T17:43:32Z",
+  "edition": "2026-12-13T18:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What the little 'N' icon means on your Android device",
+      "summary": "If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.",
+      "link": "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/",
+      "image": "https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg",
+      "published": "2026-12-13T17:45:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/",
       "image": "https://www.engadget.com/img/gallery/the-common-mistake-thats-filling-your-iphones-storage-and-how-to-fix-it/l-intro-1796458186.jpg",
       "published": "2026-12-13T15:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
-      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half…",
-      "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-      "image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=6516fa5f0931f88676d0361a90758f6a",
-      "published": "2026-12-13T15:00:07Z"
     }
   ]
 }
