@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T07:00:43Z",
+  "edition": "2026-12-13T08:00:45Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Download with care: fake mobile apps can cost you dear",
+      "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children Your son wants to play Roblox on your phone. You don’t have the app installed so you hand over the handset and let him…",
+      "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+      "image": "https://i.guim.co.uk/img/media/c04fe207ec7c779f74130cd3c1ee1d624dde1649/1349_715_4090_3271/master/4090.jpg?width=140&quality=85&auto=format&fit=max&s=f055cff0c9576a0d4d77175d106e100c",
+      "published": "2026-12-13T07:00:01Z"
+    },
     {
       "source": "The Guardian",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
       "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-ddr4-ram-over-ddr5-for-your-next-pc/l-intro-1796670752.jpg",
       "published": "2026-12-12T21:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #811 on Sunday, Dec. 13, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-12T21:11:41Z"
     }
   ]
 }
