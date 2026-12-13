@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-13T01:00:38Z",
+  "edition": "2026-12-13T02:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The biggest issues with using OLED TVs as PC monitors",
+      "summary": "An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.",
+      "link": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "image": "https://www.engadget.com/img/gallery/the-biggest-issues-with-using-oled-tvs-as-pc-monitors/l-intro-1796663095.jpg",
+      "published": "2026-12-13T01:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
       "image": "https://www.engadget.com/img/gallery/are-your-smart-home-devices-increasing-your-electric-bill/l-intro-1796670098.jpg",
       "published": "2026-12-12T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is considered a midrange graphics card?",
-      "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
-      "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
-      "image": "https://www.engadget.com/img/gallery/what-is-considered-a-midrange-graphics-card/l-intro-1796669200.jpg",
-      "published": "2026-12-12T20:45:00Z"
     }
   ]
 }
