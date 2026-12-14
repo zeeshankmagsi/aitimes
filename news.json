@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-14T06:00:42Z",
+  "edition": "2026-12-14T07:00:48Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible…",
+      "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+      "image": "https://image.theregister.com/?imageId=247949&width=800",
+      "published": "2026-12-14T06:29:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for…",
+      "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "image": "https://image.theregister.com/?imageId=5316312&width=800",
+      "published": "2026-12-14T06:12:56Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
       "image": "https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg",
       "published": "2026-12-13T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What to consider when using a portable projector in your home theater",
-      "summary": "There's more to setting up a portable home theater than finding a blank wall and pressing play.",
-      "link": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
-      "image": "https://www.engadget.com/img/gallery/what-to-consider-when-using-a-portable-projector-in-your-home-theater/l-intro-1796636972.jpg",
-      "published": "2026-12-13T22:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-      "summary": "Bad update, not a cyberattack, was the cause of 11-hour…",
-      "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-      "image": "https://image.theregister.com/?imageId=257741&width=800",
-      "published": "2026-12-13T22:22:10Z"
     }
   ]
 }
