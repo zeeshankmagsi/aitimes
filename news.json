@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-14T00:00:58Z",
+  "edition": "2026-12-14T01:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
+      "summary": "Windows.old is likely the culprit.",
+      "link": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+      "image": "https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg",
+      "published": "2026-12-14T00:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
+      "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+      "image": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
+      "published": "2026-12-14T00:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Never do these 10 things while on public Wi-Fi",
+      "summary": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.",
+      "link": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
+      "image": "https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg",
+      "published": "2026-12-14T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What happens when you plug too many things into your USB ports",
+      "summary": "You'll want to use powered USB hubs if you have a lot of devices to connect.",
+      "link": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
+      "image": "https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg",
+      "published": "2026-12-14T00:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why you need to stop blindly scanning public QR codes (and what to check first)",
+      "summary": "Tempted to scan a mystery QR code you spot in the wild? Maybe don't.",
+      "link": "https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes/",
+      "image": "https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg",
+      "published": "2026-12-13T23:45:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
       "image": "https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg",
       "published": "2026-12-13T21:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is Apple's iCloud Activation Lock and can it be removed?",
-      "summary": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
-      "link": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
-      "image": "https://www.engadget.com/img/gallery/what-is-apples-icloud-activation-lock-and-can-it-be-removed/l-intro-1796584447.jpg",
-      "published": "2026-12-13T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 Android Auto apps for listening to music and podcasts",
-      "summary": "If you're looking for something to listen to on your next drive, there's more to Android Auto than just Spotify and YouTube Music.",
-      "link": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
-      "image": "https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg",
-      "published": "2026-12-13T20:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How far can Bluetooth actually reach? The real answer might surprise you",
-      "summary": "Bluetooth as it exists in most consumer electronics have an approximate range of 33 feet, but thick walls and other wireless devices nearby can hinder it.",
-      "link": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
-      "image": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
-      "published": "2026-12-13T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to listen to music on your Roku TV with the screen off",
-      "summary": "Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby.",
-      "link": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
-      "image": "https://www.engadget.com/img/gallery/how-to-listen-to-music-on-your-roku-tv-with-the-screen-off/l-intro-1796720227.jpg",
-      "published": "2026-12-13T20:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "What's the difference between malware, spyware and ransomware?",
-      "summary": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.",
-      "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
-      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg",
-      "published": "2026-12-13T20:00:00Z"
     }
   ]
 }
