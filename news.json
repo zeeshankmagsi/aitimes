@@ -1,14 +1,14 @@
 {
-  "edition": "2026-12-14T09:00:45Z",
+  "edition": "2026-12-14T10:00:43Z",
   "stories": [
     {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
-      "published": "2026-12-14T08:05:06Z"
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-14T09:52:15Z"
     },
     {
       "source": "The Guardian",
@@ -17,7 +17,25 @@
       "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and…",
       "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
       "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
-      "published": "2026-12-14T07:54:06Z"
+      "published": "2026-12-14T09:35:13Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+      "summary": "AI does Apple better than Apple does…",
+      "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "image": "https://image.theregister.com/?imageId=1685778&width=800",
+      "published": "2026-12-14T09:31:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+      "published": "2026-12-14T08:05:06Z"
     },
     {
       "source": "The Register",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
       "image": "https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg",
       "published": "2026-12-14T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why you need to stop blindly scanning public QR codes (and what to check first)",
-      "summary": "Tempted to scan a mystery QR code you spot in the wild? Maybe don't.",
-      "link": "https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes/",
-      "image": "https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg",
-      "published": "2026-12-13T23:45:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-13T23:34:11Z"
     }
   ]
 }
