@@ -1,14 +1,23 @@
 {
-  "edition": "2026-12-14T08:00:42Z",
+  "edition": "2026-12-14T09:00:45Z",
   "stories": [
     {
       "source": "The Guardian",
       "category": "Security",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-      "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc",
-      "published": "2026-12-14T07:41:12Z"
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
+      "published": "2026-12-14T08:05:06Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+      "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
+      "published": "2026-12-14T07:54:06Z"
     },
     {
       "source": "The Register",
@@ -30,12 +39,12 @@
     },
     {
       "source": "The Guardian",
-      "category": "AI",
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "image": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=c251eb41ed4400e499b2432317f5a407",
-      "published": "2026-12-14T05:10:05Z"
+      "category": "Tech",
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work,…",
+      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
+      "published": "2026-12-14T06:00:27Z"
     },
     {
       "source": "The Register",
@@ -135,15 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
       "image": "",
       "published": "2026-12-13T23:34:11Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 downsides of switching from Google to Microsoft",
-      "summary": "Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.",
-      "link": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
-      "image": "https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg",
-      "published": "2026-12-13T23:30:00Z"
     }
   ]
 }
