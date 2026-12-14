@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-14T16:00:47Z",
+  "edition": "2026-12-14T17:00:46Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark…",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "image": "",
+      "published": "2026-12-14T17:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why you should never turn off your PC during a Windows update",
+      "summary": "Mixing old and new system files is never a good idea.",
+      "link": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-turn-off-your-pc-during-a-windows-update/l-intro-1796749285.jpg",
+      "published": "2026-12-14T16:45:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Security",
+      "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+      "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+      "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg",
+      "published": "2026-12-14T16:36:36Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can make your MacBook pointer easier to see with just a few clicks",
+      "summary": "Your Mac has a built-in tool to change how your cursor looks, plus a few other neat tricks.",
+      "link": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/",
+      "image": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
+      "published": "2026-12-14T16:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Merriam-Webster’s 2026 Word of the Year Is a Reminder You Still Have Control in the Age of AI",
+      "summary": "‘Agency’ encapsulates both new trepidation and an important resolution.",
+      "link": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1497735754.jpg",
+      "published": "2026-12-14T16:07:03Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -13,8 +58,8 @@
     {
       "source": "The Verge",
       "category": "Tech",
-      "title": "The PlayStation 5 and PS5 Pro are back in stock",
-      "summary": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered…",
+      "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
+      "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can…",
       "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
       "image": "",
       "published": "2026-12-14T15:59:39Z"
@@ -29,15 +74,6 @@
       "published": "2026-12-14T15:57:56Z"
     },
     {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Your Friendly Neighborhood Spider-Man is turning on the dark.",
-      "summary": "In the first trailer for Disney Plus' Your Friendly Spider-Man, Peter Parker has a meet-cute with the alien symbiote, Venom. Of course, the black suit looks cool and seems to be a big help as Spidey takes on Doc Ock, Electro, and other…",
-      "link": "https://www.theverge.com/entertainment/1055701/your-friendly-neighborhood-spider-man-season-2-trailer-premiere-date",
-      "image": "",
-      "published": "2026-12-14T15:55:10Z"
-    },
-    {
       "source": "Engadget",
       "category": "Tech",
       "title": "Don't replace your slow laptop yet – do this instead",
@@ -45,6 +81,15 @@
       "link": "https://www.engadget.com/2339426/slow-laptop-dont-replace-do-this-instead/",
       "image": "https://www.engadget.com/img/gallery/dont-replace-your-slow-laptop-yet-do-this-instead/l-intro-1796747253.jpg",
       "published": "2026-12-14T15:45:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
+      "summary": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
+      "link": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg",
+      "published": "2026-12-14T15:41:05Z"
     },
     {
       "source": "Ars Technica",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2344950/nothing-ear-note-review/",
       "image": "https://www.engadget.com/img/gallery/nothing-ear-note-review-great-case-unfinished-software/l-intro-1797257658.jpg",
       "published": "2026-12-14T15:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "summary": "\"We look forward to working with…",
-      "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-1152x648.jpg",
-      "published": "2026-12-14T14:59:03Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-      "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’ In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
-      "image": "https://i.guim.co.uk/img/media/fde69296de6af13d74b7d228d2fac0f46182e9ad/226_0_1774_1419/master/1774.jpg?width=140&quality=85&auto=format&fit=max&s=459893829079fcf50e611aff8f260b59",
-      "published": "2026-12-14T14:41:21Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-      "image": "https://image.theregister.com/?imageId=5315749&width=800",
-      "published": "2026-12-14T14:31:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Outlook has an easy way to mass-delete all your emails",
-      "summary": "Clearing out Outlook doesn't have to take forever. Here's how to delete every email at once, wipe Deleted Items and reclaim storage space from your account.",
-      "link": "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/",
-      "image": "https://www.engadget.com/img/gallery/outlook-has-an-easy-way-to-mass-delete-all-your-emails/l-intro-1796739062.jpg",
-      "published": "2026-12-14T14:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to clear the browsing history on your Amazon account (and why you should)",
-      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
-      "link": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
-      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
-      "published": "2026-12-14T13:45:00Z"
     }
   ]
 }
