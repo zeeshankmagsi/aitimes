@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-14T04:00:49Z",
+  "edition": "2026-12-14T05:00:41Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-14T04:45:19Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2338825/how-get-better-results-claude/",
       "image": "https://www.engadget.com/img/gallery/how-to-get-better-results-from-claude/l-intro-1796670324.jpg",
       "published": "2026-12-13T22:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
-      "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more. If so, these are some phones to consider.",
-      "link": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
-      "image": "https://www.engadget.com/img/gallery/5-android-phones-with-more-ram-than-the-samsung-galaxy-s26/l-intro-1796367858.jpg",
-      "published": "2026-12-13T22:00:00Z"
     }
   ]
 }
