@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-14T14:00:54Z",
+  "edition": "2026-12-14T15:00:47Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time.…",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "image": "",
+      "published": "2026-12-14T15:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "First Love is the most charming synth I’ve played in a long time",
+      "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems…",
+      "link": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
+      "image": "",
+      "published": "2026-12-14T15:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "image": "https://image.theregister.com/?imageId=5315749&width=800",
+      "published": "2026-12-14T14:31:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Outlook has an easy way to mass-delete all your emails",
+      "summary": "Clearing out Outlook doesn't have to take forever. Here's how to delete every email at once, wipe Deleted Items and reclaim storage space from your account.",
+      "link": "https://www.engadget.com/2339146/outlook-mass-delete-all-emails-easy-way/",
+      "image": "https://www.engadget.com/img/gallery/outlook-has-an-easy-way-to-mass-delete-all-your-emails/l-intro-1796739062.jpg",
+      "published": "2026-12-14T14:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -9,6 +45,15 @@
       "link": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
       "image": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
       "published": "2026-12-14T13:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+      "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker…",
+      "link": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+      "image": "https://image.theregister.com/?imageId=226090&width=800",
+      "published": "2026-12-14T13:34:00Z"
     },
     {
       "source": "The Guardian",
@@ -92,58 +137,13 @@
       "published": "2026-12-14T12:00:59Z"
     },
     {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The best games of 2026",
-      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games…",
-      "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-      "image": "",
-      "published": "2026-12-14T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "image": "",
-      "published": "2026-12-14T12:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
-      "summary": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the…",
-      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
-      "published": "2026-12-14T11:35:29Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Remember Gumtree? Time to change that password",
-      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major…",
-      "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
-      "image": "https://image.theregister.com/?imageId=5303188&width=800",
-      "published": "2026-12-14T11:33:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "image": "",
-      "published": "2026-12-14T11:30:00Z"
-    },
-    {
       "source": "The Guardian",
       "category": "AI",
-      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-      "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "image": "https://i.guim.co.uk/img/media/18996d308ec5c9d47ca2d020d0e27ed42cf8f744/207_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=c787667590cbad7e29c5808fb9461186",
-      "published": "2026-12-14T11:20:45Z"
+      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
+      "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now…",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
+      "image": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=04d6be922a07c3fe6403b0734451f28d",
+      "published": "2026-12-14T12:00:52Z"
     }
   ]
 }
