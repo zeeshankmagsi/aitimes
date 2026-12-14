@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-14T20:00:52Z",
+  "edition": "2026-12-14T21:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the…",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "image": "",
+      "published": "2026-12-14T20:48:44Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "Was Spinal Tap Wrong About the Drummer Curse? A New Study Has the Answer",
+      "summary": "The movie’s running gag of losing multiple drummers is actually the least likely turn of events.",
+      "link": "https://www.cnet.com/culture/entertainment/was-spinal-tap-wrong-about-the-drummer-curse-a-new-study-has-the-answer/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-509833671.jpg",
+      "published": "2026-12-14T20:30:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "The looming shortage of astronaut transportation is no longer theoretical",
+      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
+      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
+      "published": "2026-12-14T20:12:41Z"
+    },
     {
       "source": "OpenAI",
       "category": "AI",
@@ -11,9 +38,18 @@
       "published": "2026-12-14T20:00:00Z"
     },
     {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+      "link": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "image": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
+      "published": "2026-12-14T19:51:45Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "Tech",
-      "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
       "summary": "Tooling and permissions issues led to a delay in automated recovery.",
       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
@@ -47,6 +83,15 @@
       "published": "2026-12-14T19:30:00Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "image": "https://image.theregister.com/?imageId=5304014&width=800",
+      "published": "2026-12-14T19:15:00Z"
+    },
+    {
       "source": "CNET",
       "category": "AI",
       "title": "I Took Apple’s New ‘Health Age’ Test in iOS 27.3 and It Was Brutally Honest",
@@ -74,6 +119,15 @@
       "published": "2026-12-14T19:00:11Z"
     },
     {
+      "source": "IEEE Spectrum",
+      "category": "Tech",
+      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+      "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a…",
+      "link": "https://spectrum.ieee.org/tryengineering-at-20",
+      "image": "https://spectrum.ieee.org/media-library/a-group-of-teenage-boys-working-together-in-a-classroom-to-construct-their-own-tabletop-wind-turbine-model.jpg?id=68924915&width=980",
+      "published": "2026-12-14T19:00:01Z"
+    },
+    {
       "source": "The Verge",
       "category": "AI",
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
       "image": "https://www.engadget.com/img/gallery/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026/l-intro-1796684310.jpg",
       "published": "2026-12-14T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "ChatGPT can now use your computer while you tell it what to do",
-      "summary": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
-      "link": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
-      "image": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/l-intro-1797273979.jpg",
-      "published": "2026-12-14T19:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
-      "summary": "The assistive-focused tool is very different from agentic Dots, and can click, scroll and operate your OS at a distance.",
-      "link": "https://www.cnet.com/tech/services-and-software/openai-chatgpt-skydive-mac-tool-voice-control/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Product-Image.png",
-      "published": "2026-12-14T19:00:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-      "summary": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
-      "link": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09798.jpg",
-      "published": "2026-12-14T18:56:49Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-      "summary": "Gemini Agent is a \"personal, proactive and powerful way to get things done in one continuous…",
-      "link": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-      "image": "https://www.engadget.com/img/gallery/google-is-taking-a-page-from-the-muse-playbook-with-its-new-gemini-agent/l-intro-1797274305.jpg",
-      "published": "2026-12-14T18:52:47Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Apple just launched a revamped Health app – here’s what’s new",
-      "summary": "Historically a rather bare-bones app, Health now has more actionable insights.",
-      "link": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg",
-      "published": "2026-12-14T18:40:41Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
-      "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
-      "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
-      "image": "",
-      "published": "2026-12-14T18:32:41Z"
     }
   ]
 }
