@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-14T05:00:41Z",
+  "edition": "2026-12-14T06:00:42Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "image": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=c251eb41ed4400e499b2432317f5a407",
+      "published": "2026-12-14T05:10:05Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
+      "summary": "ICANN officer points out that European courts are weakening DNS…",
+      "link": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
+      "image": "https://image.theregister.com/?imageId=5316304&width=800",
+      "published": "2026-12-14T04:50:21Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -120,30 +138,12 @@
     },
     {
       "source": "The Register",
-      "category": "AI",
+      "category": "Security",
       "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-      "summary": "Looks like a bad update is the cause rather than an AI-powered…",
+      "summary": "Bad update, not a cyberattack, was the cause of 11-hour…",
       "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
       "image": "https://image.theregister.com/?imageId=257741&width=800",
       "published": "2026-12-13T22:22:10Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-      "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us…",
-      "link": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-      "image": "https://i.guim.co.uk/img/media/39315886bd6d22fce36c1249c9ce152e0d5d9375/66_0_2359_1887/master/2359.jpg?width=140&quality=85&auto=format&fit=max&s=33635aef5949b6278841ac99c4ee7bb1",
-      "published": "2026-12-13T22:15:47Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to get better results from Claude",
-      "summary": "With these tips, you'll be a Claude pro before long.",
-      "link": "https://www.engadget.com/2338825/how-get-better-results-claude/",
-      "image": "https://www.engadget.com/img/gallery/how-to-get-better-results-from-claude/l-intro-1796670324.jpg",
-      "published": "2026-12-13T22:15:00Z"
     }
   ]
 }
