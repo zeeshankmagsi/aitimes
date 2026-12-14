@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-14T10:00:43Z",
+  "edition": "2026-12-14T11:00:46Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+      "link": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "image": "",
+      "published": "2026-12-14T10:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions…",
+      "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "image": "",
+      "published": "2026-12-14T10:36:50Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
+      "summary": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of…",
+      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
+      "published": "2026-12-14T10:03:54Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+      "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "image": "",
+      "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "image": "",
+      "published": "2026-12-14T10:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -13,8 +58,8 @@
     {
       "source": "The Guardian",
       "category": "Tech",
-      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-      "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and…",
+      "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook,…",
       "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
       "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
       "published": "2026-12-14T09:35:13Z"
@@ -99,51 +144,6 @@
       "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
       "image": "https://image.theregister.com/?imageId=5316296&width=800",
       "published": "2026-12-14T01:08:39Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What personal computers looked like in the '80s vs. today",
-      "summary": "PC pricing, power and aesthetics have changed drastically since the 1980s.",
-      "link": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
-      "image": "https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg",
-      "published": "2026-12-14T01:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
-      "summary": "Windows.old is likely the culprit.",
-      "link": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
-      "image": "https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg",
-      "published": "2026-12-14T00:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
-      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
-      "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
-      "image": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
-      "published": "2026-12-14T00:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Never do these 10 things while on public Wi-Fi",
-      "summary": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.",
-      "link": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
-      "image": "https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg",
-      "published": "2026-12-14T00:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What happens when you plug too many things into your USB ports",
-      "summary": "You'll want to use powered USB hubs if you have a lot of devices to connect.",
-      "link": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
-      "image": "https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg",
-      "published": "2026-12-14T00:00:00Z"
     }
   ]
 }
