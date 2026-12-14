@@ -1,6 +1,114 @@
 {
-  "edition": "2026-12-14T21:00:48Z",
+  "edition": "2026-12-14T22:00:54Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th,…",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "image": "",
+      "published": "2026-12-14T22:00:00Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "Tech",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "image": "",
+      "published": "2026-12-14T21:49:44Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
+      "published": "2026-12-14T21:38:06Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "summary": "\"The booster is meant to land with tiny…",
+      "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
+      "published": "2026-12-14T21:28:02Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Claude can build widgets for iOS and Android devices",
+      "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+      "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "image": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
+      "published": "2026-12-14T21:21:53Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
+      "published": "2026-12-14T21:18:21Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "summary": "From break-in to webshell and SYSTEM-level execution in under 13…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "image": "https://image.theregister.com/?imageId=5304691&width=800",
+      "published": "2026-12-14T21:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "TikTok Creators Bring ‘Avengers: Doomsday’ Videos to Disney Plus",
+      "summary": "TikTok videos will appear on Disney Plus, and it’s all starting with Avengers: Doomsday.",
+      "link": "https://www.cnet.com/tech/services-and-software/tiktok-avengers-doomsday-videos-disney-plus/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/avengers-doomsday-dr-doom-key-art.jpg",
+      "published": "2026-12-14T21:02:06Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+      "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
+      "published": "2026-12-14T21:00:25Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Where did the Roku Channel go? Here's what you need to know",
+      "summary": "Where did the Roku Channel go? It hasn't actually disappeared.",
+      "link": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
+      "image": "https://www.engadget.com/img/gallery/where-did-the-roku-channel-go-heres-what-you-need-to-know/l-intro-1796979867.jpg",
+      "published": "2026-12-14T21:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+      "summary": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
+      "link": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+      "image": "https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/l-intro-1797281697.jpg",
+      "published": "2026-12-14T20:55:53Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Apple Delays Its Always-Listening Siri Recap and Live Rewind Features",
+      "summary": "The AI memory-jogging features for are a no-show in today’s iOS 27.3 release, but you can still try them in public and dev betas.",
+      "link": "https://www.cnet.com/tech/apple-siri-recap-live-rewind-delay/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AudioIntelligence.jpg",
+      "published": "2026-12-14T20:50:47Z"
+    },
     {
       "source": "The Verge",
       "category": "Science",
@@ -9,6 +117,15 @@
       "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
       "image": "",
       "published": "2026-12-14T20:48:44Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "summary": "The play's the thing, wherein we'll catch the model…",
+      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "image": "https://image.theregister.com/?imageId=5316547&width=800",
+      "published": "2026-12-14T20:36:27Z"
     },
     {
       "source": "CNET",
@@ -27,123 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
       "published": "2026-12-14T20:12:41Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "image": "",
-      "published": "2026-12-14T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-      "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
-      "link": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-      "image": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
-      "published": "2026-12-14T19:51:45Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-      "published": "2026-12-14T19:47:27Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-      "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-      "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg",
-      "published": "2026-12-14T19:42:07Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "One label is about to change how you shop online",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing…",
-      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "image": "",
-      "published": "2026-12-14T19:41:50Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why you should avoid pressing your router's reset button instead of the power button",
-      "summary": "Power cycling your router is a normal step, but make sure you use the right button for it.",
-      "link": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-avoid-pressing-your-routers-reset-button-instead-of-the-power-button/l-intro-1796751738.jpg",
-      "published": "2026-12-14T19:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "image": "https://image.theregister.com/?imageId=5304014&width=800",
-      "published": "2026-12-14T19:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "I Took Apple’s New ‘Health Age’ Test in iOS 27.3 and It Was Brutally Honest",
-      "summary": "In iOS 27.3, Apple’s Health app gets a redesign that includes a series of tests to measure health against your actual age.",
-      "link": "https://www.cnet.com/tech/i-took-apples-new-health-age-test-in-ios-27-3-and-it-was-brutally-honest/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/261001_CLEAN_One-More-Thing-Apple-Watch-Health-App-Health-Age_v1-1.jpg",
-      "published": "2026-12-14T19:05:33Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
-      "summary": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
-      "link": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/f12f0ef6-446d-41ac-b649-ac3ebb91955b.jpg",
-      "published": "2026-12-14T19:05:23Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
-      "summary": "With AI-powered insights, Apple's aiming to help you make more sense of your health data.",
-      "link": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-      "image": "https://www.engadget.com/img/gallery/apples-redesigned-health-app-is-here-as-ios-27-3-goes-live/l-intro-1796670757.jpg",
-      "published": "2026-12-14T19:00:11Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
-      "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a…",
-      "link": "https://spectrum.ieee.org/tryengineering-at-20",
-      "image": "https://spectrum.ieee.org/media-library/a-group-of-teenage-boys-working-together-in-a-classroom-to-construct-their-own-tabletop-wind-turbine-model.jpg?id=68924915&width=980",
-      "published": "2026-12-14T19:00:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "image": "",
-      "published": "2026-12-14T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
-      "summary": "Solid-state drives are supposed to get way cheaper as years go by, but that's no longer the case. Hope the fun pictures of your dog driving a car were worth it.",
-      "link": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
-      "image": "https://www.engadget.com/img/gallery/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026/l-intro-1796684310.jpg",
-      "published": "2026-12-14T19:00:00Z"
     }
   ]
 }
