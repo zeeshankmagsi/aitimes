@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-14T07:00:48Z",
+  "edition": "2026-12-14T07:55:22Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+      "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc",
+      "published": "2026-12-14T07:41:12Z"
+    },
     {
       "source": "The Register",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
       "image": "https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg",
       "published": "2026-12-13T23:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
-      "summary": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.",
-      "link": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
-      "image": "https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg",
-      "published": "2026-12-13T23:00:00Z"
     }
   ]
 }
