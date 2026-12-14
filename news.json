@@ -1,14 +1,122 @@
 {
-  "edition": "2026-12-14T18:00:55Z",
+  "edition": "2026-12-14T19:00:56Z",
   "stories": [
     {
       "source": "OpenAI",
       "category": "AI",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "image": "",
       "published": "2026-12-14T20:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "image": "",
+      "published": "2026-12-14T19:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
+      "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "image": "",
+      "published": "2026-12-14T18:32:41Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri…",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "image": "",
+      "published": "2026-12-14T18:32:19Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Apple’s New Gym Strength Feature Pushes Me Harder Than I Push Myself",
+      "summary": "I spent three weeks testing the new Fitness Plus feature to see if a strength training plan built around my schedule, equipment and abilities could turn this newbie into a gym rat.",
+      "link": "https://www.cnet.com/tech/mobile/apple-gym-strength-fitness-plus-feature-review/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/FitnessPlus.jpg",
+      "published": "2026-12-14T18:26:40Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The 8 Best Movies to Stream Right Now (December 2026)",
+      "summary": "Ray Gunn, Junk Head, and Klaus are among the films deserving of your eyeballs this month.",
+      "link": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
+      "image": "",
+      "published": "2026-12-14T18:18:03Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart.…",
+      "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "image": "",
+      "published": "2026-12-14T18:17:55Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we…",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "image": "",
+      "published": "2026-12-14T18:16:12Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 hidden Tesla features you probably didn't realize existed",
+      "summary": "Most people know about supervised self-driving and Sentry Mode, but these hidden functions can make your Tesla even better, especially if you valet it often.",
+      "link": "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/",
+      "image": "https://www.engadget.com/img/gallery/5-hidden-tesla-features-you-probably-didnt-realize-existed/l-intro-1796743429.jpg",
+      "published": "2026-12-14T18:15:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
+      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+      "link": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg",
+      "published": "2026-12-14T18:14:25Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "image": "",
+      "published": "2026-12-14T18:07:49Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+      "summary": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket…",
+      "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+      "image": "",
+      "published": "2026-12-14T18:03:33Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027",
+      "summary": "Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.",
+      "link": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg",
+      "published": "2026-12-14T18:03:24Z"
     },
     {
       "source": "Ars Technica",
@@ -23,7 +131,7 @@
       "source": "WIRED",
       "category": "Tech",
       "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
-      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct, but may also push companies to scan encrypted files.",
+      "summary": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
       "link": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
       "image": "",
       "published": "2026-12-14T17:55:49Z"
@@ -36,114 +144,6 @@
       "link": "https://www.engadget.com/2339534/oled-tv-randomly-getting-brighter-fix/",
       "image": "https://www.engadget.com/img/gallery/heres-what-you-should-do-if-your-oled-tv-is-randomly-getting-brighter/l-intro-1796744955.jpg",
       "published": "2026-12-14T17:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Memory price relief could arrive in early 2027 as device demand slumps",
-      "summary": "Korean outfit forecasts NAND declines in Q1 and DRAM in Q2, but cheaper PCs and phones may take…",
-      "link": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
-      "image": "https://image.theregister.com/?imageId=5316503&width=800",
-      "published": "2026-12-14T17:40:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over…",
-      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "image": "",
-      "published": "2026-12-14T17:37:01Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "NASA explains how to stop Mars Odyssey coming back from the dead",
-      "summary": "Mission scientist walks us through a shutdown with no second…",
-      "link": "https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342",
-      "image": "https://image.theregister.com/?imageId=5315882&width=800",
-      "published": "2026-12-14T17:29:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-      "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nissan-Sentra-SL-1-of-8-1152x648.jpg",
-      "published": "2026-12-14T17:20:58Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How long can you expect your Apple iPad to last?",
-      "summary": "You should get many years of use from an iPad, but how many exactly depends on the model and how you use it.",
-      "link": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
-      "image": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-apple-ipad-to-last/l-intro-1796656014.jpg",
-      "published": "2026-12-14T17:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
-      "summary": "PM says he hopes to finalise deal when UK hosts meeting next year but it will be ‘challenge’ to win over US and China G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to…",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
-      "published": "2026-12-14T17:14:51Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-      "image": "https://image.theregister.com/?imageId=5316500&width=800",
-      "published": "2026-12-14T17:10:38Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-      "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg",
-      "published": "2026-12-14T17:10:12Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
-      "summary": "A flesh-eating parasite has disrupted the cross-border cattle trade. Now, ranchers are wagering on when they could sell their livestock to the US.",
-      "link": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
-      "image": "",
-      "published": "2026-12-14T17:03:51Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "image": "",
-      "published": "2026-12-14T17:01:57Z"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "category": "AI",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post…",
-      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "image": "",
-      "published": "2026-12-14T17:00:57Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-      "published": "2026-12-14T17:00:04Z"
     }
   ]
 }
