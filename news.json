@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-14T15:00:47Z",
+  "edition": "2026-12-14T16:00:47Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
+      "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+      "image": "https://image.theregister.com/?imageId=5315798&width=800",
+      "published": "2026-12-14T16:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The PlayStation 5 and PS5 Pro are back in stock",
+      "summary": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered…",
+      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "image": "",
+      "published": "2026-12-14T15:59:39Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-14T15:57:56Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Your Friendly Neighborhood Spider-Man is turning on the dark.",
+      "summary": "In the first trailer for Disney Plus' Your Friendly Spider-Man, Peter Parker has a meet-cute with the alien symbiote, Venom. Of course, the black suit looks cool and seems to be a big help as Spidey takes on Doc Ock, Electro, and other…",
+      "link": "https://www.theverge.com/entertainment/1055701/your-friendly-neighborhood-spider-man-season-2-trailer-premiere-date",
+      "image": "",
+      "published": "2026-12-14T15:55:10Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Don't replace your slow laptop yet – do this instead",
+      "summary": "There are a few things to try before officially deciding that your laptop is done.",
+      "link": "https://www.engadget.com/2339426/slow-laptop-dont-replace-do-this-instead/",
+      "image": "https://www.engadget.com/img/gallery/dont-replace-your-slow-laptop-yet-do-this-instead/l-intro-1796747253.jpg",
+      "published": "2026-12-14T15:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+      "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp",
+      "published": "2026-12-14T15:38:29Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.…",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "image": "",
+      "published": "2026-12-14T15:27:04Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Users report December Windows 11 update falling at the final hurdle",
+      "summary": "Some PCs reach 99% before failing, with October's preview release under…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+      "image": "https://image.theregister.com/?imageId=226129&width=800",
+      "published": "2026-12-14T15:15:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -18,6 +90,33 @@
       "link": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
       "image": "",
       "published": "2026-12-14T15:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Nothing Ear (note) review: Great case, unfinished software",
+      "summary": "Nothing's note-taking earbuds are let down by the company's half-baked app.",
+      "link": "https://www.engadget.com/2344950/nothing-ear-note-review/",
+      "image": "https://www.engadget.com/img/gallery/nothing-ear-note-review-great-case-unfinished-software/l-intro-1797257658.jpg",
+      "published": "2026-12-14T15:00:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+      "summary": "\"We look forward to working with…",
+      "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-1152x648.jpg",
+      "published": "2026-12-14T14:59:03Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+      "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’ In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "image": "https://i.guim.co.uk/img/media/fde69296de6af13d74b7d228d2fac0f46182e9ad/226_0_1774_1419/master/1774.jpg?width=140&quality=85&auto=format&fit=max&s=459893829079fcf50e611aff8f260b59",
+      "published": "2026-12-14T14:41:21Z"
     },
     {
       "source": "The Register",
@@ -45,105 +144,6 @@
       "link": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
       "image": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
       "published": "2026-12-14T13:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
-      "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker…",
-      "link": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
-      "image": "https://image.theregister.com/?imageId=226090&width=800",
-      "published": "2026-12-14T13:34:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work,…",
-      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
-      "published": "2026-12-14T13:33:39Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "The AI winners and losers of 2026 – from useful to just plain evil",
-      "summary": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work – and call out trends that have me worried about 2027.",
-      "link": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Shiny-purple-trophies-celebrating-victory-on-a-vibrant-blue-background-stock-photo.jpg",
-      "published": "2026-12-14T13:19:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What happens to subscription accounts when the owner dies?",
-      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
-      "link": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
-      "image": "https://www.engadget.com/img/gallery/what-happens-to-subscription-accounts-when-the-owner-dies/l-intro-1796577848.jpg",
-      "published": "2026-12-14T13:15:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors…",
-      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "image": "",
-      "published": "2026-12-14T13:10:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "5 Mistakes You’re Probably Making With Your Slow Cooker",
-      "summary": "Slow cooker season is here. Avoid these mistakes for stress-free dinners.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/slow-cooker-mistakes-youre-probably-making/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1946122385.jpg",
-      "published": "2026-12-14T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Game of the Year 2026: CNET’s Top 10 Picks",
-      "summary": "GTA 6 is dominating late in the year, but 2026 has been chock-full of incredible games. Here’s our winner — and the runners-up.",
-      "link": "https://www.cnet.com/tech/gaming/cnet-game-of-the-year-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-21-4.png",
-      "published": "2026-12-14T12:57:48Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-14T12:53:07Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
-      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-      "image": "https://image.theregister.com/?imageId=5316372&width=800",
-      "published": "2026-12-14T12:34:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-      "published": "2026-12-14T12:00:59Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now…",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "image": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=04d6be922a07c3fe6403b0734451f28d",
-      "published": "2026-12-14T12:00:52Z"
     }
   ]
 }
