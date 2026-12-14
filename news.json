@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-14T11:00:46Z",
+  "edition": "2026-12-14T11:51:15Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+      "summary": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the…",
+      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
+      "published": "2026-12-14T11:35:29Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "image": "",
+      "published": "2026-12-14T11:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
+      "published": "2026-12-14T11:20:45Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "image": "",
+      "published": "2026-12-14T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Science",
@@ -20,13 +56,13 @@
       "published": "2026-12-14T10:36:50Z"
     },
     {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
-      "summary": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices Business live – latest updates The UK competition watchdog has blocked a £2bn takeover proposed by the owners of…",
-      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-      "image": "https://i.guim.co.uk/img/media/11ca09553dba2e23298b6d58c2b5dc7c355fb2f7/345_0_5155_4125/master/5155.jpg?width=140&quality=85&auto=format&fit=max&s=c17230b24f6798e54f369ce3c65b06e5",
-      "published": "2026-12-14T10:03:54Z"
+      "source": "The Register",
+      "category": "Security",
+      "title": "Travelodge checks in with customers after booking system breach",
+      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+      "image": "https://image.theregister.com/?imageId=5316337&width=800",
+      "published": "2026-12-14T10:15:00Z"
     },
     {
       "source": "WIRED",
@@ -54,15 +90,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "image": "",
       "published": "2026-12-14T09:52:15Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
-      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook,…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
-      "published": "2026-12-14T09:35:13Z"
     },
     {
       "source": "The Register",
@@ -117,33 +144,6 @@
       "link": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
       "image": "https://image.theregister.com/?imageId=5316304&width=800",
       "published": "2026-12-14T04:50:21Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-14T04:45:19Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
-      "summary": "A hidden tool can help you locate spots your network doesn't reach.",
-      "link": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
-      "image": "https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg",
-      "published": "2026-12-14T01:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and…",
-      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "image": "https://image.theregister.com/?imageId=5316296&width=800",
-      "published": "2026-12-14T01:08:39Z"
     }
   ]
 }

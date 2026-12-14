@@ -154,6 +154,156 @@ def js_story(index, story):
     )
 
 
+
+# ------------------------------------------------------- front page
+CAT_LABEL = {"AI": "Artificial Intelligence", "Tech": "Technology",
+             "Science": "Science", "Security": "Security"}
+
+def esc_html(value):
+    return html.escape(value or "", quote=True)
+
+def front_block(stories):
+    """Rebuild the front page (hero, sub-leads, headlines rail) from the
+    newest stories, newest first, so the top of the page is never stale."""
+    with_img = [s for s in stories if s["img"]]
+    hero = with_img[0] if with_img else stories[0]
+    rest = [s for s in stories if s is not hero]
+    subs = [s for s in rest if s["img"]][:2]
+    if len(subs) < 2:
+        subs += [s for s in rest if s not in subs][:2 - len(subs)]
+    rail = [s for s in rest if s not in subs][:8]
+
+    def meta(s, read=False):
+        iso = s["date"].strftime("%Y-%m-%dT%H:%M:%SZ")
+        day = s["date"].strftime("%b %-d")
+        out = (f'<span>{esc_html(s["src"])}</span>'
+               f'<span class="dot"><time datetime="{iso}" data-rel>{day}</time></span>')
+        if read:
+            out += (f'<span class="dot"><a class="read-link" href="{esc_html(s["link"])}" '
+                    f'target="_blank" rel="noopener">Read the full story \u2197</a></span>')
+        return out
+
+    hero_img = (f'<div class="hero-img"><img src="{esc_html(hero["img"])}" '
+                f'alt="{esc_html(hero["title"][:110])}" fetchpriority="high" /></div>'
+                if hero["img"] else "")
+    parts = [
+        '<div class="front" id="frontBlock">',
+        '      <div class="front-main">',
+        '        <article class="hero">',
+        f'          <p class="kicker">{CAT_LABEL.get(hero["cat"], hero["cat"])} '
+        f'<span class="src">\u00b7 {esc_html(hero["src"])}</span></p>',
+    ]
+    if hero_img:
+        parts.append(f'          {hero_img}')
+    parts += [
+        f'          <h1><a href="{esc_html(hero["link"])}" target="_blank" '
+        f'rel="noopener">{esc_html(hero["title"])}</a></h1>',
+        f'          <p class="deck">{esc_html(hero["sum"])}</p>',
+        f'          <div class="meta">{meta(hero, read=True)}</div>',
+        '        </article>',
+        '',
+        '        <div class="sub-leads">',
+    ]
+    for s in subs:
+        img = (f'            <img src="{esc_html(s["img"])}" '
+               f'alt="{esc_html(s["title"][:110])}" loading="lazy" />\n'
+               if s["img"] else "")
+        parts.append(
+            '          <article class="sub-lead">\n'
+            f'            <p class="kicker">{s["cat"]} '
+            f'<span class="src">\u00b7 {esc_html(s["src"])}</span></p>\n'
+            f'{img}'
+            f'            <h3><a href="{esc_html(s["link"])}" target="_blank" '
+            f'rel="noopener">{esc_html(s["title"])}</a></h3>\n'
+            f'            <p>{esc_html(s["sum"])}</p>\n'
+            f'            <div class="meta">{meta(s)}</div>\n'
+            '          </article>')
+    parts += [
+        '        </div>',
+        '      </div>',
+        '',
+        '      <aside class="rail" aria-label="Latest headlines">',
+        '        <h2>Latest Headlines</h2>',
+        '        <ol>',
+    ]
+    for s in rail:
+        iso = s["date"].strftime("%Y-%m-%dT%H:%M:%SZ")
+        day = s["date"].strftime("%b %-d")
+        parts.append(
+            f'          <li><a href="{esc_html(s["link"])}" target="_blank" '
+            f'rel="noopener">{esc_html(s["title"])}</a>'
+            f'<p class="rmeta"><b>{esc_html(s["src"])}</b> \u00b7 '
+            f'<time datetime="{iso}" data-rel>{day}</time></p></li>')
+    parts += ['        </ol>', '      </aside>', '    </div>', '']
+    return "\n".join(parts) + "\n    "
+
+UTC_CLOCK = """<script id="utcClock">
+  /* Masthead shows the current universal (UTC) date and time. */
+  (function(){
+    var el = document.querySelector(".util .date");
+    if (!el) return;
+    function tick(){
+      var n = new Date();
+      var days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+      var months = ["January","February","March","April","May","June","July",
+                    "August","September","October","November","December"];
+      var hh = String(n.getUTCHours()).padStart(2,"0");
+      var mm = String(n.getUTCMinutes()).padStart(2,"0");
+      el.textContent = days[n.getUTCDay()] + ", " + months[n.getUTCMonth()] + " " +
+        n.getUTCDate() + ", " + n.getUTCFullYear() + " \u00b7 " + hh + ":" + mm + " UTC";
+    }
+    tick(); setInterval(tick, 30000);
+  })();
+  </script>
+  """
+
+def refresh_chrome(page, stories, now_utc):
+    """Masthead date in UTC, no auto-update strip, fresh ticker + front page."""
+    stamp = now_utc.strftime("%A, %B %-d, %Y \u00b7 %H:%M UTC")
+    page = re.sub(r'<span class="date">[^<]*</span>',
+                  f'<span class="date">{stamp}</span>', page, count=1)
+    # Remove the auto-update strip text from the top bar.
+    page = re.sub(r'[ \t]*<span class="snap">.*?</span>\s*(?=<button)', '',
+                  page, count=1, flags=re.S)
+    # Ticker: newest story.
+    top = stories[0]
+    iso = top["date"].strftime("%Y-%m-%dT%H:%M:%SZ")
+    day = top["date"].strftime("%b %-d")
+    page = re.sub(
+        r'(<span class="latest-label">The Latest</span>\s*)'
+        r'<a href="[^"]*"[^>]*>[^<]*</a>\s*'
+        r'<time datetime="[^"]*" data-rel>[^<]*</time>',
+        lambda m: (m.group(1) +
+                   f'<a href="{esc_html(top["link"])}" target="_blank" '
+                   f'rel="noopener">{esc_html(top["title"])}</a>\n'
+                   f'      <time datetime="{iso}" data-rel>{day}</time>'),
+        page, count=1)
+    # Front page rebuilt from the newest stories.
+    page, count = re.subn(
+        r'<div class="front" id="frontBlock">.*?(?=<!-- Top stories -->)',
+        lambda m: front_block(stories), page, count=1, flags=re.S)
+    if count == 0:
+        print("WARNING: front block not found — front page left as-is.")
+    # Structured data: top-stories list matches this edition.
+    items = []
+    for pos, s in enumerate(stories[:8], 1):
+        item = {"@type": "ListItem", "position": pos, "item": {
+            "@type": "NewsArticle", "headline": s["title"],
+            "url": s["link"],
+            "datePublished": s["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "author": {"@type": "Organization", "name": s["src"]},
+            "publisher": {"@id": SITE_URL + "#org"}}}
+        if s["img"]:
+            item["item"]["image"] = s["img"]
+        items.append("        " + json.dumps(item, ensure_ascii=False))
+    page = re.sub(r'("itemListElement": \[)\n.*?\n(      \])',
+                  lambda m: m.group(1) + "\n" + ",\n".join(items) + "\n" + m.group(2),
+                  page, count=1, flags=re.S)
+    # Live UTC clock in the masthead (injected once).
+    if 'id="utcClock"' not in page:
+        page = page.replace("</body>", UTC_CLOCK + "</body>", 1)
+    return page
+
 # ------------------------------------------------- articles + SEO
 def parse_articles(page):
     """Read the ARTICLES library out of index.html (id, title, cat, date)."""
@@ -232,11 +382,10 @@ def main():
         sys.exit("Could not find the STORIES list in index.html — aborting.")
 
     now_utc = datetime.now(timezone.utc)
-    # Edition stamps use Pakistan time — the site's home timezone and the
-    # same frame as the masthead date, so every date line on the page
-    # agrees with the others after every rebuild.
-    now = now_utc.astimezone(timezone(timedelta(hours=5)))
-    stamp_long = now.strftime("%a %b %-d, %Y · %-I:%M %p PKT")
+    # Edition stamps use universal time (UTC), matching the masthead.
+    now = now_utc
+    stamp_long = now.strftime("%a %b %-d, %Y · %H:%M UTC")
+    page = refresh_chrome(page, stories, now_utc)
     stamp_fine = now.strftime("%b %-d, %Y")
     page = re.sub(r"Edition compiled [^<]+", f"Edition compiled {stamp_long}", page)
     page = re.sub(r"This edition was compiled on [^.]+",
