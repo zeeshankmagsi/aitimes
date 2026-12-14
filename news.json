@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-13T23:00:44Z",
+  "edition": "2026-12-14T00:00:58Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Should India's bank customers be worried about their money?",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-13T23:34:11Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 downsides of switching from Google to Microsoft",
+      "summary": "Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.",
+      "link": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
+      "image": "https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg",
+      "published": "2026-12-13T23:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "summary": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.",
+      "link": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+      "image": "https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg",
+      "published": "2026-12-13T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -9,6 +36,15 @@
       "link": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
       "image": "https://www.engadget.com/img/gallery/what-to-consider-when-using-a-portable-projector-in-your-home-theater/l-intro-1796636972.jpg",
       "published": "2026-12-13T22:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "summary": "Looks like a bad update is the cause rather than an AI-powered…",
+      "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "image": "https://image.theregister.com/?imageId=257741&width=800",
+      "published": "2026-12-13T22:22:10Z"
     },
     {
       "source": "The Guardian",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
       "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg",
       "published": "2026-12-13T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What is Jellyfin used for?",
-      "summary": "Home media servers are all the rage now, aided by easy-to-use solutions like Plex and Emby. But there's a third option to consider: Jellyfin.",
-      "link": "https://www.engadget.com/2338960/what-jellyfin-used-for/",
-      "image": "https://www.engadget.com/img/gallery/what-is-jellyfin-used-for/l-intro-1796709456.jpg",
-      "published": "2026-12-13T19:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit…",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "image": "",
-      "published": "2026-12-13T19:43:13Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 Android Auto settings that could be affecting your experience",
-      "summary": "Android Auto makes interacting with your phone on the go way easier, but a couple of settings tweaks here and there can make it even smoother.",
-      "link": "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/",
-      "image": "https://www.engadget.com/img/gallery/4-android-auto-settings-that-could-be-affecting-your-experience/l-intro-1796405795.jpg",
-      "published": "2026-12-13T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What to do when your Nintendo Switch won't charge",
-      "summary": "You can charge a Nintendo Switch by putting it on the dock or plugging in a cable but if neither works, here are some things to try before calling for help.",
-      "link": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
-      "image": "https://www.engadget.com/img/gallery/what-to-do-when-your-nintendo-switch-wont-charge/l-intro-1796399526.jpg",
-      "published": "2026-12-13T19:15:00Z"
     }
   ]
 }
