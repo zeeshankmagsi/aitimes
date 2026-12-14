@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-14T11:51:15Z",
+  "edition": "2026-12-14T12:00:49Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The best games of 2026",
+      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games…",
+      "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "image": "",
+      "published": "2026-12-14T12:00:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
       "published": "2026-12-14T06:00:27Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
-      "summary": "ICANN officer points out that European courts are weakening DNS…",
-      "link": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
-      "image": "https://image.theregister.com/?imageId=5316304&width=800",
-      "published": "2026-12-14T04:50:21Z"
     }
   ]
 }
