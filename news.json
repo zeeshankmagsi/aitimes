@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-14T01:00:43Z",
+  "edition": "2026-12-14T02:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+      "summary": "A hidden tool can help you locate spots your network doesn't reach.",
+      "link": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
+      "image": "https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg",
+      "published": "2026-12-14T01:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and…",
+      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "image": "https://image.theregister.com/?imageId=5316296&width=800",
+      "published": "2026-12-14T01:08:39Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What personal computers looked like in the '80s vs. today",
+      "summary": "PC pricing, power and aesthetics have changed drastically since the 1980s.",
+      "link": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
+      "image": "https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg",
+      "published": "2026-12-14T01:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
       "image": "https://www.engadget.com/img/gallery/5-android-phones-with-more-ram-than-the-samsung-galaxy-s26/l-intro-1796367858.jpg",
       "published": "2026-12-13T22:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Is Amazon down or is it just your network? Here's how to check",
-      "summary": "Find out if an Amazon outage is behind your loading errors by checking user reports and official status pages, then work through simple fixes for your setup.",
-      "link": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/",
-      "image": "https://www.engadget.com/img/gallery/is-amazon-down-or-is-it-just-your-network-heres-how-to-check/l-intro-1796739618.jpg",
-      "published": "2026-12-13T21:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What to do if your Samsung Weather app is showing the wrong location",
-      "summary": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
-      "link": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
-      "image": "https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg",
-      "published": "2026-12-13T21:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
-      "summary": "Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.",
-      "link": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
-      "image": "https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg",
-      "published": "2026-12-13T21:15:00Z"
     }
   ]
 }
