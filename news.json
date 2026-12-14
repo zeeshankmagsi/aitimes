@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-14T13:00:46Z",
+  "edition": "2026-12-14T14:00:54Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to clear the browsing history on your Amazon account (and why you should)",
+      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
+      "link": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
+      "published": "2026-12-14T13:45:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work,…",
+      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
+      "published": "2026-12-14T13:33:39Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "The AI winners and losers of 2026 – from useful to just plain evil",
+      "summary": "My picks for 2026 recognize AI tools that transformed coding, image creation, and work – and call out trends that have me worried about 2027.",
+      "link": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Shiny-purple-trophies-celebrating-victory-on-a-vibrant-blue-background-stock-photo.jpg",
+      "published": "2026-12-14T13:19:05Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "What happens to subscription accounts when the owner dies?",
+      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
+      "link": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
+      "image": "https://www.engadget.com/img/gallery/what-happens-to-subscription-accounts-when-the-owner-dies/l-intro-1796577848.jpg",
+      "published": "2026-12-14T13:15:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "image": "",
+      "published": "2026-12-14T13:10:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "5 Mistakes You’re Probably Making With Your Slow Cooker",
+      "summary": "Slow cooker season is here. Avoid these mistakes for stress-free dinners.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/slow-cooker-mistakes-youre-probably-making/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1946122385.jpg",
+      "published": "2026-12-14T13:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Game of the Year 2026: CNET’s Top 10 Picks",
+      "summary": "GTA 6 is dominating late in the year, but 2026 has been chock-full of incredible games. Here’s our winner — and the runners-up.",
+      "link": "https://www.cnet.com/tech/gaming/cnet-game-of-the-year-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-21-4.png",
+      "published": "2026-12-14T12:57:48Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -9,6 +72,15 @@
       "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "image": "",
       "published": "2026-12-14T12:53:07Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "image": "https://image.theregister.com/?imageId=5316372&width=800",
+      "published": "2026-12-14T12:34:00Z"
     },
     {
       "source": "Ars Technica",
@@ -47,6 +119,15 @@
       "published": "2026-12-14T11:35:29Z"
     },
     {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Remember Gumtree? Time to change that password",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major…",
+      "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+      "image": "https://image.theregister.com/?imageId=5303188&width=800",
+      "published": "2026-12-14T11:33:00Z"
+    },
+    {
       "source": "WIRED",
       "category": "AI",
       "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
@@ -61,89 +142,8 @@
       "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
       "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access…",
       "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "image": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=55bea5eda800d792f0c2e7f816d97d32",
+      "image": "https://i.guim.co.uk/img/media/18996d308ec5c9d47ca2d020d0e27ed42cf8f744/207_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=c787667590cbad7e29c5808fb9461186",
       "published": "2026-12-14T11:20:45Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-      "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "image": "",
-      "published": "2026-12-14T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
-      "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
-      "link": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
-      "image": "",
-      "published": "2026-12-14T10:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions…",
-      "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "image": "",
-      "published": "2026-12-14T10:36:50Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Travelodge checks in with customers after booking system breach",
-      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-      "image": "https://image.theregister.com/?imageId=5316337&width=800",
-      "published": "2026-12-14T10:15:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
-      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
-      "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
-      "image": "",
-      "published": "2026-12-14T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to…",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "image": "",
-      "published": "2026-12-14T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
-      "summary": "AI does Apple better than Apple does…",
-      "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
-      "image": "https://image.theregister.com/?imageId=1685778&width=800",
-      "published": "2026-12-14T09:31:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=f50bb0bd13cbd16e5b44bd1c5654ac83",
-      "published": "2026-12-14T08:05:06Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with…",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-      "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc",
-      "published": "2026-12-14T07:41:12Z"
     }
   ]
 }
