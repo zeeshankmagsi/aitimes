@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-14T22:00:54Z",
+  "edition": "2026-12-14T23:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "image": "https://image.theregister.com/?imageId=5316550&width=800",
+      "published": "2026-12-14T22:02:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -11,6 +20,15 @@
       "published": "2026-12-14T22:00:00Z"
     },
     {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #813 on Tuesday, Dec. 15, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-14T22:00:00Z"
+    },
+    {
       "source": "Hugging Face Blog",
       "category": "Tech",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -18,6 +36,15 @@
       "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "image": "",
       "published": "2026-12-14T21:49:44Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+      "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
+      "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg",
+      "published": "2026-12-14T21:43:22Z"
     },
     {
       "source": "Ars Technica",
@@ -117,33 +144,6 @@
       "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
       "image": "",
       "published": "2026-12-14T20:48:44Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-      "summary": "The play's the thing, wherein we'll catch the model…",
-      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "image": "https://image.theregister.com/?imageId=5316547&width=800",
-      "published": "2026-12-14T20:36:27Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Science",
-      "title": "Was Spinal Tap Wrong About the Drummer Curse? A New Study Has the Answer",
-      "summary": "The movie’s running gag of losing multiple drummers is actually the least likely turn of events.",
-      "link": "https://www.cnet.com/culture/entertainment/was-spinal-tap-wrong-about-the-drummer-curse-a-new-study-has-the-answer/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-509833671.jpg",
-      "published": "2026-12-14T20:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "The looming shortage of astronaut transportation is no longer theoretical",
-      "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
-      "published": "2026-12-14T20:12:41Z"
     }
   ]
 }
