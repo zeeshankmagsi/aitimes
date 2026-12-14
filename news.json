@@ -1,12 +1,39 @@
 {
-  "edition": "2026-12-14T12:00:49Z",
+  "edition": "2026-12-14T13:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-14T12:53:07Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+      "published": "2026-12-14T12:00:59Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
       "title": "The best games of 2026",
       "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games…",
       "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "image": "",
+      "published": "2026-12-14T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
       "image": "",
       "published": "2026-12-14T12:00:00Z"
     },
@@ -92,15 +119,6 @@
       "published": "2026-12-14T10:00:00Z"
     },
     {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-14T09:52:15Z"
-    },
-    {
       "source": "The Register",
       "category": "AI",
       "title": "Custom AI chips could teach Broadcom's customers to cut it out",
@@ -119,31 +137,13 @@
       "published": "2026-12-14T08:05:06Z"
     },
     {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
-      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible…",
-      "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-      "image": "https://image.theregister.com/?imageId=247949&width=800",
-      "published": "2026-12-14T06:29:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
-      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for…",
-      "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-      "image": "https://image.theregister.com/?imageId=5316312&width=800",
-      "published": "2026-12-14T06:12:56Z"
-    },
-    {
       "source": "The Guardian",
-      "category": "Tech",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work,…",
-      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
-      "published": "2026-12-14T06:00:27Z"
+      "category": "Security",
+      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear UK accuses Russia of launching major cyber-attack on energy sector It has become one of Russia’s bleakest tactics in its war with…",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+      "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc",
+      "published": "2026-12-14T07:41:12Z"
     }
   ]
 }
