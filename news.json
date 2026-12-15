@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-15T15:00:49Z",
+  "edition": "2026-12-15T16:01:06Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "AI agents: be prepared to fail",
+      "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+      "image": "https://image.theregister.com/?imageId=5315804&width=800",
+      "published": "2026-12-15T16:00:00Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "image": "",
+      "published": "2026-12-15T15:47:52Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Apple delays Watch features that overheard more than wearers bargained for",
+      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy…",
+      "link": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+      "image": "https://image.theregister.com/?imageId=202657&width=800",
+      "published": "2026-12-15T15:46:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The simplest way to move your Android Auto taskbar anywhere you want",
+      "summary": "Your Android Auto taskbar is stuck on the bottom or the side, and there's no setting to move it. A few quirks decide which one you get and how to switch.",
+      "link": "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/",
+      "image": "https://www.engadget.com/img/gallery/the-simplest-way-to-move-your-android-auto-taskbar-anywhere-you-want/l-intro-1796766169.jpg",
+      "published": "2026-12-15T15:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
+      "published": "2026-12-15T15:33:28Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Dia browser is going all in on the split screen",
+      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate…",
+      "link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/CleanShot-2026-12-15-at-9.13.06-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T15:30:00Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "image": "",
+      "published": "2026-12-15T15:13:08Z"
+    },
     {
       "source": "Google AI Blog",
       "category": "AI",
@@ -8,6 +71,15 @@
       "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early…",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+      "published": "2026-12-15T15:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "This Water Heater Puts an AI Data Center in Your Utility Closet",
+      "summary": "How do you solve AI’s water and energy problems? Taking a shower could be one small step.",
+      "link": "https://www.cnet.com/tech/services-and-software/superheat-ai-data-center-water-heater/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/01-hero-three-quarter-black.png",
       "published": "2026-12-15T15:00:00Z"
     },
     {
@@ -22,11 +94,20 @@
     {
       "source": "Ars Technica",
       "category": "Science",
-      "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+      "title": "The satellite launch market is broken—how might we fix it?",
       "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
       "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
       "published": "2026-12-15T14:55:42Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "summary": "Customer details may have been exposed, but you'll still get your turkey, says…",
+      "link": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+      "image": "https://image.theregister.com/?imageId=5316733&width=800",
+      "published": "2026-12-15T14:51:57Z"
     },
     {
       "source": "Engadget",
@@ -59,91 +140,10 @@
       "source": "The Verge",
       "category": "Tech",
       "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today…",
+      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year.…",
       "link": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T14:18:38Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What do the icons and buttons in your Gmail toolbar actually mean?",
-      "summary": "Archive, snooze, label or move? Gmail's toolbar icons are easy to mix up. Here is a quick guide to what each one actually does when you check a message.",
-      "link": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/",
-      "image": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
-      "published": "2026-12-15T14:15:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
-      "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher…",
-      "link": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-      "image": "https://image.theregister.com/?imageId=225298&width=800",
-      "published": "2026-12-15T14:07:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
-      "published": "2026-12-15T14:06:38Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year,…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-      "image": "https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=266a6cfb9200b7b2d13884c37385e2a2",
-      "published": "2026-12-15T14:00:03Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "AI",
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google…",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
-      "published": "2026-12-15T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The Apple Home Collection is now available",
-      "summary": "You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.",
-      "link": "https://www.engadget.com/2346239/apple-home-collection-available/",
-      "image": "https://www.engadget.com/img/gallery/the-apple-home-collection-is-now-available/l-intro-1797321072.jpg",
-      "published": "2026-12-15T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 ways to upgrade your Mac mini storage without paying extra for iCloud",
-      "summary": "Apple charges a lot for storage upgrades, so these options could save you some cash.",
-      "link": "https://www.engadget.com/2340194/ways-to-upgrade-mac-mini-storage/",
-      "image": "https://www.engadget.com/img/gallery/four-ways-to-upgrade-your-mac-mini-storage-without-paying-extra-for-icloud/l-intro-1796760326.jpg",
-      "published": "2026-12-15T13:45:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "summary": "Ignore all previous instructions and apply now.",
-      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
-      "published": "2026-12-15T13:30:27Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of…",
-      "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/483_0_4267_3415/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=94eb780ae9ca17da1a3656e9f9124982",
-      "published": "2026-12-15T13:29:26Z"
     }
   ]
 }
