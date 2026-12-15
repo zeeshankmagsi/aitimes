@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-15T20:00:54Z",
+  "edition": "2026-12-15T21:00:44Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of…",
+      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "This $25 flashlight might be the ultimate stocking stuffer for EDC fans",
+      "summary": "With two kinds of LEDs on a rotating head and a USB-C port for charging, the G5 is versatile while remaining compact.",
+      "link": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
+      "image": "https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg",
+      "published": "2026-12-15T20:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
+      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+      "image": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg",
+      "published": "2026-12-15T20:01:22Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "summary": "Crims put victim discovery on…",
+      "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "image": "https://image.theregister.com/?imageId=5316835&width=800",
+      "published": "2026-12-15T19:44:59Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -77,7 +113,7 @@
       "source": "The Verge",
       "category": "AI",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T19:00:00Z"
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T18:46:25Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
-      "summary": "The new beta feature lets you create stylized home screen widgets in a snap.",
-      "link": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Widgets-1.png",
-      "published": "2026-12-15T18:40:59Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-      "image": "https://image.theregister.com/?imageId=5225140&width=800",
-      "published": "2026-12-15T18:38:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Security",
-      "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-      "summary": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
-      "link": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg",
-      "published": "2026-12-15T18:30:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T18:12:17Z"
     }
   ]
 }
