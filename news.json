@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-15T10:00:46Z",
+  "edition": "2026-12-15T10:26:55Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+      "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+      "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+      "image": "https://media.wired.com/photos/685f456cde3ddb7f4c50fa01/master/pass/Update-%20The%20Best%203-in-1%20Apple%20Wireless%20Chargers.png",
+      "published": "2026-12-15T10:15:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+      "published": "2026-12-15T10:02:26Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
+      "published": "2026-12-15T10:00:20Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Science",
+      "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+      "summary": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in…",
+      "link": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
+      "image": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
+      "published": "2026-12-15T10:00:12Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
+      "published": "2026-12-15T10:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -22,20 +67,11 @@
     {
       "source": "The Guardian",
       "category": "Security",
-      "title": "AI systems tasked with cyber-attacks can be distracted with video games, study finds",
+      "title": "Even AI agents get distracted by video games, study finds",
       "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive…",
       "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
       "image": "https://i.guim.co.uk/img/media/da7728fb7147f7a512325151ad18b5c87e77acd6/0_19_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=db3918994568f8ca329bdd3eebfc0a2c",
       "published": "2026-12-15T09:00:16Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "image": "",
-      "published": "2026-12-15T08:33:30Z"
     },
     {
       "source": "MIT Technology Review",
@@ -56,94 +92,58 @@
       "published": "2026-12-15T07:33:37Z"
     },
     {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "Google Workspace Promo Codes: 14% Off for December 2026",
-      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-      "link": "https://www.wired.com/story/google-workspace-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
+      "source": "The Register",
       "category": "Tech",
-      "title": "TurboTax Full Service Coupons This December 2026",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "link": "https://www.wired.com/story/turbotax-coupon/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
+      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+      "summary": "And VMware, too,…",
+      "link": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+      "image": "https://image.theregister.com/?imageId=1681476&width=800",
+      "published": "2026-12-15T05:52:19Z"
     },
     {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "link": "https://www.wired.com/story/disney-plus-discounts/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "B&H Photo Promo Codes and Deals This December 2026",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "link": "https://www.wired.com/story/bh-photo-coupon/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "20% Off Sephora Promo Code | December 2026",
-      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
-      "link": "https://www.wired.com/story/sephora-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Columbia Promo Codes: 15% Off | December 2026",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "link": "https://www.wired.com/story/columbia-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
+      "source": "Engadget",
       "category": "AI",
-      "title": "Valvoline Coupons and Promo Codes for December 2026",
-      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-      "link": "https://www.wired.com/story/valvoline-coupons/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "link": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg",
+      "published": "2026-12-15T03:53:29Z"
     },
     {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-      "summary": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
-      "link": "https://www.wired.com/story/hr-block-coupon/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
+      "source": "The Register",
+      "category": "AI",
+      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+      "summary": "Brings its serverless platform on-prem but only for big…",
+      "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "image": "https://image.theregister.com/?imageId=5224165&width=800",
+      "published": "2026-12-15T03:44:55Z"
     },
     {
-      "source": "WIRED",
+      "source": "Engadget",
+      "category": "AI",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+      "published": "2026-12-15T02:44:35Z"
+    },
+    {
+      "source": "Engadget",
       "category": "Tech",
-      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-      "summary": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-      "link": "https://www.wired.com/story/legalzoom-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+      "link": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg",
+      "published": "2026-12-15T01:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Nutribullet Recalls Over 31 Million Blenders After Hundreds of Injuries",
+      "summary": "The massive Nutribullet recall comes following reports of cuts and burns tied to damaged cups. Here’s how to check yours.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/nutribullet-recalls-over-31-million-blenders-injuries-check-yours/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/nutribullet-600w-empty-scale.jpg",
+      "published": "2026-12-15T00:58:12Z"
     }
   ]
 }

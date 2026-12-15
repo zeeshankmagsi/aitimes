@@ -88,11 +88,21 @@ def entry_image(entry):
     for media in entry.get("media_content", []) or []:
         if media.get("url"):
             return media["url"]
+    for media in entry.get("media_thumbnail", []) or []:
+        if media.get("url"):
+            return media["url"]
     for link in entry.get("links", []) or []:
         if link.get("rel") == "enclosure" and "image" in (link.get("type") or ""):
             return link.get("href", "")
-    match = re.search(r'<img[^>]+src="([^"]+)"', entry.get("summary", "") or "")
-    return match.group(1) if match else ""
+    for field in ("summary", "description"):
+        match = re.search(r'<img[^>]+src="([^"]+)"', entry.get(field, "") or "")
+        if match:
+            return match.group(1)
+    for content in entry.get("content", []) or []:
+        match = re.search(r'<img[^>]+src="([^"]+)"', content.get("value", "") or "")
+        if match:
+            return match.group(1)
+    return ""
 
 
 def entry_date(entry):
@@ -101,6 +111,19 @@ def entry_date(entry):
         return None
     return datetime(*parsed[:6], tzinfo=timezone.utc)
 
+
+
+# ------------------------------------------------------- promo filter
+# Coupon / promo-code / shopping-deal items are not news and must never
+# reach the front page (WIRED and CNET feeds flood with them).
+PROMO_RE = re.compile(
+    r"promo\s*code|coupon|discount\s*code|voucher\s*code|"
+    r"\b\d+%\s*off\b|best\s+deals?\b|deals?\s+of\s+the\s+day|"
+    r"black\s+friday|cyber\s+monday|price\s+drop|"
+    r"save\s+\$\d|/coupons?/|/promo", re.I)
+
+def is_promo(title, summary, link):
+    return bool(PROMO_RE.search(title) or PROMO_RE.search(link))
 
 # --------------------------------------------------------------- fetch
 def fetch_stories():
@@ -122,6 +145,8 @@ def fetch_stories():
                 summary = summary.rsplit(" ", 1)[0] + "…"
             when = entry_date(entry)
             if not title or when is None:
+                continue
+            if is_promo(title, summary, link):
                 continue
             stories.append({
                 "src": source,
@@ -257,6 +282,34 @@ UTC_CLOCK = """<script id="utcClock">
   </script>
   """
 
+
+IMG_FALLBACK = """<script id="imgFallback">
+  /* Broken or missing story photos become a clean AITimes placeholder. */
+  (function(){
+    function fix(img){
+      if (img.dataset.fbk) return; img.dataset.fbk = "1";
+      var d = document.createElement("div");
+      d.className = "img-fallback"; d.textContent = "AITimes";
+      d.style.cssText = "display:flex;align-items:center;justify-content:center;" +
+        "background:linear-gradient(135deg,#1a1a2e,#16213e);color:#e8e8e8;" +
+        "font-family:Georgia,serif;font-size:22px;letter-spacing:2px;" +
+        "width:100%;height:100%;min-height:140px;aspect-ratio:16/9";
+      if (img.parentNode) img.parentNode.replaceChild(d, img);
+    }
+    function scan(){
+      document.querySelectorAll("img").forEach(function(img){
+        if (!img.getAttribute("src")) { fix(img); return; }
+        img.addEventListener("error", function(){ fix(img); });
+        if (img.complete && img.naturalWidth === 0) fix(img);
+      });
+    }
+    if (document.readyState === "loading")
+      document.addEventListener("DOMContentLoaded", scan); else scan();
+    setTimeout(scan, 1500); setTimeout(scan, 4000);
+  })();
+  </script>
+  """
+
 def refresh_chrome(page, stories, now_utc):
     """Masthead date in UTC, no auto-update strip, fresh ticker + front page."""
     stamp = now_utc.strftime("%A, %B %-d, %Y \u00b7 %H:%M UTC")
@@ -302,6 +355,8 @@ def refresh_chrome(page, stories, now_utc):
     # Live UTC clock in the masthead (injected once).
     if 'id="utcClock"' not in page:
         page = page.replace("</body>", UTC_CLOCK + "</body>", 1)
+    if 'id="imgFallback"' not in page:
+        page = page.replace("</body>", IMG_FALLBACK + "</body>", 1)
     return page
 
 # ------------------------------------------------- articles + SEO
