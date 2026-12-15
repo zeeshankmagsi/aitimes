@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-15T04:00:46Z",
+  "edition": "2026-12-15T05:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "link": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg",
+      "published": "2026-12-15T03:53:29Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+      "summary": "Brings its serverless platform on-prem but only for big…",
+      "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "image": "https://image.theregister.com/?imageId=5224165&width=800",
+      "published": "2026-12-15T03:44:55Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -56,6 +74,15 @@
       "published": "2026-12-15T00:03:13Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "summary": "We'll stream your screen to our AI model and operate your computer for…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "image": "https://image.theregister.com/?imageId=5316578&width=800",
+      "published": "2026-12-15T00:02:29Z"
+    },
+    {
       "source": "Engadget",
       "category": "AI",
       "title": "What are considered good specs for a power bank?",
@@ -83,6 +110,15 @@
       "published": "2026-12-14T23:42:39Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "AFRINIC exits receivership as court finds election results stand",
+      "summary": "Regional internet registry still faces 40 unresolved court…",
+      "link": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+      "image": "https://image.theregister.com/?imageId=263294&width=800",
+      "published": "2026-12-14T23:39:25Z"
+    },
+    {
       "source": "WIRED",
       "category": "AI",
       "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "image": "",
       "published": "2026-12-14T23:29:12Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How long do SSDs typically last?",
-      "summary": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.",
-      "link": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
-      "image": "https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg",
-      "published": "2026-12-14T23:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety…",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
-      "published": "2026-12-14T22:54:36Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th,…",
-      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "image": "",
-      "published": "2026-12-14T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #813 on Tuesday, Dec. 15, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-14T22:00:00Z"
     }
   ]
 }
