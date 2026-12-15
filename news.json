@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-15T22:00:45Z",
+  "edition": "2026-12-15T23:00:57Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+      "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
+      "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+      "image": "https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg",
+      "published": "2026-12-15T22:36:34Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 16, #814",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #814 on Wednesday, Dec. 16, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-16-puzzle-814/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-15T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
+      "summary": "Some of the bugs patched could allow a malicious actor to take control of your data.",
+      "link": "https://www.cnet.com/tech/services-and-software/apple-ios-27-3-iphone-bug-patches/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-05.jpg",
+      "published": "2026-12-15T21:59:26Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to…",
+      "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "image": "https://image.theregister.com/?imageId=233597&width=800",
+      "published": "2026-12-15T21:58:23Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -56,6 +92,15 @@
       "published": "2026-12-15T21:09:49Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "I spy with my little AI",
+      "summary": "Bots are faster and cheaper than private…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+      "image": "https://image.theregister.com/?imageId=5316842&width=800",
+      "published": "2026-12-15T21:08:31Z"
+    },
+    {
       "source": "BBC News",
       "category": "AI",
       "title": "Tech Life",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
       "image": "https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg",
       "published": "2026-12-15T20:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "image": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg",
-      "published": "2026-12-15T20:01:22Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-      "summary": "Crims put victim discovery on…",
-      "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-      "image": "https://image.theregister.com/?imageId=5316835&width=800",
-      "published": "2026-12-15T19:44:59Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
-      "published": "2026-12-15T19:44:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital…",
-      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T19:33:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "New York Times enters AI content partnership with Google",
-      "summary": "The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.",
-      "link": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-      "image": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg",
-      "published": "2026-12-15T19:30:36Z"
     }
   ]
 }
