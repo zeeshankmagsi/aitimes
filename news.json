@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-15T12:00:57Z",
+  "edition": "2026-12-15T13:00:49Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning…",
+      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+      "image": "https://image.theregister.com/?imageId=5301929&width=800",
+      "published": "2026-12-15T12:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
+      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
+      "link": "https://www.wired.com/story/gifts-for-friends/",
+      "image": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg",
+      "published": "2026-12-15T12:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
+      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
+      "link": "https://www.wired.com/story/best-wireless-earbuds/",
+      "image": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
+      "published": "2026-12-15T12:02:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Microsoft hotpatches a hotpatch again",
+      "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+      "image": "https://image.theregister.com/?imageId=254208&width=800",
+      "published": "2026-12-15T12:02:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -18,6 +54,15 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Meta fined $295 million for boxing out French ad company",
+      "summary": "France's antitrust regulator found it intentionally blocked access to a local ad-verification company.",
+      "link": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+      "image": "https://www.engadget.com/img/gallery/meta-fined-295-million-for-boxing-out-french-ad-company/l-intro-1797335278.jpg",
+      "published": "2026-12-15T11:49:02Z"
     },
     {
       "source": "The Verge",
@@ -45,6 +90,24 @@
       "link": "https://www.wired.com/story/gifts-for-parents-2026/",
       "image": "https://media.wired.com/photos/6b0148e905903ab357a102a6/master/pass/The-Best-Gifts-for-New-Parents-(and-Their-Little-One).jpg",
       "published": "2026-12-15T11:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+      "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for…",
+      "link": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+      "image": "https://image.theregister.com/?imageId=5316569&width=800",
+      "published": "2026-12-15T11:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning…",
+      "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+      "image": "https://i.guim.co.uk/img/media/7f6995a23d5d3f6329ff0534734e33fbe49f1a39/0_0_3313_2652/master/3313.jpg?width=140&quality=85&auto=format&fit=max&s=54f8b67b1b85ba7dd35162c939c67036",
+      "published": "2026-12-15T11:11:55Z"
     },
     {
       "source": "WIRED",
@@ -81,69 +144,6 @@
       "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
       "image": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg",
       "published": "2026-12-15T10:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-      "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-      "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
-      "image": "https://media.wired.com/photos/685f456cde3ddb7f4c50fa01/master/pass/Update-%20The%20Best%203-in-1%20Apple%20Wireless%20Chargers.png",
-      "published": "2026-12-15T10:15:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
-      "published": "2026-12-15T10:00:20Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Science",
-      "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-      "summary": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in…",
-      "link": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
-      "image": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
-      "published": "2026-12-15T10:00:12Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
-      "published": "2026-12-15T10:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Star Trek chief Alex Kurtzman officially steps down",
-      "summary": "Alex Kurtzman, who has overseen almost all of Star Trek's streaming era, is out.",
-      "link": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
-      "image": "https://www.engadget.com/img/gallery/star-trek-chief-alex-kurtzman-officially-steps-down/l-intro-1797327859.jpg",
-      "published": "2026-12-15T09:47:05Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Even AI agents get distracted by video games, study finds",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It’s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive…",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "image": "https://i.guim.co.uk/img/media/da7728fb7147f7a512325151ad18b5c87e77acd6/0_19_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=db3918994568f8ca329bdd3eebfc0a2c",
-      "published": "2026-12-15T09:00:16Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.…",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "image": "",
-      "published": "2026-12-15T08:24:23Z"
     }
   ]
 }
