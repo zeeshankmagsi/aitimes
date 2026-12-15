@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-15T07:00:49Z",
+  "edition": "2026-12-15T08:00:43Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Dangerous AI incident could be weeks aways, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-15T07:53:54Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Valvoline Coupons and Promo Codes for December 2026",
+      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+      "link": "https://www.wired.com/story/valvoline-coupons/",
+      "image": "",
+      "published": "2026-12-15T06:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Science",
@@ -16,24 +34,6 @@
       "title": "TurboTax Full Service Coupons This December 2026",
       "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
       "link": "https://www.wired.com/story/turbotax-coupon/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "link": "https://www.wired.com/story/canon-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Valvoline Coupons and Promo Codes for December 2026",
-      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-      "link": "https://www.wired.com/story/valvoline-coupons/",
       "image": "",
       "published": "2026-12-15T06:00:00Z"
     },
@@ -76,9 +76,9 @@
     {
       "source": "WIRED",
       "category": "Tech",
-      "title": "20% Off Samsung Promo Code | December 2026",
-      "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
-      "link": "https://www.wired.com/story/samsung-promo-codes/",
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+      "link": "https://www.wired.com/story/canon-promo-code/",
       "image": "",
       "published": "2026-12-15T06:00:00Z"
     },
@@ -128,22 +128,22 @@
       "published": "2026-12-15T06:00:00Z"
     },
     {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
-      "link": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg",
-      "published": "2026-12-15T03:53:29Z"
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "20% Off Samsung Promo Code | December 2026",
+      "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+      "link": "https://www.wired.com/story/samsung-promo-codes/",
+      "image": "",
+      "published": "2026-12-15T06:00:00Z"
     },
     {
       "source": "The Register",
-      "category": "AI",
-      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-      "summary": "Brings its serverless platform on-prem but only for big…",
-      "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-      "image": "https://image.theregister.com/?imageId=5224165&width=800",
-      "published": "2026-12-15T03:44:55Z"
+      "category": "Tech",
+      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+      "summary": "And VMware, too,…",
+      "link": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+      "image": "https://image.theregister.com/?imageId=1681476&width=800",
+      "published": "2026-12-15T05:52:19Z"
     }
   ]
 }
