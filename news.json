@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-15T01:00:41Z",
+  "edition": "2026-12-15T02:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+      "link": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg",
+      "published": "2026-12-15T01:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Nutribullet Recalls Over 31 Million Blenders After Hundreds of Injuries",
+      "summary": "The massive Nutribullet recall comes following reports of cuts and burns tied to damaged cups. Here’s how to check yours.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/nutribullet-recalls-over-31-million-blenders-injuries-check-yours/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/nutribullet-600w-empty-scale.jpg",
+      "published": "2026-12-15T00:58:12Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -110,6 +128,15 @@
       "published": "2026-12-14T23:00:00Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety…",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
+      "published": "2026-12-14T22:54:36Z"
+    },
+    {
       "source": "The Register",
       "category": "AI",
       "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
@@ -117,33 +144,6 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
       "image": "https://image.theregister.com/?imageId=5316550&width=800",
       "published": "2026-12-14T22:02:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th,…",
-      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "image": "",
-      "published": "2026-12-14T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #813 on Tuesday, Dec. 15, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-14T22:00:00Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "Tech",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "image": "",
-      "published": "2026-12-14T21:49:44Z"
     }
   ]
 }
