@@ -1,23 +1,32 @@
 {
-  "edition": "2026-12-15T08:00:43Z",
+  "edition": "2026-12-15T09:00:50Z",
   "stories": [
     {
       "source": "BBC News",
       "category": "AI",
-      "title": "Dangerous AI incident could be weeks aways, warns PM",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
       "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
       "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "image": "",
-      "published": "2026-12-15T07:53:54Z"
+      "published": "2026-12-15T08:33:30Z"
     },
     {
-      "source": "WIRED",
+      "source": "MIT Technology Review",
       "category": "AI",
-      "title": "Valvoline Coupons and Promo Codes for December 2026",
-      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-      "link": "https://www.wired.com/story/valvoline-coupons/",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.…",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "image": "",
-      "published": "2026-12-15T06:00:00Z"
+      "published": "2026-12-15T08:24:23Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded…",
+      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "image": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2",
+      "published": "2026-12-15T07:33:37Z"
     },
     {
       "source": "WIRED",
@@ -66,6 +75,15 @@
     },
     {
       "source": "WIRED",
+      "category": "AI",
+      "title": "Valvoline Coupons and Promo Codes for December 2026",
+      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+      "link": "https://www.wired.com/story/valvoline-coupons/",
+      "image": "",
+      "published": "2026-12-15T06:00:00Z"
+    },
+    {
+      "source": "WIRED",
       "category": "Tech",
       "title": "Columbia Promo Codes: 15% Off | December 2026",
       "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
@@ -102,24 +120,6 @@
     },
     {
       "source": "WIRED",
-      "category": "Tech",
-      "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
-      "summary": "Get 30% off, 20% off, and free shipping with our Design Within Reach coupon codes, plus up to 50% off furniture with these special discounts.",
-      "link": "https://www.wired.com/story/design-within-reach-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-      "summary": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-      "link": "https://www.wired.com/story/legalzoom-promo-code/",
-      "image": "",
-      "published": "2026-12-15T06:00:00Z"
-    },
-    {
-      "source": "WIRED",
       "category": "AI",
       "title": "Altra Running Promo Codes: 10% Off December 2026",
       "summary": "Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.",
@@ -137,13 +137,13 @@
       "published": "2026-12-15T06:00:00Z"
     },
     {
-      "source": "The Register",
+      "source": "WIRED",
       "category": "Tech",
-      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-      "summary": "And VMware, too,…",
-      "link": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
-      "image": "https://image.theregister.com/?imageId=1681476&width=800",
-      "published": "2026-12-15T05:52:19Z"
+      "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
+      "summary": "Get 30% off, 20% off, and free shipping with our Design Within Reach coupon codes, plus up to 50% off furniture with these special discounts.",
+      "link": "https://www.wired.com/story/design-within-reach-promo-code/",
+      "image": "",
+      "published": "2026-12-15T06:00:00Z"
     }
   ]
 }
