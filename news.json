@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-15T10:26:55Z",
+  "edition": "2026-12-15T11:00:49Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+      "published": "2026-12-15T10:49:58Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
+      "summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
+      "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
+      "image": "https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg",
+      "published": "2026-12-15T10:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
+      "summary": "Three Anker chargers are all you need to power your gadgets.",
+      "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
+      "image": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg",
+      "published": "2026-12-15T10:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms…",
+      "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+      "image": "https://image.theregister.com/?imageId=4094220&width=800",
+      "published": "2026-12-15T10:29:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -9,15 +45,6 @@
       "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
       "image": "https://media.wired.com/photos/685f456cde3ddb7f4c50fa01/master/pass/Update-%20The%20Best%203-in-1%20Apple%20Wireless%20Chargers.png",
       "published": "2026-12-15T10:15:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-      "published": "2026-12-15T10:02:26Z"
     },
     {
       "source": "BBC News",
@@ -117,33 +144,6 @@
       "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
       "image": "https://image.theregister.com/?imageId=5224165&width=800",
       "published": "2026-12-15T03:44:55Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
-      "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
-      "published": "2026-12-15T02:44:35Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
-      "link": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg",
-      "published": "2026-12-15T01:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Nutribullet Recalls Over 31 Million Blenders After Hundreds of Injuries",
-      "summary": "The massive Nutribullet recall comes following reports of cuts and burns tied to damaged cups. Here’s how to check yours.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/nutribullet-recalls-over-31-million-blenders-injuries-check-yours/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/nutribullet-600w-empty-scale.jpg",
-      "published": "2026-12-15T00:58:12Z"
     }
   ]
 }
