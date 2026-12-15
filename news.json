@@ -1,149 +1,149 @@
 {
-  "edition": "2026-12-15T18:00:46Z",
+  "edition": "2026-12-15T19:00:57Z",
   "stories": [
     {
-      "source": "The Register",
-      "category": "Science",
-      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could…",
-      "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-      "image": "https://image.theregister.com/?imageId=241339&width=800",
-      "published": "2026-12-15T17:59:00Z"
-    },
-    {
-      "source": "Google DeepMind",
+      "source": "The Verge",
       "category": "AI",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "image": "",
-      "published": "2026-12-15T17:53:30Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 useful apps that can assist you during a power outage",
-      "summary": "More extreme weather events mean more possibilities for power outages. Here are some apps to have on your phone so you're prepared for when the lights go out.",
-      "link": "https://www.engadget.com/2340301/apps-that-assist-during-power-outage/",
-      "image": "https://www.engadget.com/img/gallery/3-useful-apps-that-can-assist-you-during-a-power-outage/l-intro-1796761343.jpg",
-      "published": "2026-12-15T17:45:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports…",
-      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg",
-      "published": "2026-12-15T17:39:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
-      "summary": "The software could start showing up in cars next month.",
-      "link": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
-      "image": "https://www.engadget.com/img/gallery/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/l-intro-1797356150.jpg",
-      "published": "2026-12-15T17:36:52Z"
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has…",
+      "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&#038;strip=all&#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
+      "published": "2026-12-15T19:00:00Z"
     },
     {
       "source": "The Verge",
-      "category": "Tech",
-      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-      "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its…",
-      "link": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T17:36:09Z"
+      "category": "AI",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T19:00:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+      "published": "2026-12-15T18:49:20Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Muse AI now has a Windows app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes…",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T18:46:25Z"
     },
     {
       "source": "The Register",
+      "category": "AI",
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "image": "https://image.theregister.com/?imageId=5225140&width=800",
+      "published": "2026-12-15T18:38:00Z"
+    },
+    {
+      "source": "ZDNet",
       "category": "Security",
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "summary": "Email client maker patches supply chain compromise but can't rule out data…",
-      "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-      "image": "https://image.theregister.com/?imageId=5316712&width=800",
-      "published": "2026-12-15T17:33:00Z"
+      "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+      "summary": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
+      "link": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg",
+      "published": "2026-12-15T18:30:20Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T18:12:17Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
+      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
+      "link": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg",
+      "published": "2026-12-15T18:09:13Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+      "published": "2026-12-15T18:02:43Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "Tech",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "image": "",
+      "published": "2026-12-15T18:01:30Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "image": "",
+      "published": "2026-12-15T18:00:53Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "published": "2026-12-15T18:00:31Z"
+    },
+    {
+      "source": "OpenAI",
+      "category": "AI",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "image": "",
+      "published": "2026-12-15T18:00:00Z"
+    },
+    {
+      "source": "OpenAI",
+      "category": "Security",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "image": "",
+      "published": "2026-12-15T18:00:00Z"
     },
     {
       "source": "Google AI Blog",
       "category": "AI",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "published": "2026-12-15T17:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-      "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-      "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
-      "published": "2026-12-15T17:24:20Z"
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "a video showing the flow launch…",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+      "published": "2026-12-15T18:00:00Z"
     },
     {
       "source": "Engadget",
       "category": "Tech",
-      "title": "Here's how you can give your old Mac mini a new purpose as a home server",
-      "summary": "A retired Mac mini doesn't have to sit in a drawer. With the right setup it can become a low-power home server that earns its keep every day.",
-      "link": "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-you-can-give-your-old-mac-mini-a-new-purpose-as-a-home-server/l-intro-1796768524.jpg",
-      "published": "2026-12-15T17:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
-      "published": "2026-12-15T17:03:32Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "I tried Apple’s new indoor security camera",
-      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door…",
-      "link": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T17:00:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T16:46:04Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why you should never point a laser pointer at a smartphone camera",
-      "summary": "There are a smorgasbord of rules to follow when using laser pointers, whether that's never pointing a laser at an aircraft or your own eyes.",
-      "link": "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-point-a-laser-pointer-at-a-smartphone-camera/l-intro-1796753359.jpg",
-      "published": "2026-12-15T16:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
-      "published": "2026-12-15T16:42:22Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T16:30:00Z"
+      "title": "Why you should never ignore updates on your iOS device",
+      "summary": "We get it. Not being able to use your iPhone for an unspecified number of minutes is annoying, but updates often mean security fixes with little downside.",
+      "link": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-ignore-updates-on-your-ios-device/l-intro-1796768057.jpg",
+      "published": "2026-12-15T18:00:00Z"
     }
   ]
 }
