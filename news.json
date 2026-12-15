@@ -1,6 +1,114 @@
 {
-  "edition": "2026-12-15T17:00:52Z",
+  "edition": "2026-12-15T18:00:46Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could…",
+      "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+      "image": "https://image.theregister.com/?imageId=241339&width=800",
+      "published": "2026-12-15T17:59:00Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "AI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "image": "",
+      "published": "2026-12-15T17:53:30Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 useful apps that can assist you during a power outage",
+      "summary": "More extreme weather events mean more possibilities for power outages. Here are some apps to have on your phone so you're prepared for when the lights go out.",
+      "link": "https://www.engadget.com/2340301/apps-that-assist-during-power-outage/",
+      "image": "https://www.engadget.com/img/gallery/3-useful-apps-that-can-assist-you-during-a-power-outage/l-intro-1796761343.jpg",
+      "published": "2026-12-15T17:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg",
+      "published": "2026-12-15T17:39:31Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
+      "summary": "The software could start showing up in cars next month.",
+      "link": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
+      "image": "https://www.engadget.com/img/gallery/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/l-intro-1797356150.jpg",
+      "published": "2026-12-15T17:36:52Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
+      "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its…",
+      "link": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T17:36:09Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "summary": "Email client maker patches supply chain compromise but can't rule out data…",
+      "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "image": "https://image.theregister.com/?imageId=5316712&width=800",
+      "published": "2026-12-15T17:33:00Z"
+    },
+    {
+      "source": "Google AI Blog",
+      "category": "AI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+      "published": "2026-12-15T17:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+      "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+      "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
+      "published": "2026-12-15T17:24:20Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how you can give your old Mac mini a new purpose as a home server",
+      "summary": "A retired Mac mini doesn't have to sit in a drawer. With the right setup it can become a low-power home server that earns its keep every day.",
+      "link": "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-you-can-give-your-old-mac-mini-a-new-purpose-as-a-home-server/l-intro-1796768524.jpg",
+      "published": "2026-12-15T17:15:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+      "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
+      "published": "2026-12-15T17:03:32Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "I tried Apple’s new indoor security camera",
+      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door…",
+      "link": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T17:00:20Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +117,15 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T16:46:04Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why you should never point a laser pointer at a smartphone camera",
+      "summary": "There are a smorgasbord of rules to follow when using laser pointers, whether that's never pointing a laser at an aircraft or your own eyes.",
+      "link": "https://www.engadget.com/2339734/why-you-should-never-point-laser-pointer-at-smartphone-camera/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-point-a-laser-pointer-at-a-smartphone-camera/l-intro-1796753359.jpg",
+      "published": "2026-12-15T16:45:00Z"
     },
     {
       "source": "WIRED",
@@ -27,123 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T16:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Google Introduces New Agentic Features for Gemini and Gemini Live",
-      "summary": "A new “Agent” tab keeps everything in a single, continuous conversation.",
-      "link": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-14-at-1.15.37-PM.png",
-      "published": "2026-12-15T16:16:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
-      "summary": "AI seal locks personal AI data in a hardware vault.",
-      "link": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-      "image": "https://www.engadget.com/img/gallery/this-android-17-privacy-feature-protects-your-ai-activity-but-only-for-some-users/l-intro-1796766540.jpg",
-      "published": "2026-12-15T16:15:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
-      "summary": "Your next phone may contain refurbished memory, and you’ll never know.",
-      "link": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg",
-      "published": "2026-12-15T16:09:14Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed…",
-      "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/414_192_3995_3197/master/3995.jpg?width=140&quality=85&auto=format&fit=max&s=e2e41a11f70e969a4fb89e0f26797859",
-      "published": "2026-12-15T16:08:57Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Public’s new trading platform is built around AI",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators,…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T16:03:16Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "link": "https://www.wired.com/story/science-corp-living-brain-implant/",
-      "image": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
-      "published": "2026-12-15T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Apple starts shipping Mac minis assembled at its Houston campus",
-      "summary": "The first units will arrive next week.",
-      "link": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
-      "image": "https://www.engadget.com/img/gallery/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/l-intro-1797350340.jpg",
-      "published": "2026-12-15T15:59:39Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "image": "",
-      "published": "2026-12-15T15:47:52Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The simplest way to move your Android Auto taskbar anywhere you want",
-      "summary": "Your Android Auto taskbar is stuck on the bottom or the side, and there's no setting to move it. A few quirks decide which one you get and how to switch.",
-      "link": "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/",
-      "image": "https://www.engadget.com/img/gallery/the-simplest-way-to-move-your-android-auto-taskbar-anywhere-you-want/l-intro-1796766169.jpg",
-      "published": "2026-12-15T15:45:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
-      "published": "2026-12-15T15:33:28Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Dia browser is going all in on the split screen",
-      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate…",
-      "link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/CleanShot-2026-12-15-at-9.13.06-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T15:30:00Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "image": "",
-      "published": "2026-12-15T15:13:08Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "AI",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early…",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-      "published": "2026-12-15T15:00:00Z"
     }
   ]
 }
