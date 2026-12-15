@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-15T11:00:49Z",
+  "edition": "2026-12-15T12:00:57Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally…",
+      "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify…",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T11:30:59Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
+      "summary": "The oddball in your life will love you that much more.",
+      "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
+      "image": "https://media.wired.com/photos/6b1abd87370c3679bc2f53d8/master/pass/Gift%20Guide%203.jpg",
+      "published": "2026-12-15T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
+      "summary": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
+      "link": "https://www.wired.com/story/gifts-for-parents-2026/",
+      "image": "https://media.wired.com/photos/6b0148e905903ab357a102a6/master/pass/The-Best-Gifts-for-New-Parents-(and-Their-Little-One).jpg",
+      "published": "2026-12-15T11:15:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+      "summary": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
+      "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "image": "https://media.wired.com/photos/6b2061f6117e5bddd03ec5ab/master/pass/Science_How%20Much%20Energy%20It%20Would%20Take%20to%20Make%20Elon%E2%80%99s%20Space%20Data%20Center%20Dream%20a%20Reality_v1.jpg",
+      "published": "2026-12-15T11:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -27,15 +81,6 @@
       "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
       "image": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg",
       "published": "2026-12-15T10:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
-      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms…",
-      "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
-      "image": "https://image.theregister.com/?imageId=4094220&width=800",
-      "published": "2026-12-15T10:29:00Z"
     },
     {
       "source": "WIRED",
@@ -83,15 +128,6 @@
       "published": "2026-12-15T09:47:05Z"
     },
     {
-      "source": "The Register",
-      "category": "Security",
-      "title": "AJ Bell admits intruder accessed customer account information",
-      "summary": "Another British investment platform falls victim to a security breach in less than a…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-      "image": "https://image.theregister.com/?imageId=5316439&width=800",
-      "published": "2026-12-15T09:28:00Z"
-    },
-    {
       "source": "The Guardian",
       "category": "Security",
       "title": "Even AI agents get distracted by video games, study finds",
@@ -108,42 +144,6 @@
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "image": "",
       "published": "2026-12-15T08:24:23Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Burnham plans to embed AI across UK public services and economy",
-      "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded…",
-      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-      "image": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2",
-      "published": "2026-12-15T07:33:37Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-      "summary": "And VMware, too,…",
-      "link": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
-      "image": "https://image.theregister.com/?imageId=1681476&width=800",
-      "published": "2026-12-15T05:52:19Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
-      "link": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg",
-      "published": "2026-12-15T03:53:29Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-      "summary": "Brings its serverless platform on-prem but only for big…",
-      "link": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-      "image": "https://image.theregister.com/?imageId=5224165&width=800",
-      "published": "2026-12-15T03:44:55Z"
     }
   ]
 }
