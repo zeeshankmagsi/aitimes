@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-15T21:00:44Z",
+  "edition": "2026-12-15T22:00:45Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T21:45:14Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about…",
+      "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4",
+      "published": "2026-12-15T21:42:25Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Long Live Budget Smartphones! Demand for Recycled Memory Is Booming",
+      "summary": "A new forecast says 5% of all smartphones globally will use recycled memory in 2027.",
+      "link": "https://www.cnet.com/tech/mobile/budget-phones-increased-demand-recycled-memory/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/65b23221-d943-4e27-81d7-e19163ffaee5.jpg",
+      "published": "2026-12-15T21:30:10Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can now edit your Bluesky posts",
+      "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
+      "link": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+      "image": "https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg",
+      "published": "2026-12-15T21:26:22Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
+      "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg",
+      "published": "2026-12-15T21:23:38Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of…",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T21:09:49Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Tech Life",
+      "summary": "A music streaming platform is banning fully AI-generated content.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
+      "published": "2026-12-15T21:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why you should never throw your old power banks in the trash",
+      "summary": "Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.",
+      "link": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg",
+      "published": "2026-12-15T21:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+      "summary": "The latest tools are available for nearly everyone with a personal Google account.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AdobeStock_1023255193_Editorial_Use_Only.jpeg",
+      "published": "2026-12-15T20:51:37Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -63,87 +144,6 @@
       "link": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
       "image": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg",
       "published": "2026-12-15T19:30:36Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Which Android phones are most similar to the Motorola Signature 27?",
-      "summary": "Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?",
-      "link": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/",
-      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg",
-      "published": "2026-12-15T19:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Bluesky gets an edit button",
-      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the…",
-      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T19:15:36Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-      "image": "https://media.wired.com/photos/6b217c170c302c1372c0878b/master/pass/GettyImages-2275272770.jpg",
-      "published": "2026-12-15T19:03:50Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Science",
-      "title": "Was There Life on Venus? If So, It Likely Didn’t Last Long",
-      "summary": "New research digs into the planet’s weird spin behavior to project how long a habitable state might have endured.",
-      "link": "https://www.cnet.com/science/space/venus-spin-climate-interaction-study/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Venus-.jpg",
-      "published": "2026-12-15T19:00:03Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has…",
-      "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&#038;strip=all&#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
-      "published": "2026-12-15T19:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This CPU spec doesn't matter as much as you think",
-      "summary": "There are many specs to consider when choosing a CPU, whether you're building a gaming or productivity rig. But not all specs are equally important.",
-      "link": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/",
-      "image": "https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg",
-      "published": "2026-12-15T19:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-      "published": "2026-12-15T18:49:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Muse AI now has a Windows app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes…",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T18:46:25Z"
     }
   ]
 }
