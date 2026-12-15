@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-15T02:00:47Z",
+  "edition": "2026-12-15T03:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+      "published": "2026-12-15T02:44:35Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
       "published": "2026-12-14T22:54:36Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
-      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "image": "https://image.theregister.com/?imageId=5316550&width=800",
-      "published": "2026-12-14T22:02:00Z"
     }
   ]
 }
