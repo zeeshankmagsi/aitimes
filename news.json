@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-15T19:00:57Z",
+  "edition": "2026-12-15T20:00:54Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "summary": "Cases of the parasitic flies have tripled since the start of November.",
+      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
+      "published": "2026-12-15T19:44:38Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital…",
+      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T19:33:05Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "New York Times enters AI content partnership with Google",
+      "summary": "The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.",
+      "link": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "image": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg",
+      "published": "2026-12-15T19:30:36Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Which Android phones are most similar to the Motorola Signature 27?",
+      "summary": "Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?",
+      "link": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/",
+      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-motorola-signature-27/l-intro-1796373004.jpg",
+      "published": "2026-12-15T19:30:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Bluesky gets an edit button",
+      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the…",
+      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T19:15:36Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
+      "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+      "image": "https://media.wired.com/photos/6b217c170c302c1372c0878b/master/pass/GettyImages-2275272770.jpg",
+      "published": "2026-12-15T19:03:50Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "Was There Life on Venus? If So, It Likely Didn’t Last Long",
+      "summary": "New research digs into the planet’s weird spin behavior to project how long a habitable state might have endured.",
+      "link": "https://www.cnet.com/science/space/venus-spin-climate-interaction-study/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Venus-.jpg",
+      "published": "2026-12-15T19:00:03Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -20,9 +83,18 @@
       "published": "2026-12-15T19:00:00Z"
     },
     {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This CPU spec doesn't matter as much as you think",
+      "summary": "There are many specs to consider when choosing a CPU, whether you're building a gaming or productivity rig. But not all specs are equally important.",
+      "link": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/",
+      "image": "https://www.engadget.com/img/gallery/this-cpu-spec-doesnt-matter-as-much-as-you-think/l-intro-1796793653.jpg",
+      "published": "2026-12-15T19:00:00Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "AI",
-      "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
@@ -36,6 +108,15 @@
       "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T18:46:25Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
+      "summary": "The new beta feature lets you create stylized home screen widgets in a snap.",
+      "link": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Widgets-1.png",
+      "published": "2026-12-15T18:40:59Z"
     },
     {
       "source": "The Register",
@@ -63,87 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T18:12:17Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
-      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
-      "link": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg",
-      "published": "2026-12-15T18:09:13Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
-      "published": "2026-12-15T18:02:43Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "Tech",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "image": "",
-      "published": "2026-12-15T18:01:30Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "image": "",
-      "published": "2026-12-15T18:00:53Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-      "published": "2026-12-15T18:00:31Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "image": "",
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "Security",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "image": "",
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "AI",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "a video showing the flow launch…",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why you should never ignore updates on your iOS device",
-      "summary": "We get it. Not being able to use your iPhone for an unspecified number of minutes is annoying, but updates often mean security fixes with little downside.",
-      "link": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-ignore-updates-on-your-ios-device/l-intro-1796768057.jpg",
-      "published": "2026-12-15T18:00:00Z"
     }
   ]
 }
