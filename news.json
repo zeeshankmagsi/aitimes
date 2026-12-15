@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-15T00:00:46Z",
+  "edition": "2026-12-15T01:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 of the most common issues with Starlink internet",
+      "summary": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
+      "link": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-common-issues-with-starlink-internet/l-intro-1796761954.jpg",
+      "published": "2026-12-15T00:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
+      "summary": "Meta is just the latest AI company to be caught shredding literature to provide training data for its large language models.",
+      "link": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2207798306.jpg",
+      "published": "2026-12-15T00:23:43Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "image": "",
+      "published": "2026-12-15T00:03:13Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "summary": "We'll stream your screen to our AI model and operate your computer for…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "image": "https://image.theregister.com/?imageId=5316578&width=800",
+      "published": "2026-12-15T00:02:29Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "What are considered good specs for a power bank?",
+      "summary": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
+      "link": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+      "image": "https://www.engadget.com/img/gallery/what-are-considered-good-specs-for-a-power-bank/l-intro-1796753637.jpg",
+      "published": "2026-12-15T00:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
+      "summary": "The iPhone’s latest update breaks the security of Apple’s paid network service.",
+      "link": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/icloud-private-relay-phone.jpg",
+      "published": "2026-12-14T23:44:55Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
+      "summary": "The wave of hacks comes right as G20 leaders gather to debate limits on AI.",
+      "link": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2309749823.jpg",
+      "published": "2026-12-14T23:42:39Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "AFRINIC exits receivership as court finds election results stand",
+      "summary": "Regional internet registry still faces 40 unresolved court…",
+      "link": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+      "image": "https://image.theregister.com/?imageId=263294&width=800",
+      "published": "2026-12-14T23:39:25Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -22,7 +94,7 @@
     {
       "source": "The Verge",
       "category": "Tech",
-      "title": "States sue to block rule that would allow sports betting on prediction markets",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
       "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys…",
       "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "image": "",
@@ -72,78 +144,6 @@
       "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "image": "",
       "published": "2026-12-14T21:49:44Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-      "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
-      "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg",
-      "published": "2026-12-14T21:43:22Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
-      "published": "2026-12-14T21:38:06Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "summary": "\"The booster is meant to land with tiny…",
-      "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
-      "published": "2026-12-14T21:28:02Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Claude can build widgets for iOS and Android devices",
-      "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
-      "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-      "image": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
-      "published": "2026-12-14T21:21:53Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-      "published": "2026-12-14T21:18:21Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-      "summary": "From break-in to webshell and SYSTEM-level execution in under 13…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-      "image": "https://image.theregister.com/?imageId=5304691&width=800",
-      "published": "2026-12-14T21:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "TikTok Creators Bring ‘Avengers: Doomsday’ Videos to Disney Plus",
-      "summary": "TikTok videos will appear on Disney Plus, and it’s all starting with Avengers: Doomsday.",
-      "link": "https://www.cnet.com/tech/services-and-software/tiktok-avengers-doomsday-videos-disney-plus/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/avengers-doomsday-dr-doom-key-art.jpg",
-      "published": "2026-12-14T21:02:06Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-      "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
-      "published": "2026-12-14T21:00:25Z"
     }
   ]
 }
