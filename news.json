@@ -1,6 +1,123 @@
 {
-  "edition": "2026-12-15T14:00:54Z",
+  "edition": "2026-12-15T15:00:49Z",
   "stories": [
+    {
+      "source": "Google AI Blog",
+      "category": "AI",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early…",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+      "published": "2026-12-15T15:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving…",
+      "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T14:57:35Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+      "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+      "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
+      "published": "2026-12-15T14:55:42Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Run more apps on your PC by adjusting these settings",
+      "summary": "Your PC may be using memory on things you never open. Tweak a few settings to reclaim some RAM and run more apps without buying new hardware.",
+      "link": "https://www.engadget.com/2340199/run-more-apps-on-pc-adjust-settings/",
+      "image": "https://www.engadget.com/img/gallery/run-more-apps-on-your-pc-by-adjusting-these-settings/l-intro-1796764622.jpg",
+      "published": "2026-12-15T14:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to…",
+      "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
+      "published": "2026-12-15T14:32:10Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site,…",
+      "link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T14:27:48Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today…",
+      "link": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-15T14:18:38Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "What do the icons and buttons in your Gmail toolbar actually mean?",
+      "summary": "Archive, snooze, label or move? Gmail's toolbar icons are easy to mix up. Here is a quick guide to what each one actually does when you check a message.",
+      "link": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/",
+      "image": "https://www.engadget.com/img/gallery/what-do-the-icons-and-buttons-in-your-gmail-toolbar-actually-mean/l-intro-1796755467.jpg",
+      "published": "2026-12-15T14:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher…",
+      "link": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "image": "https://image.theregister.com/?imageId=225298&width=800",
+      "published": "2026-12-15T14:07:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+      "published": "2026-12-15T14:06:38Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year,…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+      "image": "https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=266a6cfb9200b7b2d13884c37385e2a2",
+      "published": "2026-12-15T14:00:03Z"
+    },
+    {
+      "source": "Google AI Blog",
+      "category": "AI",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google…",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+      "published": "2026-12-15T14:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The Apple Home Collection is now available",
+      "summary": "You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.",
+      "link": "https://www.engadget.com/2346239/apple-home-collection-available/",
+      "image": "https://www.engadget.com/img/gallery/the-apple-home-collection-is-now-available/l-intro-1797321072.jpg",
+      "published": "2026-12-15T14:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -23,127 +140,10 @@
       "source": "The Guardian",
       "category": "Security",
       "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest leading retailer to be hit by a cyber-attack, with thousands of…",
+      "summary": "UK’s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live – latest updates Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of…",
       "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
       "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/483_0_4267_3415/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=94eb780ae9ca17da1a3656e9f9124982",
       "published": "2026-12-15T13:29:26Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
-      "summary": "Zuckercorp faces hefty fines if it keeps competitors locked…",
-      "link": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
-      "image": "https://image.theregister.com/?imageId=254388&width=800",
-      "published": "2026-12-15T13:29:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-      "published": "2026-12-15T13:21:46Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to schedule texts on iPhone and Android so you never miss a birthday again",
-      "summary": "Scheduling a message so it's delivered at just the right time, even if you won't be available then.",
-      "link": "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/",
-      "image": "https://www.engadget.com/img/gallery/how-to-schedule-texts-on-iphone-and-android-so-you-never-miss-a-birthday-again/l-intro-1796761416.jpg",
-      "published": "2026-12-15T13:15:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the…",
-      "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
-      "published": "2026-12-15T13:10:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Is probability ruining my life? Chance would be a fine thing | Julia Carrie Wong",
-      "summary": "From prediction markets and LLMs to Spotify and p(doom), probability is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on…",
-      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-      "image": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
-      "published": "2026-12-15T13:00:09Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning…",
-      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "image": "https://image.theregister.com/?imageId=5301929&width=800",
-      "published": "2026-12-15T12:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "link": "https://www.wired.com/story/gifts-for-friends/",
-      "image": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg",
-      "published": "2026-12-15T12:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "link": "https://www.wired.com/story/best-wireless-earbuds/",
-      "image": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
-      "published": "2026-12-15T12:02:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Microsoft hotpatches a hotpatch again",
-      "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a…",
-      "link": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
-      "image": "https://image.theregister.com/?imageId=254208&width=800",
-      "published": "2026-12-15T12:02:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-      "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally…",
-      "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T12:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T12:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Meta fined $295 million for boxing out French ad company",
-      "summary": "France's antitrust regulator found it intentionally blocked access to a local ad-verification company.",
-      "link": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
-      "image": "https://www.engadget.com/img/gallery/meta-fined-295-million-for-boxing-out-french-ad-company/l-intro-1797335278.jpg",
-      "published": "2026-12-15T11:49:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify…",
-      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T11:30:59Z"
     }
   ]
 }
