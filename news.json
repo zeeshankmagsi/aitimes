@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-15T03:00:43Z",
+  "edition": "2026-12-15T04:00:46Z",
   "stories": [
     {
       "source": "Engadget",
@@ -56,15 +56,6 @@
       "published": "2026-12-15T00:03:13Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-      "summary": "We'll stream your screen to our AI model and operate your computer for…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "image": "https://image.theregister.com/?imageId=5316578&width=800",
-      "published": "2026-12-15T00:02:29Z"
-    },
-    {
       "source": "Engadget",
       "category": "AI",
       "title": "What are considered good specs for a power bank?",
@@ -90,15 +81,6 @@
       "link": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2309749823.jpg",
       "published": "2026-12-14T23:42:39Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "AFRINIC exits receivership as court finds election results stand",
-      "summary": "Regional internet registry still faces 40 unresolved court…",
-      "link": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
-      "image": "https://image.theregister.com/?imageId=263294&width=800",
-      "published": "2026-12-14T23:39:25Z"
     },
     {
       "source": "WIRED",
@@ -144,6 +126,24 @@
       "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
       "image": "https://i.guim.co.uk/img/media/ac80e77fe692b36fdb8713cf588d6bad60547c8b/368_0_4040_3233/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=4ff75a729d8fc3bae91461c22a85c714",
       "published": "2026-12-14T22:54:36Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th,…",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "image": "",
+      "published": "2026-12-14T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #813 on Tuesday, Dec. 15, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-14T22:00:00Z"
     }
   ]
 }
