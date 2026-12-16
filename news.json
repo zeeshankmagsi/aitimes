@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-16T19:01:00Z",
+  "edition": "2026-12-16T20:00:58Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "summary": "LG explains why its TV firmware mentions reviews-site…",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+      "published": "2026-12-16T19:46:55Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over…",
+      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
+      "published": "2026-12-16T19:45:40Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
+      "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
+      "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "image": "https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg",
+      "published": "2026-12-16T19:33:04Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "published": "2026-12-16T19:05:16Z"
+    },
     {
       "source": "IEEE Spectrum",
       "category": "Tech",
@@ -13,7 +49,7 @@
     {
       "source": "Ars Technica",
       "category": "AI",
-      "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
@@ -65,15 +101,6 @@
       "published": "2026-12-16T18:28:10Z"
     },
     {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "published": "2026-12-16T18:25:15Z"
-    },
-    {
       "source": "The Verge",
       "category": "AI",
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -117,33 +144,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
       "published": "2026-12-16T17:49:10Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 Costco electronics with deep discounts for December 2026",
-      "summary": "Looking for electronics for yourself or a loved one? Costco has some solid deals on tablets, drones, and Bluetooth speakers you'll want to check out.",
-      "link": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
-      "image": "https://www.engadget.com/img/gallery/5-costco-electronics-with-deep-discounts-for-december-2026/l-intro-1797394504.jpg",
-      "published": "2026-12-16T17:45:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
-      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
-      "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg",
-      "published": "2026-12-16T17:27:15Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
-      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T17:26:06Z"
     }
   ]
 }
