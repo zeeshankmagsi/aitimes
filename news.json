@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-15T23:00:57Z",
+  "edition": "2026-12-16T00:00:51Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
+      "published": "2026-12-15T23:33:33Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-15T23:08:57Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+      "summary": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
+      "link": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+      "image": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
+      "published": "2026-12-15T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -9,6 +36,15 @@
       "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
       "image": "https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg",
       "published": "2026-12-15T22:36:34Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns…",
+      "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "image": "https://image.theregister.com/?imageId=5263225&width=800",
+      "published": "2026-12-15T22:21:04Z"
     },
     {
       "source": "CNET",
@@ -43,7 +79,7 @@
       "title": "Gemini’s computer use is now free on Mac",
       "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T21:45:14Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
       "published": "2026-12-15T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why you should never throw your old power banks in the trash",
-      "summary": "Got an old or swollen power bank sitting in a drawer? Tossing it in the trash risks a dangerous lithium-ion fire, here's how to recycle it safely.",
-      "link": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg",
-      "published": "2026-12-15T21:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
-      "summary": "The latest tools are available for nearly everyone with a personal Google account.",
-      "link": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AdobeStock_1023255193_Editorial_Use_Only.jpeg",
-      "published": "2026-12-15T20:51:37Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of…",
-      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "This $25 flashlight might be the ultimate stocking stuffer for EDC fans",
-      "summary": "With two kinds of LEDs on a rotating head and a USB-C port for charging, the G5 is versatile while remaining compact.",
-      "link": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
-      "image": "https://www.engadget.com/img/gallery/this-25-flashlight-might-be-the-ultimate-stocking-stuffer-for-edc-fans/l-intro-1797365687.jpg",
-      "published": "2026-12-15T20:30:00Z"
     }
   ]
 }
