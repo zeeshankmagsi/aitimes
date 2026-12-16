@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-16T12:00:58Z",
+  "edition": "2026-12-16T12:25:29Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "His lawyer is ChatGPT. When can he show it confidential evidence?",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "published": "2026-12-16T12:15:53Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Dune: Part Three Now Has Its Own Smart Ring",
+      "summary": "It comes with an exclusive Ultrahuman app experience.",
+      "link": "https://www.cnet.com/tech/mobile/dune-part-three-smart-ring/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dune-ultrahuman-smart-ring.png",
+      "published": "2026-12-16T12:02:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -17,6 +35,24 @@
       "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit's so-called \"Big Three\" automakers) that bans the import and…",
       "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+      "image": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "I Rode a $20,000 Prototype Electric Motorcycle Straight Out of a Sci-Fi Movie",
+      "summary": "Real Motors’ Project ARES looks like it came from the future but takes an old-school approach to riding. I got some seat time at the Brooklyn Navy Yard ahead of its 2027 launch.",
+      "link": "https://www.cnet.com/tech/i-rode-a-20000-prototype-electric-motorcycle-straight-out-of-a-sci-fi-movie/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/26.10.23_NAVY_YARDS_P1-7-1.jpeg",
       "published": "2026-12-16T12:00:00Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
       "image": "https://media.wired.com/photos/6b21e263fbfc5301003c99c2/master/pass/The-Best-Laptop-Deals-on-Some-of-My-Favorites-Right-Now.jpg",
       "published": "2026-12-16T10:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
-      "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
-      "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-      "image": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg",
-      "published": "2026-12-16T10:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case…",
-      "link": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
-      "image": "https://image.theregister.com/?imageId=225484&width=800",
-      "published": "2026-12-16T10:14:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being…",
-      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "image": "",
-      "published": "2026-12-16T10:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-      "summary": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-      "image": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=d27d7eae5e2ad1c50504bff326b93a58",
-      "published": "2026-12-16T09:47:16Z"
     }
   ]
 }
