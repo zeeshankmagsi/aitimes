@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-16T01:00:41Z",
+  "edition": "2026-12-16T01:12:12Z",
   "stories": [
     {
       "source": "The Verge",
@@ -8,6 +8,24 @@
       "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green,…",
       "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T01:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+      "summary": "SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.",
+      "link": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+      "image": "https://www.engadget.com/img/gallery/why-your-ssd-speeds-may-drop-during-big-file-transfers-and-how-to-improve-it/l-intro-1796790087.jpg",
+      "published": "2026-12-16T01:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+      "summary": "This year, the company will showcase peak color performance in a 116-inch display.",
+      "link": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+      "image": "https://www.engadget.com/img/gallery/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/l-intro-1797379065.jpg",
       "published": "2026-12-16T01:00:00Z"
     },
     {
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/mobile/budget-phones-increased-demand-recycled-memory/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/65b23221-d943-4e27-81d7-e19163ffaee5.jpg",
       "published": "2026-12-15T21:30:10Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can now edit your Bluesky posts",
-      "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
-      "link": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-      "image": "https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg",
-      "published": "2026-12-15T21:26:22Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
-      "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg",
-      "published": "2026-12-15T21:23:38Z"
     }
   ]
 }
