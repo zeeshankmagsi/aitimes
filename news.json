@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T07:00:45Z",
+  "edition": "2026-12-16T08:00:54Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+      "published": "2026-12-16T07:42:40Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -31,8 +40,8 @@
     {
       "source": "BBC News",
       "category": "Tech",
-      "title": "The key questions Lutnick could face over Nvidia scandal",
-      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "published": "2026-12-16T05:55:59Z"
@@ -135,15 +144,6 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
       "image": "https://image.theregister.com/?imageId=5316884&width=800",
       "published": "2026-12-16T00:27:41Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Over 100K Halo Lipstick Power Banks Recalled After Reports of Fire and Overheating",
-      "summary": "If you have one of the portable, lipstick-shaped power banks, you should stop using it right away and request a replacement.",
-      "link": "https://www.cnet.com/tech/mobile/halo-portable-lipstick-charger-recall-overheating-fire/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/HALO_POWERBANK_RECALL.jpg",
-      "published": "2026-12-15T23:39:06Z"
     }
   ]
 }
