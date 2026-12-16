@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-16T10:00:46Z",
+  "edition": "2026-12-16T11:00:44Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
+      "summary": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B…",
+      "link": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+      "image": "https://image.theregister.com/?imageId=5316771&width=800",
+      "published": "2026-12-16T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+      "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+      "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+      "image": "https://media.wired.com/photos/6b21e263fbfc5301003c99c2/master/pass/The-Best-Laptop-Deals-on-Some-of-My-Favorites-Right-Now.jpg",
+      "published": "2026-12-16T10:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+      "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
+      "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+      "image": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg",
+      "published": "2026-12-16T10:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case…",
+      "link": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "image": "https://image.theregister.com/?imageId=225484&width=800",
+      "published": "2026-12-16T10:14:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Introducing AI @ Work",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being…",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "image": "",
+      "published": "2026-12-16T10:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "summary": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+      "image": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=d27d7eae5e2ad1c50504bff326b93a58",
+      "published": "2026-12-16T09:47:16Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -31,7 +85,7 @@
     {
       "source": "The Guardian",
       "category": "Security",
-      "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
+      "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
       "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ…",
       "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
       "image": "https://i.guim.co.uk/img/media/a5a811aca4b11930a3e79b8c918e860864d3630f/356_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0e8c05074a179d51bf1140564643c3cc",
@@ -90,60 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "published": "2026-12-16T05:55:59Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-      "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
-      "image": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
-      "published": "2026-12-16T05:21:33Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with…",
-      "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
-      "published": "2026-12-16T05:06:20Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "NASA probe reveals a heliosphere structure we've never seen before",
-      "summary": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has already made new discoveries about the heliosphere, six months after starting its mission.",
-      "link": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
-      "image": "https://www.engadget.com/img/gallery/nasa-probe-reveals-a-heliosphere-structure-weve-never-seen-before/l-intro-1797396035.jpg",
-      "published": "2026-12-16T04:43:02Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email…",
-      "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-      "image": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=140&quality=85&auto=format&fit=max&s=3c44449e201d4fb839d0c19a529735b0",
-      "published": "2026-12-16T03:54:28Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it…",
-      "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-      "image": "https://image.theregister.com/?imageId=253100&width=800",
-      "published": "2026-12-16T03:50:45Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-      "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
-      "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-      "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
-      "published": "2026-12-16T03:15:56Z"
     }
   ]
 }
