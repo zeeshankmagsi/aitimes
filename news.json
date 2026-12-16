@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T09:00:45Z",
+  "edition": "2026-12-16T10:00:46Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "image": "https://image.theregister.com/?imageId=5234756&width=800",
+      "published": "2026-12-16T09:35:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
       "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
       "published": "2026-12-16T03:15:56Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Congress Passes Law to Bring Back Supersonic Jets Over US Lands",
-      "summary": "Commercial supersonic flights may be one step closer.",
-      "link": "https://www.cnet.com/tech/congress-passes-supersonic-jet-law/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/edcbf3de-a08f-4c2b-b5dc-efb1a45059ac.jpg",
-      "published": "2026-12-16T02:23:02Z"
     }
   ]
 }
