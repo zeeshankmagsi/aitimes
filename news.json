@@ -1,6 +1,114 @@
 {
-  "edition": "2026-12-16T13:00:48Z",
+  "edition": "2026-12-16T14:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+      "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind…",
+      "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/robot-jersey-03-medium.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Playdate is getting a $30 price cut",
+      "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The…",
+      "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Microsoft extends classic Outlook's life support to at least 2035",
+      "summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong…",
+      "link": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+      "image": "https://image.theregister.com/?imageId=5237731&width=800",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "image": "https://i.guim.co.uk/img/media/56bf55528b7e03304c455557158e7a28e753d387/292_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=6f6c3aa1a67167819c55e1dcff6c0649",
+      "published": "2026-12-16T13:43:32Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-16T13:31:55Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement,…",
+      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T13:30:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+      "published": "2026-12-16T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+      "summary": "The measures include algorithm controls for teens and reminders to \"consider taking a…",
+      "link": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+      "image": "https://www.engadget.com/img/gallery/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/l-intro-1797377819.jpg",
+      "published": "2026-12-16T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
+      "summary": "Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.",
+      "link": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
+      "image": "https://www.engadget.com/img/gallery/samsung-galaxy-phones-can-transcribe-your-calls-but-where-does-that-data-go/l-intro-1796917087.jpg",
+      "published": "2026-12-16T13:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "NHS board's 5-character password minimum earns it a £103k telling off",
+      "summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+      "image": "https://image.theregister.com/?imageId=5314908&width=800",
+      "published": "2026-12-16T13:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T13:13:06Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
+      "summary": "Hundreds of miles from San Francisco, a community backed by a controversial pastor believe they can see a path to ‘superabundance’ This October, in a warehouse on the dusty outskirts of Los Angeles, a line of workers made 5,200 drones –…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
+      "image": "https://i.guim.co.uk/img/media/5611fd8e608874d83d25417e62acf290ed64f5da/993_0_7057_5645/master/7057.jpg?width=140&quality=85&auto=format&fit=max&s=da0b8864cb7059cbd004f9d666f80de8",
+      "published": "2026-12-16T13:00:38Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -13,10 +121,19 @@
     {
       "source": "The Verge",
       "category": "AI",
-      "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T13:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "image": "",
       "published": "2026-12-16T13:00:00Z"
     },
     {
@@ -27,123 +144,6 @@
       "link": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-16T12:50:16Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
-      "summary": "Futuristic design and modern comforts will have you revisiting your music collection with the Trettitre Retro Ambient Audio System.",
-      "link": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
-      "image": "https://www.engadget.com/img/gallery/trettitre-retro-ambient-audio-system-review-a-compact-stylish-hub-for-all-your-physical-music/l-intro-1797391717.jpg",
-      "published": "2026-12-16T12:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-      "published": "2026-12-16T12:15:53Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Dune: Part Three Now Has Its Own Smart Ring",
-      "summary": "It comes with an exclusive Ultrahuman app experience.",
-      "link": "https://www.cnet.com/tech/mobile/dune-part-three-smart-ring/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dune-ultrahuman-smart-ring.png",
-      "published": "2026-12-16T12:02:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the…",
-      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Detroit can’t hide from Chinese cars forever",
-      "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit's so-called \"Big Three\" automakers) that bans the import and…",
-      "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-      "image": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "I Rode a $20,000 Prototype Electric Motorcycle Straight Out of a Sci-Fi Movie",
-      "summary": "Real Motors’ Project ARES looks like it came from the future but takes an old-school approach to riding. I got some seat time at the Brooklyn Navy Yard ahead of its 2027 launch.",
-      "link": "https://www.cnet.com/tech/i-rode-a-20000-prototype-electric-motorcycle-straight-out-of-a-sci-fi-movie/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/26.10.23_NAVY_YARDS_P1-7-1.jpeg",
-      "published": "2026-12-16T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
-      "published": "2026-12-16T11:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card…",
-      "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-      "image": "https://image.theregister.com/?imageId=259272&width=800",
-      "published": "2026-12-16T11:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
-      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-      "image": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg",
-      "published": "2026-12-16T11:33:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-      "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
-      "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
-      "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg",
-      "published": "2026-12-16T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Lectric XP Lite3 Review: Beginner-First",
-      "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
-      "link": "https://www.wired.com/review/lectric-xp-lite-3/",
-      "image": "",
-      "published": "2026-12-16T11:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100…",
-      "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-      "image": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
-      "published": "2026-12-16T11:08:31Z"
     }
   ]
 }
