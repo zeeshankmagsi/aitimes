@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-16T20:00:58Z",
+  "edition": "2026-12-16T21:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+      "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
+      "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+      "image": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg",
+      "published": "2026-12-16T20:46:19Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+      "published": "2026-12-16T20:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in…",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T20:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "This AI Agent Can Build and Run Your Business in Under an Hour. It’s Strangely Addictive",
+      "summary": "Towers AI sets you up with an “office,” AI workers and everything you need to run a real small business in a metaverse-esque space.",
+      "link": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image_57f78f.png",
+      "published": "2026-12-16T20:25:49Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive…",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T20:21:56Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of…",
+      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T20:06:29Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "AI",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "image": "",
+      "published": "2026-12-16T20:03:38Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Apple Home Collection Hands-On: CNET’s Testing Begins",
+      "summary": "Apple’s smart home lineup has arrived, and we’re getting up close and personal with the big brand’s new project.",
+      "link": "https://www.cnet.com/home/smart-home/apple-home-collection-hands-on-testing/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Apple-Video-Doorbell-Over-Table.jpg",
+      "published": "2026-12-16T19:55:11Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Strava’s new chatbot will discuss your fitness data with you",
+      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+      "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg",
+      "published": "2026-12-16T19:47:11Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -63,87 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
       "image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb",
       "published": "2026-12-16T18:39:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of…",
-      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T18:31:40Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T18:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Meta’s Muse AI Is Now Running on Glasses in Beta",
-      "summary": "The agentic Muse is available to test on certain Meta glasses, but it doesn’t do everything yet.",
-      "link": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Meta.Ray_.Ban_.Audio_.1.jpg",
-      "published": "2026-12-16T18:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Universal Orlando Is Getting Its Own Version of the Las Vegas Sphere",
-      "summary": "The gigantic orb will have 18,000 seats, but it’s unclear when it’s slated to open.",
-      "link": "https://www.cnet.com/culture/entertainment/orlando-florida-universal-sphere-venue-las-vegas/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/sphere-universarl.jpg",
-      "published": "2026-12-16T18:28:10Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in…",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T18:20:59Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-      "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
-      "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
-      "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg",
-      "published": "2026-12-16T18:06:54Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
-      "summary": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
-      "link": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
-      "image": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/l-intro-1797443993.jpg",
-      "published": "2026-12-16T18:02:12Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be…",
-      "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T18:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-      "published": "2026-12-16T17:49:10Z"
     }
   ]
 }
