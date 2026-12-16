@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-16T17:00:47Z",
+  "edition": "2026-12-16T18:00:45Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "published": "2026-12-16T17:49:10Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg",
+      "published": "2026-12-16T17:27:15Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T17:26:06Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+      "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+      "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+      "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg",
+      "published": "2026-12-16T17:10:53Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+      "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
+      "link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg",
+      "published": "2026-12-16T16:57:43Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "summary": "Sponsors say levy could raise $440B over a decade to support workers and…",
+      "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "image": "https://image.theregister.com/?imageId=4094165&width=800",
+      "published": "2026-12-16T16:45:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
       "image": "https://www.engadget.com/img/gallery/how-to-turn-off-windows-11-smart-app-control/l-intro-1796919822.jpg",
       "published": "2026-12-16T15:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday,…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
-      "published": "2026-12-16T15:25:57Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
-      "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered Visit our…",
-      "link": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
-      "image": "https://i.guim.co.uk/img/media/cffb61ca19ce029eea655058cb55ab9c344b79fa/1_0_3998_3200/master/3998.jpg?width=140&quality=85&auto=format&fit=max&s=2ec0e5d4edd373db48d53de8bc8c8ca8",
-      "published": "2026-12-16T15:19:12Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-      "published": "2026-12-16T15:14:56Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well,…",
-      "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T15:09:30Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Is 2026 the year games awards finally got political?",
-      "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard At the glitzy Game Awards last week, not long after Lady Gaga stunned the…",
-      "link": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
-      "image": "https://i.guim.co.uk/img/media/c2a250ac9ef6e22391066e9fe0d7581658aa3dd8/0_231_2394_1915/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=9b84e3172daa8ddf82da78189d986ee2",
-      "published": "2026-12-16T15:00:41Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
-      "summary": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home • The best cordless vacuum cleaners, tested • How to make your vacuum cleaner last longer Buying a vacuum…",
-      "link": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
-      "image": "https://i.guim.co.uk/img/media/e852a11f56767da7011f5c1a36e345ab5e73d789/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3113edd22ce2220c8b3ffb5cbebd630b",
-      "published": "2026-12-16T15:00:20Z"
     }
   ]
 }
