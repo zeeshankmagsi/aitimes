@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-16T21:00:44Z",
+  "edition": "2026-12-16T21:44:37Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+      "published": "2026-12-16T21:15:58Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
+      "summary": "You can create your own custom “show” that includes music and more.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gemini-Notebook-Immersive-AOs.png",
+      "published": "2026-12-16T21:14:22Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The risks of giving ChatGPT access to your computer",
+      "summary": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
+      "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+      "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg",
+      "published": "2026-12-16T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
       "published": "2026-12-16T19:05:16Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
-      "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit…",
-      "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-      "image": "https://spectrum.ieee.org/media-library/a-group-of-teenage-girls-working-together-on-an-educational-computer-game.jpg?id=68925127&width=980",
-      "published": "2026-12-16T19:00:01Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-      "published": "2026-12-16T18:47:34Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-      "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-      "image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb",
-      "published": "2026-12-16T18:39:55Z"
     }
   ]
 }
