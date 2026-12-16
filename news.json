@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T05:00:45Z",
+  "edition": "2026-12-16T06:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "published": "2026-12-16T05:55:59Z"
+    },
     {
       "source": "Engadget",
       "category": "Science",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
       "image": "https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg",
       "published": "2026-12-15T22:36:34Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns…",
-      "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "image": "https://image.theregister.com/?imageId=5263225&width=800",
-      "published": "2026-12-15T22:21:04Z"
     }
   ]
 }
