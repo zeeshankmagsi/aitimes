@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T02:00:47Z",
+  "edition": "2026-12-16T03:00:44Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Congress Passes Law to Bring Back Supersonic Jets Over US Lands",
+      "summary": "Commercial supersonic flights may be one step closer.",
+      "link": "https://www.cnet.com/tech/congress-passes-supersonic-jet-law/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/edcbf3de-a08f-4c2b-b5dc-efb1a45059ac.jpg",
+      "published": "2026-12-16T02:23:02Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-15T21:45:14Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about…",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4",
-      "published": "2026-12-15T21:42:25Z"
     }
   ]
 }
