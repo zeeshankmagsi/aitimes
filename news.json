@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-16T00:00:51Z",
+  "edition": "2026-12-16T01:00:41Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green,…",
+      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T01:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "summary": "Meet 'dynamic weird machine…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "image": "https://image.theregister.com/?imageId=5316884&width=800",
+      "published": "2026-12-16T00:27:41Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Over 100K Halo Lipstick Power Banks Recalled After Reports of Fire and Overheating",
+      "summary": "If you have one of the portable, lipstick-shaped power banks, you should stop using it right away and request a replacement.",
+      "link": "https://www.cnet.com/tech/mobile/halo-portable-lipstick-charger-recall-overheating-fire/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/HALO_POWERBANK_RECALL.jpg",
+      "published": "2026-12-15T23:39:06Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg",
       "published": "2026-12-15T21:23:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of…",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T21:09:49Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "I spy with my little AI",
-      "summary": "Bots are faster and cheaper than private…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-      "image": "https://image.theregister.com/?imageId=5316842&width=800",
-      "published": "2026-12-15T21:08:31Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Tech Life",
-      "summary": "A music streaming platform is banning fully AI-generated content.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
-      "published": "2026-12-15T21:00:00Z"
     }
   ]
 }
