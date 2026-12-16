@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-16T16:00:46Z",
+  "edition": "2026-12-16T17:00:47Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T16:33:19Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The best change tvOS 27.3 brought to your Apple TV 4K",
+      "summary": "Apple's bigger push into video podcasts is landing on your Apple TV.",
+      "link": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+      "image": "https://www.engadget.com/img/gallery/the-best-change-tvos-27-3-brought-to-your-apple-tv-4k/l-intro-1797418639.jpg",
+      "published": "2026-12-16T16:11:23Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Security",
+      "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png",
+      "published": "2026-12-16T16:04:42Z"
+    },
     {
       "source": "Google DeepMind",
       "category": "Security",
@@ -9,6 +36,24 @@
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "image": "",
       "published": "2026-12-16T16:00:35Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming…",
+      "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T16:00:00Z"
+    },
+    {
+      "source": "Google AI Blog",
+      "category": "Security",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue…",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "published": "2026-12-16T16:00:00Z"
     },
     {
       "source": "The Register",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
       "image": "https://i.guim.co.uk/img/media/e852a11f56767da7011f5c1a36e345ab5e73d789/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3113edd22ce2220c8b3ffb5cbebd630b",
       "published": "2026-12-16T15:00:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California.",
-      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T14:59:53Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "published": "2026-12-16T14:46:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-      "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about…",
-      "link": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-      "image": "https://image.theregister.com/?imageId=5317005&width=800",
-      "published": "2026-12-16T14:44:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
-      "published": "2026-12-16T14:43:16Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by…",
-      "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T14:30:39Z"
     }
   ]
 }
