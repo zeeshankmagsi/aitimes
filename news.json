@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-16T14:00:48Z",
+  "edition": "2026-12-16T15:00:49Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California.",
+      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T14:59:53Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "published": "2026-12-16T14:46:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "Autonomy for the Europeans: ESA given the go for astro launching",
+      "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about…",
+      "link": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+      "image": "https://image.theregister.com/?imageId=5317005&width=800",
+      "published": "2026-12-16T14:44:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
+      "published": "2026-12-16T14:43:16Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by…",
+      "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T14:30:39Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "published": "2026-12-16T14:30:12Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
+      "published": "2026-12-16T14:10:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Starlink wins in small countries – but struggles elsewhere, Cloudflare finds",
+      "summary": "Starlink is filling internet gaps – but it’s not a replacement for many countries.",
+      "link": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2307420510.jpg",
+      "published": "2026-12-16T14:01:55Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -20,6 +92,15 @@
       "published": "2026-12-16T14:00:00Z"
     },
     {
+      "source": "MIT Technology Review",
+      "category": "Tech",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by…",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "image": "",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
       "source": "The Register",
       "category": "Tech",
       "title": "Microsoft extends classic Outlook's life support to at least 2035",
@@ -29,121 +110,40 @@
       "published": "2026-12-16T14:00:00Z"
     },
     {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+      "summary": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+      "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+      "summary": "Are you talking to ChatGPT about your personal life?",
+      "link": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg",
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+      "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+      "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+      "image": "https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg",
+      "published": "2026-12-16T13:57:42Z"
+    },
+    {
       "source": "The Guardian",
       "category": "AI",
       "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the development and…",
       "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "image": "https://i.guim.co.uk/img/media/56bf55528b7e03304c455557158e7a28e753d387/292_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=6f6c3aa1a67167819c55e1dcff6c0649",
+      "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
       "published": "2026-12-16T13:43:32Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
-      "published": "2026-12-16T13:31:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement,…",
-      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T13:30:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many…",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
-      "published": "2026-12-16T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
-      "summary": "The measures include algorithm controls for teens and reminders to \"consider taking a…",
-      "link": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
-      "image": "https://www.engadget.com/img/gallery/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/l-intro-1797377819.jpg",
-      "published": "2026-12-16T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
-      "summary": "Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.",
-      "link": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
-      "image": "https://www.engadget.com/img/gallery/samsung-galaxy-phones-can-transcribe-your-calls-but-where-does-that-data-go/l-intro-1796917087.jpg",
-      "published": "2026-12-16T13:15:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "NHS board's 5-character password minimum earns it a £103k telling off",
-      "summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
-      "image": "https://image.theregister.com/?imageId=5314908&width=800",
-      "published": "2026-12-16T13:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T13:13:06Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
-      "summary": "Hundreds of miles from San Francisco, a community backed by a controversial pastor believe they can see a path to ‘superabundance’ This October, in a warehouse on the dusty outskirts of Los Angeles, a line of workers made 5,200 drones –…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
-      "image": "https://i.guim.co.uk/img/media/5611fd8e608874d83d25417e62acf290ed64f5da/993_0_7057_5645/master/7057.jpg?width=140&quality=85&auto=format&fit=max&s=da0b8864cb7059cbd004f9d666f80de8",
-      "published": "2026-12-16T13:00:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial…",
-      "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum…",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "image": "",
-      "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-      "summary": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing confirmation from a Disney representative, IGN reports that Avengers: Doomsday's…",
-      "link": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T12:50:16Z"
     }
   ]
 }
