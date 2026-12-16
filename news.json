@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-16T21:44:37Z",
+  "edition": "2026-12-16T22:00:49Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "published": "2026-12-16T21:48:51Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
+      "published": "2026-12-16T21:43:25Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Meta Adds Teen Safety Protections to Facebook and Instragram",
+      "summary": "Teens will get scroll-break reminders on the social platform, and two-hour daily limits are coming soon.",
+      "link": "https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/108eaa6f-0f37-4037-8561-36158ae224a5.jpg",
+      "published": "2026-12-16T21:35:35Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "This Tool Blocks Google AI Overviews, Gives Us the Power to Choose Online",
+      "summary": "The Electronic Frontier Foundation’s new browser extension removes AI summaries to help us avoid inaccurate shortcuts during online searches.",
+      "link": "https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2293903914.jpg",
+      "published": "2026-12-16T21:35:34Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -52,7 +88,7 @@
       "title": "This compact 45W power bank with two built-in cables is down to $30",
       "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in…",
       "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-16T20:30:00Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg",
       "published": "2026-12-16T19:47:11Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "summary": "LG explains why its TV firmware mentions reviews-site…",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
-      "published": "2026-12-16T19:46:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over…",
-      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-      "published": "2026-12-16T19:45:40Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-      "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
-      "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-      "image": "https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg",
-      "published": "2026-12-16T19:33:04Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "published": "2026-12-16T19:05:16Z"
     }
   ]
 }
