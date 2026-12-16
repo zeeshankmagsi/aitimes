@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-16T08:00:54Z",
+  "edition": "2026-12-16T09:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Security through obscurity is over: All software must now be open source",
+      "summary": "Until we adopt radical transparency, the security beatings will…",
+      "link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "image": "https://image.theregister.com/?imageId=5316917&width=800",
+      "published": "2026-12-16T08:32:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+      "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+      "image": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=140&quality=85&auto=format&fit=max&s=a8b209408218af57b610d327c3b46c1c",
+      "published": "2026-12-16T08:00:33Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
+      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+      "image": "https://i.guim.co.uk/img/media/a5a811aca4b11930a3e79b8c918e860864d3630f/356_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0e8c05074a179d51bf1140564643c3cc",
+      "published": "2026-12-16T08:00:33Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
@@ -30,6 +57,15 @@
     },
     {
       "source": "The Guardian",
+      "category": "Security",
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned,…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
+      "published": "2026-12-16T06:02:47Z"
+    },
+    {
+      "source": "The Guardian",
       "category": "AI",
       "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
       "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence.",
@@ -45,6 +81,15 @@
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "published": "2026-12-16T05:55:59Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+      "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product…",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+      "image": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
+      "published": "2026-12-16T05:21:33Z"
     },
     {
       "source": "The Guardian",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/congress-passes-supersonic-jet-law/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/edcbf3de-a08f-4c2b-b5dc-efb1a45059ac.jpg",
       "published": "2026-12-16T02:23:02Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "LG Adds Cyan to High-End RGB TV for CES 2027",
-      "summary": "LG’s latest RGB TV promises richer colors and lower crosstalk.",
-      "link": "https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/LG-Quad-Color-Micro-RGB-AI_main.jpg",
-      "published": "2026-12-16T01:07:51Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green,…",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T01:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
-      "summary": "SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.",
-      "link": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
-      "image": "https://www.engadget.com/img/gallery/why-your-ssd-speeds-may-drop-during-big-file-transfers-and-how-to-improve-it/l-intro-1796790087.jpg",
-      "published": "2026-12-16T01:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
-      "summary": "This year, the company will showcase peak color performance in a 116-inch display.",
-      "link": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
-      "image": "https://www.engadget.com/img/gallery/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/l-intro-1797379065.jpg",
-      "published": "2026-12-16T01:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "summary": "Meet 'dynamic weird machine…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-      "image": "https://image.theregister.com/?imageId=5316884&width=800",
-      "published": "2026-12-16T00:27:41Z"
     }
   ]
 }
