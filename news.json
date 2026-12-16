@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-16T06:00:46Z",
+  "edition": "2026-12-16T07:00:45Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+      "published": "2026-12-16T06:21:05Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Some RIPE Atlas location reports have been off the map for years",
+      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip…",
+      "link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+      "image": "https://image.theregister.com/?imageId=1684106&width=800",
+      "published": "2026-12-16T06:13:40Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
+      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence.",
+      "link": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+      "image": "https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=5ccc6cba9285272dbebd712421738b20",
+      "published": "2026-12-16T06:00:30Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -9,6 +36,15 @@
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "published": "2026-12-16T05:55:59Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with…",
+      "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
+      "published": "2026-12-16T05:06:20Z"
     },
     {
       "source": "Engadget",
@@ -108,42 +144,6 @@
       "link": "https://www.cnet.com/tech/mobile/halo-portable-lipstick-charger-recall-overheating-fire/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/HALO_POWERBANK_RECALL.jpg",
       "published": "2026-12-15T23:39:06Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
-      "published": "2026-12-15T23:33:33Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
-      "published": "2026-12-15T23:08:57Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-      "summary": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
-      "link": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-      "image": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
-      "published": "2026-12-15T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-      "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
-      "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-      "image": "https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg",
-      "published": "2026-12-15T22:36:34Z"
     }
   ]
 }
