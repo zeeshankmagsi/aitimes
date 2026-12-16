@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T03:00:44Z",
+  "edition": "2026-12-16T04:00:50Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
+      "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
+      "published": "2026-12-16T03:15:56Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -16,7 +25,7 @@
       "title": "LG Adds Cyan to High-End RGB TV for CES 2027",
       "summary": "LG’s latest RGB TV promises richer colors and lower crosstalk.",
       "link": "https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/b8404898-a718-4b4d-a1b8-7b7112531655.jpg",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/LG-Quad-Color-Micro-RGB-AI_main.jpg",
       "published": "2026-12-16T01:07:51Z"
     },
     {
@@ -135,15 +144,6 @@
       "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
       "image": "https://image.theregister.com/?imageId=233597&width=800",
       "published": "2026-12-15T21:58:23Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-15T21:45:14Z"
     }
   ]
 }
