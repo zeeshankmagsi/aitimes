@@ -1,6 +1,96 @@
 {
-  "edition": "2026-12-16T11:00:44Z",
+  "edition": "2026-12-16T12:00:58Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the…",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Detroit can’t hide from Chinese cars forever",
+      "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit's so-called \"Big Three\" automakers) that bans the import and…",
+      "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-16T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
+      "published": "2026-12-16T11:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+      "image": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg",
+      "published": "2026-12-16T11:33:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+      "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+      "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg",
+      "published": "2026-12-16T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Lectric XP Lite3 Review: Beginner-First",
+      "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
+      "link": "https://www.wired.com/review/lectric-xp-lite-3/",
+      "image": "",
+      "published": "2026-12-16T11:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100…",
+      "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "image": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
+      "published": "2026-12-16T11:08:31Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at…",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=c5eb9c266a2f368fca5a507ff59436c0",
+      "published": "2026-12-16T11:01:36Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+      "published": "2026-12-16T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+      "summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+      "link": "https://www.wired.com/story/best-smart-bird-feeders/",
+      "image": "https://media.wired.com/photos/69ebdf79c2561fc92a314957/master/pass/The-Best-Smart-Bird-Feeders-for-Backyard-Birding.jpg",
+      "published": "2026-12-16T11:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -54,96 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
       "image": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=d27d7eae5e2ad1c50504bff326b93a58",
       "published": "2026-12-16T09:47:16Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
-      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-      "image": "https://image.theregister.com/?imageId=5234756&width=800",
-      "published": "2026-12-16T09:35:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Security through obscurity is over: All software must now be open source",
-      "summary": "Until we adopt radical transparency, the security beatings will…",
-      "link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-      "image": "https://image.theregister.com/?imageId=5316917&width=800",
-      "published": "2026-12-16T08:32:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-      "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-      "image": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=140&quality=85&auto=format&fit=max&s=a8b209408218af57b610d327c3b46c1c",
-      "published": "2026-12-16T08:00:33Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
-      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves Lansdown and AJ…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
-      "image": "https://i.guim.co.uk/img/media/a5a811aca4b11930a3e79b8c918e860864d3630f/356_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0e8c05074a179d51bf1140564643c3cc",
-      "published": "2026-12-16T08:00:33Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-      "published": "2026-12-16T07:42:40Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-      "published": "2026-12-16T06:21:05Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Some RIPE Atlas location reports have been off the map for years",
-      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip…",
-      "link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-      "image": "https://image.theregister.com/?imageId=1684106&width=800",
-      "published": "2026-12-16T06:13:40Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned,…",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-      "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
-      "published": "2026-12-16T06:02:47Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
-      "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence.",
-      "link": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
-      "image": "https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=5ccc6cba9285272dbebd712421738b20",
-      "published": "2026-12-16T06:00:30Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "published": "2026-12-16T05:55:59Z"
     }
   ]
 }
