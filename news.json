@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-16T22:00:49Z",
+  "edition": "2026-12-16T23:00:48Z",
   "stories": [
     {
       "source": "BBC News",
@@ -8,7 +8,25 @@
       "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
       "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-      "published": "2026-12-16T21:48:51Z"
+      "published": "2026-12-16T22:33:13Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 17, #815",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #815 on Thursday, Dec. 17, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-17-puzzle-815/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-16T22:28:44Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "image": "https://image.theregister.com/?imageId=5314884&width=800",
+      "published": "2026-12-16T22:06:52Z"
     },
     {
       "source": "Engadget",
@@ -23,7 +41,7 @@
       "source": "CNET",
       "category": "AI",
       "title": "Meta Adds Teen Safety Protections to Facebook and Instragram",
-      "summary": "Teens will get scroll-break reminders on the social platform, and two-hour daily limits are coming soon.",
+      "summary": "Teens will get scroll-break reminders on the social platform, and 2-hour daily limits are coming soon.",
       "link": "https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/108eaa6f-0f37-4037-8561-36158ae224a5.jpg",
       "published": "2026-12-16T21:35:35Z"
@@ -36,6 +54,15 @@
       "link": "https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2293903914.jpg",
       "published": "2026-12-16T21:35:34Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+      "summary": "Chipmakers earmark nearly $100B for new fab…",
+      "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+      "image": "https://image.theregister.com/?imageId=4094158&width=800",
+      "published": "2026-12-16T21:21:28Z"
     },
     {
       "source": "BBC News",
@@ -54,6 +81,15 @@
       "link": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gemini-Notebook-Immersive-AOs.png",
       "published": "2026-12-16T21:14:22Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Undertext promises to record whether work came from humans or bots",
+      "summary": "Instead of detecting AI, we could document human…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+      "image": "https://image.theregister.com/?imageId=5317160&width=800",
+      "published": "2026-12-16T21:03:34Z"
     },
     {
       "source": "Engadget",
@@ -76,7 +112,7 @@
     {
       "source": "WIRED",
       "category": "AI",
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-16T20:21:56Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of…",
-      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T20:06:29Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "AI",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "image": "",
-      "published": "2026-12-16T20:03:38Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Apple Home Collection Hands-On: CNET’s Testing Begins",
-      "summary": "Apple’s smart home lineup has arrived, and we’re getting up close and personal with the big brand’s new project.",
-      "link": "https://www.cnet.com/home/smart-home/apple-home-collection-hands-on-testing/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Apple-Video-Doorbell-Over-Table.jpg",
-      "published": "2026-12-16T19:55:11Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Strava’s new chatbot will discuss your fitness data with you",
-      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
-      "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg",
-      "published": "2026-12-16T19:47:11Z"
     }
   ]
 }
