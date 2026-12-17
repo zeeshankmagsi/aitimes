@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-17T18:00:45Z",
+  "edition": "2026-12-17T19:00:51Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T18:53:08Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+      "published": "2026-12-17T18:46:25Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+      "published": "2026-12-17T18:42:51Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "image": "https://media.wired.com/photos/6b22f87bcfba6777039b8f67/master/pass/Audit-Frontier-Labs-Business.jpg",
+      "published": "2026-12-17T18:16:09Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T18:12:25Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual…",
+      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T18:12:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Samsung revealed some techy kitchen appliances ahead of CES",
+      "summary": "There's an induction cooktop that automatically detects boiling.",
+      "link": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+      "image": "https://www.engadget.com/img/gallery/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/l-intro-1797530965.jpg",
+      "published": "2026-12-17T18:10:59Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
+      "summary": "Does the future of computing include keyboards?",
+      "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg",
+      "published": "2026-12-17T18:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -20,13 +92,13 @@
       "published": "2026-12-17T17:52:43Z"
     },
     {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Oracle squashes critical database bug that's been lurking since 2002",
-      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is…",
-      "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-      "image": "https://image.theregister.com/?imageId=228993&width=800",
-      "published": "2026-12-17T17:35:00Z"
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
+      "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
+      "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1237940023_9561fc.jpg",
+      "published": "2026-12-17T17:52:06Z"
     },
     {
       "source": "CNET",
@@ -72,78 +144,6 @@
       "link": "https://openai.com/index/global-post-election-report",
       "image": "",
       "published": "2026-12-17T17:00:00Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "Tech",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma for…",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "published": "2026-12-17T17:00:00Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "AI",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "published": "2026-12-17T17:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
-      "published": "2026-12-17T16:51:38Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-      "summary": "These things are showing up just about everywhere.",
-      "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-      "image": "https://www.engadget.com/img/gallery/police-found-200-million-worth-of-nvidia-chips-in-some-stolen-tractor-trailers/l-intro-1797525344.jpg",
-      "published": "2026-12-17T16:37:24Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "OVHcloud workers turn up the heat over sweltering datacenters",
-      "summary": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French…",
-      "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
-      "image": "https://image.theregister.com/?imageId=246835&width=800",
-      "published": "2026-12-17T16:33:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the…",
-      "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T16:32:31Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "The fastest way to delete Android apps you don’t need – and why you must",
-      "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
-      "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/unusedhero.jpg",
-      "published": "2026-12-17T16:29:12Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Spotify will let you stream imported audio files on other devices",
-      "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-      "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-      "image": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
-      "published": "2026-12-17T16:14:32Z"
     }
   ]
 }
