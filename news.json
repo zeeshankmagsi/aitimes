@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-17T22:00:45Z",
+  "edition": "2026-12-17T23:00:47Z",
   "stories": [
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "image": "",
+      "published": "2026-12-17T22:51:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+      "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg",
+      "published": "2026-12-17T22:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+      "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack…",
+      "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+      "image": "https://image.theregister.com/?imageId=249321&width=800",
+      "published": "2026-12-17T22:02:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this…",
+      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T22:00:03Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Friday, Dec. 18, #816",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #816 on Friday, Dec. 18, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-18-puzzle-816/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-17T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 18, #1020",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1020 on Friday, Dec. 18.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-18-puzzle-1020/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-17T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Friday, Dec. 18, #1286",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,286 on Friday, Dec. 18, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-18-puzzle-1286/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-17T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 18, #2008",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2008 on Friday, Dec. 18, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/odays-wordle-hints-answer-december-18-puzzle-2008/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-17T22:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia…",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T21:56:23Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -9,6 +90,15 @@
       "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
       "published": "2026-12-17T21:45:45Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
+      "summary": "It’s also significantly expanded language support for dictation and voice mode.",
+      "link": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Work_in_voice_mode.png",
+      "published": "2026-12-17T21:38:05Z"
     },
     {
       "source": "CNET",
@@ -23,7 +113,7 @@
       "source": "BBC News",
       "category": "AI",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
       "published": "2026-12-17T21:20:29Z"
@@ -54,96 +144,6 @@
       "link": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
       "image": "https://image.theregister.com/?imageId=231226&width=800",
       "published": "2026-12-17T21:04:24Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with…",
-      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here are Apple's 2026 top free iPhone apps in the US",
-      "summary": "Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.",
-      "link": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
-      "image": "https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg",
-      "published": "2026-12-17T21:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
-      "published": "2026-12-17T20:51:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
-      "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
-      "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
-      "image": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg",
-      "published": "2026-12-17T20:49:56Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Security",
-      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-      "image": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
-      "published": "2026-12-17T20:47:10Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Imagine a social network without the surveillance",
-      "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in…",
-      "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
-      "image": "https://image.theregister.com/?imageId=5317498&width=800",
-      "published": "2026-12-17T20:32:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Google Now Shows Only 3 Search Pages Unless You Sign In",
-      "summary": "When you get to page 4, you have to “verify you’re a…",
-      "link": "https://www.cnet.com/tech/services-and-software/google-search-restricted-login/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-17-at-3.21.20-PM.png",
-      "published": "2026-12-17T20:26:34Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-      "summary": "The company chased EV hype for 12 years with few results.",
-      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
-      "image": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg",
-      "published": "2026-12-17T20:17:58Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver,…",
-      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T20:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "H&R Block to Pay $5M Over Steering Eligible Filers Away From Free Taxes. See if You Qualify",
-      "summary": "You may qualify for $13.50 per transaction if you meet H&R Block’s settlement requirements.",
-      "link": "https://www.cnet.com/tech/services-and-software/hr-block-5-million-settlement-misleading-filers-free-taxes/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2271673086.jpg",
-      "published": "2026-12-17T20:04:22Z"
     }
   ]
 }
