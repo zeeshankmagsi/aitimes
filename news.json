@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-17T10:00:44Z",
+  "edition": "2026-12-17T11:00:53Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+      "summary": "Must have been a lot of red faces in Redmond...",
+      "link": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+      "image": "https://image.theregister.com/?imageId=247653&width=800",
+      "published": "2026-12-17T10:15:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "published": "2026-12-17T10:07:16Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+      "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box…",
+      "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+      "image": "https://i.guim.co.uk/img/media/413b74686ce88d2bbda85db2d05164ae6aeb0b36/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=88b12798f85f9a8ed63863f04355a057",
+      "published": "2026-12-17T10:00:08Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
+      "published": "2026-12-17T10:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 18, #2008",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2008 on Friday, Dec. 18, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/odays-wordle-hints-answer-december-18-puzzle-2008/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-17T10:00:00Z"
+    },
     {
       "source": "MIT Technology Review",
       "category": "Security",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
       "published": "2026-12-17T01:00:37Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Even Windows Solitaire Isn’t Safe From Enshittification",
-      "summary": "Microsoft is shaking down PC users for Solitaire money, charging users higher subscription prices to play the classic game.",
-      "link": "https://www.cnet.com/tech/gaming/microsoft-shakes-down-windows-users-for-solitaire-money/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Microsoft-Solitaire.jpg",
-      "published": "2026-12-17T00:31:15Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service…",
-      "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-      "image": "https://image.theregister.com/?imageId=261466&width=800",
-      "published": "2026-12-17T00:29:16Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-17T00:18:13Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Muse can now create and edit longer videos",
-      "summary": "The AI agent's image generation tools have also gotten an upgrade.",
-      "link": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
-      "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg",
-      "published": "2026-12-17T00:09:42Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "image": "",
-      "published": "2026-12-17T00:00:00Z"
     }
   ]
 }
