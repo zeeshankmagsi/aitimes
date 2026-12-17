@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-17T16:36:15Z",
+  "edition": "2026-12-17T17:00:46Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
+      "published": "2026-12-17T16:51:38Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+      "summary": "These things are showing up just about everywhere.",
+      "link": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+      "image": "https://www.engadget.com/img/gallery/police-found-200-million-worth-of-nvidia-chips-in-some-stolen-tractor-trailers/l-intro-1797525344.jpg",
+      "published": "2026-12-17T16:37:24Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -9,6 +27,15 @@
       "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
       "image": "https://image.theregister.com/?imageId=246835&width=800",
       "published": "2026-12-17T16:33:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the…",
+      "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T16:32:31Z"
     },
     {
       "source": "ZDNet",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
       "image": "https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg",
       "published": "2026-12-17T14:59:04Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "GTA VI had the biggest game launch in US history",
-      "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game…",
-      "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T14:54:28Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked…",
-      "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-      "image": "https://image.theregister.com/?imageId=5317300&width=800",
-      "published": "2026-12-17T14:20:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-      "published": "2026-12-17T14:10:45Z"
     }
   ]
 }
