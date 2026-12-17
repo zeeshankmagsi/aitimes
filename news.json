@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-17T09:00:46Z",
+  "edition": "2026-12-17T09:50:50Z",
   "stories": [
+    {
+      "source": "MIT Technology Review",
+      "category": "Security",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "image": "",
+      "published": "2026-12-17T09:40:09Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "summary": "Prepaid provider won't name affected partner or say how many customers were…",
+      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "image": "https://image.theregister.com/?imageId=5317056&width=800",
+      "published": "2026-12-17T09:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+      "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six…",
+      "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc",
+      "published": "2026-12-17T08:36:01Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -110,40 +137,13 @@
       "published": "2026-12-17T00:09:42Z"
     },
     {
-      "source": "CNET",
+      "source": "OpenAI",
       "category": "AI",
-      "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
-      "summary": "Parents and schools will be able to disable Google Gemini and opt out of AI search for kids.",
-      "link": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2239971435.jpg",
-      "published": "2026-12-16T23:16:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 17, #815",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #815 on Thursday, Dec. 17, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-17-puzzle-815/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-16T22:28:44Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "image": "https://image.theregister.com/?imageId=5314884&width=800",
-      "published": "2026-12-16T22:06:52Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
-      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
-      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
-      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
-      "published": "2026-12-16T21:43:25Z"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "image": "",
+      "published": "2026-12-17T00:00:00Z"
     }
   ]
 }
