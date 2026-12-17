@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-17T19:00:51Z",
+  "edition": "2026-12-17T20:00:53Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+      "published": "2026-12-17T19:51:27Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
+      "published": "2026-12-17T19:36:49Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-17T19:29:17Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "image": "",
+      "published": "2026-12-17T19:24:18Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "published": "2026-12-17T19:18:22Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
+      "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg",
+      "published": "2026-12-17T19:05:41Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+      "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+      "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
+      "published": "2026-12-17T19:02:36Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -29,12 +92,21 @@
       "published": "2026-12-17T18:42:51Z"
     },
     {
+      "source": "MIT Technology Review",
+      "category": "Tech",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "image": "",
+      "published": "2026-12-17T18:30:17Z"
+    },
+    {
       "source": "WIRED",
       "category": "AI",
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "image": "https://media.wired.com/photos/6b22f87bcfba6777039b8f67/master/pass/Audit-Frontier-Labs-Business.jpg",
+      "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg",
       "published": "2026-12-17T18:16:09Z"
     },
     {
@@ -65,85 +137,13 @@
       "published": "2026-12-17T18:10:59Z"
     },
     {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-      "summary": "Does the future of computing include keyboards?",
-      "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg",
-      "published": "2026-12-17T18:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
+      "source": "The Register",
       "category": "Tech",
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
-      "published": "2026-12-17T17:57:09Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "image": "",
-      "published": "2026-12-17T17:52:43Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-      "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
-      "link": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1237940023_9561fc.jpg",
-      "published": "2026-12-17T17:52:06Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "YouTube Adds More Premium Perks, Including a Video Queue for TV Apps",
-      "summary": "The streaming upgrades are rolling out across TVs, Android and iOS devices.",
-      "link": "https://www.cnet.com/tech/services-and-software/youtube-premium-perks/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/8392ae68-cb20-466d-a228-8d0aac118ce1.jpg",
-      "published": "2026-12-17T17:16:46Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-      "published": "2026-12-17T17:03:13Z"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "category": "AI",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries…",
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-      "published": "2026-12-17T17:00:35Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
-      "published": "2026-12-17T17:00:00Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "link": "https://openai.com/index/global-post-election-report",
-      "image": "",
-      "published": "2026-12-17T17:00:00Z"
+      "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+      "summary": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C.,…",
+      "link": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+      "image": "https://image.theregister.com/?imageId=5275246&width=800",
+      "published": "2026-12-17T18:09:41Z"
     }
   ]
 }
