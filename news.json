@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-17T21:00:46Z",
+  "edition": "2026-12-17T21:14:29Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with…",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T21:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here are Apple's 2026 top free iPhone apps in the US",
+      "summary": "Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.",
+      "link": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
+      "image": "https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg",
+      "published": "2026-12-17T21:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -9,6 +27,15 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
       "published": "2026-12-17T20:51:14Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
+      "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
+      "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
+      "image": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg",
+      "published": "2026-12-17T20:49:56Z"
     },
     {
       "source": "WIRED",
@@ -117,33 +144,6 @@
       "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
       "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
       "published": "2026-12-17T19:02:36Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T18:53:08Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
-      "published": "2026-12-17T18:46:25Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
-      "published": "2026-12-17T18:42:51Z"
     }
   ]
 }
