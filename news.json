@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-17T11:00:53Z",
+  "edition": "2026-12-17T12:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped,…",
+      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T12:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+      "published": "2026-12-17T11:56:36Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
+      "published": "2026-12-17T11:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+      "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+      "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+      "image": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg",
+      "published": "2026-12-17T11:30:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results…",
+      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T11:26:21Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "image": "https://media.wired.com/photos/6b22da2fe1d46fefaa27054a/master/pass/Dell-XPS-13-vs.-MacBook-Air--More-Similar-Than-You-Might-Think.jpg",
+      "published": "2026-12-17T11:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+      "summary": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
+      "link": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+      "image": "https://www.engadget.com/img/gallery/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/l-intro-1797505440.jpg",
+      "published": "2026-12-17T11:07:39Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
+      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+      "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+      "image": "https://media.wired.com/photos/6b184c57aa20b95254e31068/master/pass/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg",
+      "published": "2026-12-17T11:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "image": "",
+      "published": "2026-12-17T11:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -63,87 +144,6 @@
       "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
       "image": "https://image.theregister.com/?imageId=5317056&width=800",
       "published": "2026-12-17T09:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-      "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six…",
-      "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-      "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc",
-      "published": "2026-12-17T08:36:01Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-      "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter.",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-      "image": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635",
-      "published": "2026-12-17T06:00:05Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Redis recovering after attackers creamed creds, boosted backups",
-      "summary": "Database outfit confident this didn’t escalate to a supply chain…",
-      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-      "image": "https://image.theregister.com/?imageId=1624827&width=800",
-      "published": "2026-12-17T03:56:04Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "US Senate approves ban on cars made by Chinese automakers",
-      "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
-      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
-      "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg",
-      "published": "2026-12-17T03:41:54Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-      "published": "2026-12-17T03:28:01Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "published": "2026-12-17T02:23:09Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "The Justice Department was targeted in an AI-powered cyberattack",
-      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being…",
-      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg",
-      "published": "2026-12-17T01:39:32Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "published": "2026-12-17T01:19:32Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
-      "summary": "The New York Times and others had encouraged photographers to stop using Photoshop over AI concerns.",
-      "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
-      "published": "2026-12-17T01:00:37Z"
     }
   ]
 }
