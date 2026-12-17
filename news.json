@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-17T02:26:07Z",
+  "edition": "2026-12-17T03:00:41Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "published": "2026-12-17T02:58:08Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
       "image": "https://image.theregister.com/?imageId=4094158&width=800",
       "published": "2026-12-16T21:21:28Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-      "published": "2026-12-16T21:15:58Z"
     }
   ]
 }
