@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-17T08:00:45Z",
+  "edition": "2026-12-17T09:00:46Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+      "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter.",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+      "image": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635",
+      "published": "2026-12-17T06:00:05Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
       "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
       "published": "2026-12-16T21:43:25Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Meta Adds Teen Safety Protections to Facebook and Instragram",
-      "summary": "Teens will get scroll-break reminders on the social platform, and 2-hour daily limits are coming soon.",
-      "link": "https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/108eaa6f-0f37-4037-8561-36158ae224a5.jpg",
-      "published": "2026-12-16T21:35:35Z"
     }
   ]
 }
