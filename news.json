@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-17T04:00:42Z",
+  "edition": "2026-12-17T05:00:41Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "summary": "Database outfit confident this didn’t escalate to a supply chain…",
+      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "image": "https://image.theregister.com/?imageId=1624827&width=800",
+      "published": "2026-12-17T03:56:04Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -14,7 +23,7 @@
       "source": "BBC News",
       "category": "Security",
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
       "published": "2026-12-17T03:28:01Z"
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/108eaa6f-0f37-4037-8561-36158ae224a5.jpg",
       "published": "2026-12-16T21:35:35Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "This Tool Blocks Google AI Overviews, Gives Us the Power to Choose Online",
-      "summary": "The Electronic Frontier Foundation’s new browser extension removes AI summaries to help us avoid inaccurate shortcuts during online searches.",
-      "link": "https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2293903914.jpg",
-      "published": "2026-12-16T21:35:34Z"
     }
   ]
 }
