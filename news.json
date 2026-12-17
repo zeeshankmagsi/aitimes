@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-17T01:00:43Z",
+  "edition": "2026-12-17T02:00:41Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "published": "2026-12-17T01:55:34Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being…",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg",
+      "published": "2026-12-17T01:39:32Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "published": "2026-12-17T01:19:32Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+      "summary": "The New York Times and others had encouraged photographers to stop using Photoshop over AI concerns.",
+      "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
+      "published": "2026-12-17T01:00:37Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -9,6 +45,15 @@
       "link": "https://www.cnet.com/tech/gaming/microsoft-shakes-down-windows-users-for-solitaire-money/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Microsoft-Solitaire.jpg",
       "published": "2026-12-17T00:31:15Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service…",
+      "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+      "image": "https://image.theregister.com/?imageId=261466&width=800",
+      "published": "2026-12-17T00:29:16Z"
     },
     {
       "source": "BBC News",
@@ -47,6 +92,15 @@
       "published": "2026-12-16T22:28:44Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "image": "https://image.theregister.com/?imageId=5314884&width=800",
+      "published": "2026-12-16T22:06:52Z"
+    },
+    {
       "source": "Engadget",
       "category": "AI",
       "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
@@ -74,6 +128,15 @@
       "published": "2026-12-16T21:35:34Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+      "summary": "Chipmakers earmark nearly $100B for new fab…",
+      "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+      "image": "https://image.theregister.com/?imageId=4094158&width=800",
+      "published": "2026-12-16T21:21:28Z"
+    },
+    {
       "source": "BBC News",
       "category": "AI",
       "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -81,69 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
       "published": "2026-12-16T21:15:58Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
-      "summary": "You can create your own custom “show” that includes music and more.",
-      "link": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gemini-Notebook-Immersive-AOs.png",
-      "published": "2026-12-16T21:14:22Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The risks of giving ChatGPT access to your computer",
-      "summary": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
-      "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-      "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg",
-      "published": "2026-12-16T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
-      "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "image": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg",
-      "published": "2026-12-16T20:46:19Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
-      "published": "2026-12-16T20:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in…",
-      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T20:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "This AI Agent Can Build and Run Your Business in Under an Hour. It’s Strangely Addictive",
-      "summary": "Towers AI sets you up with an “office,” AI workers and everything you need to run a real small business in a metaverse-esque space.",
-      "link": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image_57f78f.png",
-      "published": "2026-12-16T20:25:49Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive…",
-      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T20:21:56Z"
     }
   ]
 }
