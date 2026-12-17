@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-17T21:14:29Z",
+  "edition": "2026-12-17T22:00:45Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+      "published": "2026-12-17T21:45:45Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "First iOS 27.4 Beta Brings New Ways to Search in Safari",
+      "summary": "The first beta is pretty light on features, but it also includes code hinting at more to come.",
+      "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-07.jpg",
+      "published": "2026-12-17T21:21:10Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-17T21:20:29Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
+      "published": "2026-12-17T21:19:42Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+      "summary": "Thumb movements spill secrets while shredded Epstein documents pieced back…",
+      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "image": "https://image.theregister.com/?imageId=5220288&width=800",
+      "published": "2026-12-17T21:06:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
+      "summary": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors,…",
+      "link": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+      "image": "https://image.theregister.com/?imageId=231226&width=800",
+      "published": "2026-12-17T21:04:24Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -47,6 +101,15 @@
       "published": "2026-12-17T20:47:10Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Imagine a social network without the surveillance",
+      "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in…",
+      "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+      "image": "https://image.theregister.com/?imageId=5317498&width=800",
+      "published": "2026-12-17T20:32:23Z"
+    },
+    {
       "source": "CNET",
       "category": "Tech",
       "title": "Google Now Shows Only 3 Search Pages Unless You Sign In",
@@ -81,69 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/hr-block-5-million-settlement-misleading-filers-free-taxes/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2271673086.jpg",
       "published": "2026-12-17T20:04:22Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
-      "published": "2026-12-17T19:51:27Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-      "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
-      "published": "2026-12-17T19:36:49Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "published": "2026-12-17T19:29:17Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "image": "",
-      "published": "2026-12-17T19:24:18Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-      "published": "2026-12-17T19:18:22Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
-      "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-      "image": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg",
-      "published": "2026-12-17T19:05:41Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-      "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-      "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
-      "published": "2026-12-17T19:02:36Z"
     }
   ]
 }
