@@ -1,14 +1,23 @@
 {
-  "edition": "2026-12-17T03:00:41Z",
+  "edition": "2026-12-17T04:00:42Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+      "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg",
+      "published": "2026-12-17T03:41:54Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
-      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-      "published": "2026-12-17T02:58:08Z"
+      "published": "2026-12-17T03:28:01Z"
     },
     {
       "source": "BBC News",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2293903914.jpg",
       "published": "2026-12-16T21:35:34Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-      "summary": "Chipmakers earmark nearly $100B for new fab…",
-      "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-      "image": "https://image.theregister.com/?imageId=4094158&width=800",
-      "published": "2026-12-16T21:21:28Z"
     }
   ]
 }
