@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-17T16:00:45Z",
+  "edition": "2026-12-17T16:36:15Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "OVHcloud workers turn up the heat over sweltering datacenters",
+      "summary": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French…",
+      "link": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
+      "image": "https://image.theregister.com/?imageId=246835&width=800",
+      "published": "2026-12-17T16:33:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "The fastest way to delete Android apps you don’t need – and why you must",
+      "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
+      "link": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/unusedhero.jpg",
+      "published": "2026-12-17T16:29:12Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Spotify will let you stream imported audio files on other devices",
+      "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
+      "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+      "image": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
+      "published": "2026-12-17T16:14:32Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Meta Quest headsets are getting more 3D movies from Peacock",
+      "summary": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
+      "link": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
+      "image": "https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg",
+      "published": "2026-12-17T16:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you",
+      "summary": "The platform is also revamping recommendations.",
+      "link": "https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/",
+      "image": "https://www.engadget.com/img/gallery/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/l-intro-1797461956.jpg",
+      "published": "2026-12-17T16:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -9,6 +54,24 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
       "image": "https://image.theregister.com/?imageId=5316788&width=800",
       "published": "2026-12-17T16:00:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+      "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
+      "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg",
+      "published": "2026-12-17T16:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
+      "summary": "Because gamers really need AI tips on demand.",
+      "link": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
+      "image": "https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg",
+      "published": "2026-12-17T15:52:20Z"
     },
     {
       "source": "The Verge",
@@ -81,69 +144,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
       "published": "2026-12-17T14:10:45Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Thursday, Dec. 17",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 17.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-17-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-17T14:09:54Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-17T14:03:48Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-      "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of…",
-      "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-      "image": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=140&quality=85&auto=format&fit=max&s=99f0bb07d27907c4cb4794afd524ea07",
-      "published": "2026-12-17T14:00:42Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-      "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday…",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-      "image": "https://i.guim.co.uk/img/media/0f27ddeb5a18fcf05120839d5f9752758b2775c8/175_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=4df5a7fb1382744718eeef8b6c447d4a",
-      "published": "2026-12-17T14:00:42Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted…",
-      "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T14:00:00Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "Tech",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Scrolling collage of various artistic…",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "published": "2026-12-17T14:00:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
-      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
-      "link": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg",
-      "published": "2026-12-17T13:57:54Z"
     }
   ]
 }
