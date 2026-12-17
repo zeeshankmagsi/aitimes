@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-16T23:00:48Z",
+  "edition": "2026-12-17T00:00:48Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
+      "summary": "Parents and schools will be able to disable Google Gemini and opt out of AI search for kids.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2239971435.jpg",
+      "published": "2026-12-16T23:16:00Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/image_57f78f.png",
       "published": "2026-12-16T20:25:49Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive…",
-      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-16T20:21:56Z"
     }
   ]
 }
