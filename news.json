@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-18T09:00:52Z",
+  "edition": "2026-12-18T10:00:52Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data…",
+      "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "image": "https://image.theregister.com/?imageId=249585&width=800",
+      "published": "2026-12-18T09:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+      "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+      "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "image": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg",
+      "published": "2026-12-18T09:02:13Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -34,7 +52,7 @@
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
       "published": "2026-12-18T07:06:04Z"
     },
     {
@@ -121,29 +139,11 @@
     {
       "source": "BBC News",
       "category": "Security",
-      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "published": "2026-12-18T00:32:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
-      "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user…",
-      "link": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
-      "image": "https://image.theregister.com/?imageId=5317562&width=800",
-      "published": "2026-12-18T00:30:30Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "Govee Averts Christmas Lights Catastrophe After Accidental Hack",
-      "summary": "The smart home device company says it fixed a vulnerability that could have let someone take control of smart lights, sensors and other devices.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/govee-christmas-holiday-lights-hack/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Govee-Christmas-Tree-User.jpg",
-      "published": "2026-12-18T00:10:45Z"
     }
   ]
 }
