@@ -373,6 +373,8 @@ def refresh_chrome(page, stories, now_utc):
                   page, count=1, flags=re.S)
     # Remove Auto-Update nav button (internal detail, not for readers).
     page = re.sub(r'\s*<button class="nav-btn" id="autoNavBtn"[^>]*>Auto-Update</button>', '', page, count=1)
+    # Remove footer auto-update line (internal detail, not for readers).
+    page = re.sub(r'\s*<span>Auto-update is ON:[^<]*</span>', '', page, count=1)
     # Remove Auto-Update Center (internal detail, not for readers).
     page = re.sub(r'\s*<!-- Auto-update center -->.*?(?=\s*<!--|\s*</main>)', '\n', page, count=1, flags=re.S)
     # Full verified-sources list (16).
