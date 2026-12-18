@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-18T19:01:12Z",
+  "edition": "2026-12-18T20:01:07Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
+      "published": "2026-12-18T19:40:03Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+      "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg",
+      "published": "2026-12-18T19:29:17Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
+      "summary": "Disney’s newest film format, which you need to pay for to see the Avengers: Doomsday postcredits scene, gets skewered by the upcoming Spaceballs sequel.",
+      "link": "https://www.cnet.com/culture/entertainment/avengers-doomsday-infinity-vision-spaceballs-2/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/spaceballs-2-rick-moranis-george-wyner.jpg",
+      "published": "2026-12-18T19:21:07Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
+      "summary": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
+      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/",
+      "image": "https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg",
+      "published": "2026-12-18T19:09:19Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it…",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T19:01:12Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Science",
+      "title": "Powering Progress With Renewable Energy",
+      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a…",
+      "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "image": "https://spectrum.ieee.org/media-library/an-older-man-in-a-tuxedo-speaking-on-stage-behind-a-podium.jpg?id=68925172&width=980",
+      "published": "2026-12-18T19:00:01Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -56,6 +110,15 @@
       "published": "2026-12-18T18:06:40Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the…",
+      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "image": "https://image.theregister.com/?imageId=229535&width=800",
+      "published": "2026-12-18T18:06:04Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "Tech",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -81,69 +144,6 @@
       "link": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg",
       "published": "2026-12-18T17:50:48Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
-      "published": "2026-12-18T17:45:32Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How hot is too hot for a graphics card?",
-      "summary": "GPUs are built to resist hot temperatures, but there's still a point where that heat can throttle your card's performance and reduce its lifespan.",
-      "link": "https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/",
-      "image": "https://www.engadget.com/img/gallery/how-hot-is-too-hot-for-a-graphics-card/l-intro-1796837191.jpg",
-      "published": "2026-12-18T17:45:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes’",
-      "summary": "A letter to Congress published on Friday urges lawmakers to “act with extreme urgency” to mitigate the risk of the SMART AI system.",
-      "link": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-89976600.jpg",
-      "published": "2026-12-18T17:33:37Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
-      "published": "2026-12-18T17:23:52Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-      "published": "2026-12-18T17:00:22Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
-      "published": "2026-12-18T17:00:17Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
-      "link": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png",
-      "published": "2026-12-18T16:54:16Z"
     }
   ]
 }
