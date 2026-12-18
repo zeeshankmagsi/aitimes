@@ -357,7 +357,32 @@ def refresh_chrome(page, stories, now_utc):
         page = page.replace("</body>", UTC_CLOCK + "</body>", 1)
     if 'id="imgFallback"' not in page:
         page = page.replace("</body>", IMG_FALLBACK + "</body>", 1)
+
+    # Static Top Stories cards so crawlers/no-JS see stories (JS re-renders).
+    cards = []
+    for s in stories:
+        img = (f'<img src="{esc_html(s["img"])}" alt="{esc_html(s["title"][:110])}" loading="lazy" />'
+               if s["img"] else "")
+        cards.append(
+            '<article class="card">' + img +
+            f'<p class="kicker">{s["cat"]} <span class="src">\u00b7 {esc_html(s["src"])}</span></p>'
+            f'<h3><a href="{esc_html(s["link"])}" target="_blank" rel="noopener">{esc_html(s["title"])}</a></h3>'
+            f'<p>{esc_html(s["sum"])}</p></article>')
+    page = re.sub(r'<div class="grid" id="storyGrid">.*?</div>\s*<div class="empty"',
+                  '<div class="grid" id="storyGrid">' + "".join(cards) + '</div>\n      <div class="empty" style="display:none"',
+                  page, count=1, flags=re.S)
+    # Remove Auto-Update Center (internal detail, not for readers).
+    page = re.sub(r'\s*<!-- Auto-update center -->.*?(?=\s*<!--|\s*</main>)', '\n', page, count=1, flags=re.S)
+    # Full verified-sources list (16).
+    extra = "".join(
+        f'          <a href="{u}" target="_blank" rel="noopener">{n}</a>\n'
+        for n, u in FEEDS[10:] if f">{n}</a>" not in page)
+    if extra:
+        page = re.sub(r'(<div class="src-list">.*?)\n        </div>',
+                      lambda m: m.group(1) + '\n' + extra.rstrip('\n') + '\n        </div>',
+                      page, count=1, flags=re.S)
     return page
+
 
 # ------------------------------------------------- articles + SEO
 def parse_articles(page):
@@ -394,11 +419,63 @@ def rotate_featured(page, articles, today):
     return page
 
 
+def write_article_pages(page, articles):
+    """Write one real HTML page per article so each can rank in search."""
+    import os
+    start = page.find("var ARTICLES = [")
+    if start == -1:
+        return
+    end = page.find("\n  ];", start)
+    block = page[start:end if end != -1 else len(page)]
+    os.makedirs("articles", exist_ok=True)
+    for chunk in block.split('{id:"')[1:]:
+        def field(name):
+            m = re.search(name + r':"((?:[^"\\]|\\.)*)"', chunk)
+            return m.group(1) if m else ""
+        slug = chunk.split('"', 1)[0]
+        title, deck, cat, date = field("title"), field("deck"), field("cat"), field("date")
+        body_m = re.search(r'body:"((?:[^"\\]|\\.)*)"((?:\s*\+\s*"(?:[^"\\]|\\.)*")*)', chunk, re.S)
+        body = ""
+        if body_m:
+            parts = [body_m.group(1)] + re.findall(r'"((?:[^"\\]|\\.)*)"', body_m.group(2))
+            body = "".join(p.replace('\\"', '"') for p in parts)
+        if not slug or not title or not body:
+            continue
+        url = f"{SITE_URL}articles/{slug}.html"
+        ld = json.dumps({"@context": "https://schema.org", "@type": "Article",
+                         "headline": title, "description": deck,
+                         "datePublished": date, "author": {"@type": "Organization", "name": "AITimes"},
+                         "publisher": {"@type": "Organization", "name": "AITimes"},
+                         "mainEntityOfPage": url}, ensure_ascii=False)
+        doc = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc_html(title)} | AITimes</title>
+<meta name="description" content="{esc_html(deck[:160])}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{esc_html(title)}">
+<meta property="og:description" content="{esc_html(deck[:200])}">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{ld}</script>
+<style>body{{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px 18px;line-height:1.65;color:#1a1a1a}}h1{{line-height:1.2}}a{{color:#123a7a}}.meta{{color:#666;font-family:sans-serif;font-size:14px}}</style>
+</head><body>
+<p><a href="{SITE_URL}">&larr; AITimes</a></p>
+<p class="meta">{esc_html(cat)} \u00b7 {esc_html(date)}</p>
+<h1>{esc_html(title)}</h1>
+<p><i>{esc_html(deck)}</i></p>
+{body}
+<p><a href="{SITE_URL}">More tech &amp; AI news on AITimes</a></p>
+</body></html>
+"""
+        with open(f"articles/{slug}.html", "w", encoding="utf-8") as fh:
+            fh.write(doc)
+
+
 def write_seo_files(articles, today):
     """Regenerate sitemap.xml and robots.txt for the live site root."""
     lastmod = today.strftime("%Y-%m-%d")
     urls = [(SITE_URL, "hourly", "1.0")]
-    urls += [(f"{SITE_URL}#article/{a['id']}", "daily", "0.8")
+    urls += [(f"{SITE_URL}articles/{a['id']}.html", "daily", "0.8")
              for a in articles]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -450,13 +527,14 @@ def main():
     # then regenerate the SEO files from the same edition.
     articles = parse_articles(page)
     page = rotate_featured(page, articles, now)
+    write_article_pages(page, articles)
     write_seo_files(articles, now)
     with open("articles.json", "w", encoding="utf-8") as fh:
         json.dump({"updated": now.strftime("%Y-%m-%d"),
                    "articles": [{
                        "slug": a["id"], "title": a["title"],
                        "category": a["cat"], "published": a["date"],
-                       "url": f"{SITE_URL}#article/{a['id']}",
+                       "url": f"{SITE_URL}articles/{a['id']}.html",
                    } for a in articles]}, fh, indent=2, ensure_ascii=False)
 
     with open("index.html", "w", encoding="utf-8") as fh:

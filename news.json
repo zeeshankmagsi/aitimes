@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-18T03:00:48Z",
+  "edition": "2026-12-18T03:24:01Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "published": "2026-12-18T03:17:44Z"
+    },
     {
       "source": "BBC News",
       "category": "Science",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
       "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
       "published": "2026-12-17T23:25:27Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "published": "2026-12-17T23:22:33Z"
     }
   ]
 }
