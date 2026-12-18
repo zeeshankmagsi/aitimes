@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-18T18:00:48Z",
+  "edition": "2026-12-18T18:55:13Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+      "published": "2026-12-18T18:41:54Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+      "summary": "Are we finally getting a trailer?",
+      "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/",
+      "image": "https://www.engadget.com/img/gallery/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/l-intro-1797617579.jpg",
+      "published": "2026-12-18T18:14:42Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "CES 2027: The World’s Biggest Tech Show Is Back. Here’s What to Expect",
+      "summary": "Humanoids and AI agents will vie for our attention amid the sprawl of TVs, EVs, laptops, home tech and more, at CES 2027 on Jan. 6 to 9 in Las Vegas.",
+      "link": "https://www.cnet.com/tech/ces-2027-preview-expectations/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-22-5.png",
+      "published": "2026-12-18T18:13:25Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "FDA Approves First-Ever Blood Test to Detect Multiple Cancers",
+      "summary": "Medical experts recommend caution and say that further research is needed.",
+      "link": "https://www.cnet.com/everyday-needs/health-and-wellness/fda-approves-first-ever-blood-test-detect-multiple-cancers/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2212841691.jpg",
+      "published": "2026-12-18T18:09:25Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
+      "published": "2026-12-18T18:08:57Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 cool 3D-printed gift ideas for DIYers",
+      "summary": "Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas.",
+      "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
+      "image": "https://www.engadget.com/img/gallery/5-cool-3d-printed-gift-ideas-for-diyers/l-intro-1797616503.jpg",
+      "published": "2026-12-18T18:06:40Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the…",
+      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "image": "https://image.theregister.com/?imageId=229535&width=800",
+      "published": "2026-12-18T18:06:04Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "published": "2026-12-18T17:59:32Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg",
+      "published": "2026-12-18T17:52:09Z"
+    },
     {
       "source": "ZDNet",
       "category": "Tech",
@@ -29,6 +110,15 @@
       "published": "2026-12-18T17:45:00Z"
     },
     {
+      "source": "CNET",
+      "category": "AI",
+      "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes’",
+      "summary": "A letter to Congress published on Friday urges lawmakers to “act with extreme urgency” to mitigate the risk of the SMART AI system.",
+      "link": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-89976600.jpg",
+      "published": "2026-12-18T17:33:37Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "Tech",
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -54,96 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
       "published": "2026-12-18T17:00:17Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids",
-      "summary": "Oh, so schoolchildren will get an off switch, but what about the rest of us?",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788",
-      "image": "https://image.theregister.com/?imageId=258252&width=800",
-      "published": "2026-12-18T16:55:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "summary": "Here’s how to access it, and why it could spell trouble for Siri AI.",
-      "link": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png",
-      "published": "2026-12-18T16:54:16Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
-      "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
-      "link": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg",
-      "published": "2026-12-18T16:33:50Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "published": "2026-12-18T16:33:45Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "published": "2026-12-18T16:25:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural…",
-      "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "image": "https://image.theregister.com/?imageId=5317783&width=800",
-      "published": "2026-12-18T16:23:46Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "ChatGPT's voice mode can see now too",
-      "summary": "The feature won't automatically turn on your camera.",
-      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-      "image": "https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg",
-      "published": "2026-12-18T16:03:45Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
-      "published": "2026-12-18T16:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "summary": "Is one-handed use obsolete?",
-      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
-      "published": "2026-12-18T15:47:52Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "When is having two built-in drives better than one for your PC?",
-      "summary": "You don't always need multiple drives in a PC, but there are situations where having more drives is more beneficial than a single large hard drive.",
-      "link": "https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/",
-      "image": "https://www.engadget.com/img/gallery/when-is-having-two-built-in-drives-better-than-one-for-your-pc/l-intro-1797234903.jpg",
-      "published": "2026-12-18T15:45:00Z"
     }
   ]
 }
