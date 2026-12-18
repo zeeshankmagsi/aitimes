@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-18T13:01:03Z",
+  "edition": "2026-12-18T13:53:36Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
+      "summary": "They didn't see everything, your honor.",
+      "link": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+      "image": "https://www.engadget.com/img/gallery/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/l-intro-1797600750.jpg",
+      "published": "2026-12-18T13:33:53Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter…",
+      "link": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "image": "https://image.theregister.com/?imageId=227772&width=800",
+      "published": "2026-12-18T13:29:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to adjust the onscreen keyboard on your iPad",
+      "summary": "The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.",
+      "link": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
+      "image": "https://www.engadget.com/img/gallery/how-to-adjust-the-onscreen-keyboard-on-your-ipad/l-intro-1797219399.jpg",
+      "published": "2026-12-18T13:15:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore.…",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
+      "published": "2026-12-18T13:10:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +45,33 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T13:00:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Foldable phones finally went mainstream in 2026",
+      "summary": "2026 has been a banner year for big, book-style foldable phones.",
+      "link": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+      "image": "https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg",
+      "published": "2026-12-18T13:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train…",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "image": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
+      "published": "2026-12-18T12:51:48Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "'Techflation' will swallow much of next year's IT budget increases",
+      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant…",
+      "link": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+      "image": "https://image.theregister.com/?imageId=5242833&width=800",
+      "published": "2026-12-18T12:29:00Z"
     },
     {
       "source": "BBC News",
@@ -74,76 +137,13 @@
       "published": "2026-12-18T11:55:56Z"
     },
     {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-      "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-      "image": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg",
-      "published": "2026-12-18T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "summary": "Sand and water have more in common than you may think.",
-      "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "image": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg",
-      "published": "2026-12-18T11:30:00Z"
-    },
-    {
-      "source": "Engadget",
+      "source": "The Register",
       "category": "AI",
-      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
-      "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
-      "image": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg",
-      "published": "2026-12-18T11:19:43Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-      "link": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-      "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg",
-      "published": "2026-12-18T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-      "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-      "link": "https://www.wired.com/story/best-gifts-under-25-2026/",
-      "image": "https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg",
-      "published": "2026-12-18T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
-      "published": "2026-12-18T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-      "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-      "image": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg",
-      "published": "2026-12-18T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
-      "summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
-      "link": "https://www.wired.com/gallery/best-electric-bikes/",
-      "image": "https://media.wired.com/photos/69d446d19190f3b9514cbfba/master/pass/The-11-Best-Electric-Bikes-for-Every-Kind-of-Ride.jpg",
-      "published": "2026-12-18T10:43:00Z"
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining…",
+      "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "image": "https://image.theregister.com/?imageId=246570&width=800",
+      "published": "2026-12-18T11:45:00Z"
     }
   ]
 }
