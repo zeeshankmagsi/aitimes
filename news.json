@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-18T04:00:40Z",
+  "edition": "2026-12-18T05:01:00Z",
   "stories": [
+    {
+      "source": "Hugging Face Blog",
+      "category": "Tech",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "image": "",
+      "published": "2026-12-18T05:00:13Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "image": "https://image.theregister.com/?imageId=5317553&width=800",
       "published": "2026-12-17T23:32:20Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Scout Motors will manufacture an Audi vehicle in the US",
-      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
-      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
-      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
-      "published": "2026-12-17T23:25:27Z"
     }
   ]
 }
