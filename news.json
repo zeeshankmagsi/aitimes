@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-18T14:00:49Z",
+  "edition": "2026-12-18T15:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Snap Specs are a disaster",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I…",
+      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T14:39:32Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Friday, Dec. 18",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Friday, Dec.…",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-18-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-18T14:34:41Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release…",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "image": "https://image.theregister.com/?imageId=5265729&width=800",
+      "published": "2026-12-18T14:27:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says…",
+      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T14:21:39Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has…",
+      "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T14:18:28Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "published": "2026-12-18T14:00:56Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+      "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge…",
+      "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+      "image": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4",
+      "published": "2026-12-18T14:00:10Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Science",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above…",
+      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "image": "https://spectrum.ieee.org/media-library/aerial-image-of-a-mustache-shaped-island-with-a-plume-of-volcanic-smoke-coming-from-it.jpg?id=68899187&width=980",
+      "published": "2026-12-18T14:00:01Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -9,6 +81,24 @@
       "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T14:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Smartwatch, Smart Ring or Band? The 5 Fitness Trackers I Just Can’t Quit",
+      "summary": "After months of testing, these are the wearables I’d spend my money on, whether you’re training for a race or just trying to get a better handle on your health.",
+      "link": "https://www.cnet.com/tech/smartwatch-vs-smart-ring-the-top-favorite-wearables-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/doubleouraring5_cc64d5.jpg",
+      "published": "2026-12-18T14:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is…",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+      "published": "2026-12-18T13:45:00Z"
     },
     {
       "source": "Engadget",
@@ -54,96 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T13:00:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Foldable phones finally went mainstream in 2026",
-      "summary": "2026 has been a banner year for big, book-style foldable phones.",
-      "link": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
-      "image": "https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg",
-      "published": "2026-12-18T13:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Doctors fear AI could hurt patients, but they’re still training it",
-      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train…",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "image": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
-      "published": "2026-12-18T12:51:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "'Techflation' will swallow much of next year's IT budget increases",
-      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant…",
-      "link": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "image": "https://image.theregister.com/?imageId=5242833&width=800",
-      "published": "2026-12-18T12:29:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "published": "2026-12-18T12:26:05Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "summary": "\"Could there be a spot that could do that without putting the population at…",
-      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-      "published": "2026-12-18T12:00:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear…",
-      "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T12:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities.…",
-      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg",
-      "published": "2026-12-18T12:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "published": "2026-12-18T11:56:13Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United…",
-      "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T11:55:56Z"
     }
   ]
 }
