@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-18T22:00:50Z",
+  "edition": "2026-12-18T22:47:52Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
+      "published": "2026-12-18T22:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+      "summary": "The big AI brands are pulling out all the stops before the end of the year.",
+      "link": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/777b659a-4f68-4dc8-a70b-ebd3c2d03519.jpg",
+      "published": "2026-12-18T22:13:58Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 19, #1021",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1021 on Saturday, Dec. 19.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-19-puzzle-1021/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-18T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Saturday, Dec. 19, #1287",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,287 on Saturday, Dec. 19, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-18T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 19, #2009",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2,009 on Saturday, Dec. 19, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-19-puzzle-2009/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-18T22:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -9,6 +54,15 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
       "published": "2026-12-18T21:59:31Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 19, #817",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #817 on Saturday, Dec. 19, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-19-puzzle-817/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-18T21:59:19Z"
     },
     {
       "source": "The Register",
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
       "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg",
       "published": "2026-12-18T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-      "image": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
-      "published": "2026-12-18T20:16:46Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",
-      "summary": "Payments and claims are on pause in some states due to outages.",
-      "link": "https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2305197766-1.jpg",
-      "published": "2026-12-18T19:55:02Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
-      "published": "2026-12-18T19:40:03Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
-      "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
-      "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg",
-      "published": "2026-12-18T19:29:17Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Science",
-      "title": "‘Avengers: Doomsday’ Infinity Vision Gets Parodied by ‘Spaceballs: The New One’",
-      "summary": "Disney’s newest film format, which you need to pay for to see the Avengers: Doomsday postcredits scene, gets skewered by the upcoming Spaceballs sequel.",
-      "link": "https://www.cnet.com/culture/entertainment/avengers-doomsday-infinity-vision-spaceballs-2/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/spaceballs-2-rick-moranis-george-wyner.jpg",
-      "published": "2026-12-18T19:21:07Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
-      "summary": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
-      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/",
-      "image": "https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg",
-      "published": "2026-12-18T19:09:19Z"
     }
   ]
 }
