@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-17T23:00:47Z",
+  "edition": "2026-12-18T00:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the…",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T23:52:44Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+      "summary": "CVE-2026-131524 allows attackers to get root and run…",
+      "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+      "image": "https://image.theregister.com/?imageId=5317553&width=800",
+      "published": "2026-12-17T23:32:20Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
+      "published": "2026-12-17T23:25:27Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-17T23:22:33Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+      "published": "2026-12-17T23:18:08Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander…",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T23:05:35Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all…",
+      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T23:04:20Z"
+    },
     {
       "source": "Hugging Face Blog",
       "category": "AI",
@@ -9,6 +72,15 @@
       "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "image": "",
       "published": "2026-12-17T22:51:03Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Inception joins the ARTEX hacking party",
+      "summary": "Unit 42 spotted the extortionists using the AI framework to target…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "image": "https://image.theregister.com/?imageId=226936&width=800",
+      "published": "2026-12-17T22:28:50Z"
     },
     {
       "source": "Engadget",
@@ -72,78 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/odays-wordle-hints-answer-december-18-puzzle-2008/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-17T22:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Science",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia…",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T21:56:23Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "published": "2026-12-17T21:45:45Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
-      "summary": "It’s also significantly expanded language support for dictation and voice mode.",
-      "link": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Work_in_voice_mode.png",
-      "published": "2026-12-17T21:38:05Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "First iOS 27.4 Beta Brings New Ways to Search in Safari",
-      "summary": "The first beta is pretty light on features, but it also includes code hinting at more to come.",
-      "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-07.jpg",
-      "published": "2026-12-17T21:21:10Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "published": "2026-12-17T21:20:29Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
-      "published": "2026-12-17T21:19:42Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-      "summary": "Thumb movements spill secrets while shredded Epstein documents pieced back…",
-      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-      "image": "https://image.theregister.com/?imageId=5220288&width=800",
-      "published": "2026-12-17T21:06:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
-      "summary": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors,…",
-      "link": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
-      "image": "https://image.theregister.com/?imageId=231226&width=800",
-      "published": "2026-12-17T21:04:24Z"
     }
   ]
 }
