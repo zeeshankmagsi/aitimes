@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-18T20:01:07Z",
+  "edition": "2026-12-18T21:01:09Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Security",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
+      "published": "2026-12-18T20:48:59Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "7 tech gifts for mom that are anything but boring",
+      "summary": "She really doesn't need another candle.",
+      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
+      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg",
+      "published": "2026-12-18T20:45:02Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
+      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg",
+      "published": "2026-12-18T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "SpaceX will attempt a Starship double catch again this weekend",
+      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
+      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+      "image": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+      "published": "2026-12-18T20:16:46Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",
+      "summary": "Payments and claims are on pause in some states due to outages.",
+      "link": "https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2305197766-1.jpg",
+      "published": "2026-12-18T19:55:02Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -41,7 +86,7 @@
       "source": "The Verge",
       "category": "Tech",
       "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it…",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it…",
       "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T19:01:12Z"
@@ -99,51 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
       "published": "2026-12-18T18:08:57Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 cool 3D-printed gift ideas for DIYers",
-      "summary": "Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas.",
-      "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
-      "image": "https://www.engadget.com/img/gallery/5-cool-3d-printed-gift-ideas-for-diyers/l-intro-1797616503.jpg",
-      "published": "2026-12-18T18:06:40Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the…",
-      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "image": "https://image.theregister.com/?imageId=229535&width=800",
-      "published": "2026-12-18T18:06:04Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
-      "published": "2026-12-18T17:59:32Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
-      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg",
-      "published": "2026-12-18T17:52:09Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "I gave my iPhone a classic iPod makeover – try it for free",
-      "summary": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
-      "link": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg",
-      "published": "2026-12-18T17:50:48Z"
     }
   ]
 }
