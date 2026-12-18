@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-18T18:55:13Z",
+  "edition": "2026-12-18T19:01:12Z",
   "stories": [
     {
       "source": "Ars Technica",
@@ -54,15 +54,6 @@
       "link": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
       "image": "https://www.engadget.com/img/gallery/5-cool-3d-printed-gift-ideas-for-diyers/l-intro-1797616503.jpg",
       "published": "2026-12-18T18:06:40Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the…",
-      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "image": "https://image.theregister.com/?imageId=229535&width=800",
-      "published": "2026-12-18T18:06:04Z"
     },
     {
       "source": "Ars Technica",
@@ -144,6 +135,15 @@
       "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
       "published": "2026-12-18T17:00:17Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
+      "link": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png",
+      "published": "2026-12-18T16:54:16Z"
     }
   ]
 }
