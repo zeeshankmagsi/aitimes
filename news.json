@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-18T22:47:52Z",
+  "edition": "2026-12-18T23:00:50Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "published": "2026-12-18T22:55:08Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ)…",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T22:37:33Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
       "image": "https://image.theregister.com/?imageId=5317825&width=800",
       "published": "2026-12-18T20:47:01Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "7 tech gifts for mom that are anything but boring",
-      "summary": "She really doesn't need another candle.",
-      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
-      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg",
-      "published": "2026-12-18T20:45:02Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
-      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg",
-      "published": "2026-12-18T20:30:00Z"
     }
   ]
 }
