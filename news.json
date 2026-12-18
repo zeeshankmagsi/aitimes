@@ -1,14 +1,32 @@
 {
-  "edition": "2026-12-18T07:00:44Z",
+  "edition": "2026-12-18T08:00:50Z",
   "stories": [
     {
-      "source": "The Register",
+      "source": "Engadget",
       "category": "Tech",
-      "title": "Three critical VMware vulns allow attackers to execute code on the host",
-      "summary": "One’s a VM escape made possibly by a virtual SVGA…",
-      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "image": "https://image.theregister.com/?imageId=5305212&width=800",
-      "published": "2026-12-18T06:11:16Z"
+      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+      "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+      "link": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+      "image": "https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg",
+      "published": "2026-12-18T07:09:56Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "published": "2026-12-18T07:06:04Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has…",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=cf59dbde26892dfc6614fc67aaf0f5a0",
+      "published": "2026-12-18T07:00:02Z"
     },
     {
       "source": "Engadget",
@@ -20,15 +38,6 @@
       "published": "2026-12-18T06:11:10Z"
     },
     {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-      "summary": "No wonder revenue grew 366 percent and margins were…",
-      "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-      "image": "https://image.theregister.com/?imageId=4093671&width=800",
-      "published": "2026-12-18T05:24:13Z"
-    },
-    {
       "source": "Hugging Face Blog",
       "category": "Tech",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -36,15 +45,6 @@
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "image": "",
       "published": "2026-12-18T05:00:13Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
-      "published": "2026-12-18T03:17:44Z"
     },
     {
       "source": "BBC News",
@@ -65,33 +65,6 @@
       "published": "2026-12-18T02:01:55Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-      "summary": "SPONSORED EXPLAINER: Closing the dual exposure…",
-      "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-      "image": "https://image.theregister.com/?imageId=5317238&width=800",
-      "published": "2026-12-18T01:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-      "summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
-      "image": "https://image.theregister.com/?imageId=5316459&width=800",
-      "published": "2026-12-18T01:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
-      "summary": "Also helpfully close to ‘world’s busiest’ re-entry…",
-      "link": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
-      "image": "https://image.theregister.com/?imageId=5243156&width=800",
-      "published": "2026-12-18T00:34:06Z"
-    },
-    {
       "source": "BBC News",
       "category": "Security",
       "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
@@ -99,15 +72,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "published": "2026-12-18T00:32:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
-      "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user…",
-      "link": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
-      "image": "https://image.theregister.com/?imageId=5317562&width=800",
-      "published": "2026-12-18T00:30:30Z"
     },
     {
       "source": "CNET",
@@ -137,13 +101,49 @@
       "published": "2026-12-18T00:02:50Z"
     },
     {
-      "source": "The Register",
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the…",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-17T23:52:44Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor",
+      "summary": "The smart home device company previously planned a large presence in Las Vegas.",
+      "link": "https://www.cnet.com/tech/dreame-pulls-out-of-ces-2027/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2273908650.jpg",
+      "published": "2026-12-17T23:41:54Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg",
+      "published": "2026-12-17T23:25:27Z"
+    },
+    {
+      "source": "BBC News",
       "category": "AI",
-      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-      "summary": "SPONSORED EXPLAINER: More threats, unified…",
-      "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
-      "image": "https://image.theregister.com/?imageId=5317083&width=800",
-      "published": "2026-12-18T00:01:00Z"
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your…",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-17T23:22:33Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+      "published": "2026-12-17T23:18:08Z"
     }
   ]
 }
