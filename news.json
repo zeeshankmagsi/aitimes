@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-18T06:36:06Z",
+  "edition": "2026-12-18T07:00:44Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "summary": "One’s a VM escape made possibly by a virtual SVGA…",
+      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "image": "https://image.theregister.com/?imageId=5305212&width=800",
+      "published": "2026-12-18T06:11:16Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -9,6 +18,15 @@
       "link": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
       "image": "https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg",
       "published": "2026-12-18T06:11:10Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+      "summary": "No wonder revenue grew 366 percent and margins were…",
+      "link": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+      "image": "https://image.theregister.com/?imageId=4093671&width=800",
+      "published": "2026-12-18T05:24:13Z"
     },
     {
       "source": "Hugging Face Blog",
@@ -126,24 +144,6 @@
       "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
       "image": "https://image.theregister.com/?imageId=5317083&width=800",
       "published": "2026-12-18T00:01:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the…",
-      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T23:52:44Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor",
-      "summary": "The smart home device company previously planned a large presence in Las Vegas.",
-      "link": "https://www.cnet.com/tech/dreame-pulls-out-of-ces-2027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2273908650.jpg",
-      "published": "2026-12-17T23:41:54Z"
     }
   ]
 }
