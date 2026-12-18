@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-18T02:00:44Z",
+  "edition": "2026-12-18T03:00:48Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Science",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "published": "2026-12-18T02:13:28Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T02:01:55Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -50,7 +68,7 @@
       "source": "CNET",
       "category": "Security",
       "title": "Govee Averts Christmas Lights Catastrophe After Accidental Hack",
-      "summary": "The smart home device company said it fixed a vulnerability that could have let someone take control of smart lights, sensors and other devices.",
+      "summary": "The smart home device company says it fixed a vulnerability that could have let someone take control of smart lights, sensors and other devices.",
       "link": "https://www.cnet.com/home/kitchen-and-household/govee-christmas-holiday-lights-hack/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Govee-Christmas-Tree-User.jpg",
       "published": "2026-12-18T00:10:45Z"
@@ -126,24 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
       "published": "2026-12-17T23:22:33Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
-      "published": "2026-12-17T23:18:08Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander…",
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T23:05:35Z"
     }
   ]
 }
