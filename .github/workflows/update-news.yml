@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "AITimes Auto-Update"
           git config user.email "actions@github.com"
-          git add index.html news.json articles.json sitemap.xml robots.txt
+          git add index.html news.json articles.json sitemap.xml robots.txt articles
           if git diff --cached --quiet; then
             echo "No new stories this hour — site unchanged."
           else
