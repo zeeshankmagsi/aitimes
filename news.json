@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-18T13:53:36Z",
+  "edition": "2026-12-18T14:00:49Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat.",
+      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-18T14:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T11:55:56Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining…",
-      "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "image": "https://image.theregister.com/?imageId=246570&width=800",
-      "published": "2026-12-18T11:45:00Z"
     }
   ]
 }
