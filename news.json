@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-18T11:00:54Z",
+  "edition": "2026-12-18T12:00:50Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-18T11:56:13Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best Internet and Cell Phone Bundles (2026)",
+      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
+      "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
+      "image": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg",
+      "published": "2026-12-18T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "summary": "Sand and water have more in common than you may think.",
+      "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+      "image": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg",
+      "published": "2026-12-18T11:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+      "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
+      "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg",
+      "published": "2026-12-18T11:19:43Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+      "link": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+      "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg",
+      "published": "2026-12-18T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
+      "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
+      "link": "https://www.wired.com/story/best-gifts-under-25-2026/",
+      "image": "https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg",
+      "published": "2026-12-18T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
+      "published": "2026-12-18T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
+      "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+      "image": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg",
+      "published": "2026-12-18T11:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Enterprises eye PostgreSQL escape route from Oracle",
+      "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the…",
+      "link": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+      "image": "https://image.theregister.com/?imageId=252273&width=800",
+      "published": "2026-12-18T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -18,6 +99,15 @@
       "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
       "published": "2026-12-18T10:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "When changing a Windows network setting could set your laptop on fire",
+      "summary": "One developer needed ten computers to fix a bug with a hardware body…",
+      "link": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+      "image": "https://image.theregister.com/?imageId=5317296&width=800",
+      "published": "2026-12-18T10:15:00Z"
     },
     {
       "source": "The Guardian",
@@ -49,101 +139,11 @@
     {
       "source": "MIT Technology Review",
       "category": "AI",
-      "title": "The shocking methane math of the data center development boom",
+      "title": "The shocking methane math of the data center boom",
       "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or…",
       "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "image": "",
       "published": "2026-12-18T10:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
-      "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
-      "link": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
-      "image": "https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg",
-      "published": "2026-12-18T10:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
-      "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "image": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg",
-      "published": "2026-12-18T09:02:13Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum…",
-      "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
-      "published": "2026-12-18T09:00:02Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a…",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=cf59dbde26892dfc6614fc67aaf0f5a0",
-      "published": "2026-12-18T08:22:11Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
-      "link": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "image": "https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg",
-      "published": "2026-12-18T07:09:56Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-18T07:06:04Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
-      "summary": "The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.",
-      "link": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
-      "image": "https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg",
-      "published": "2026-12-18T06:11:10Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "Tech",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "image": "",
-      "published": "2026-12-18T05:00:13Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Science",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-      "published": "2026-12-18T02:13:28Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T02:01:55Z"
     }
   ]
 }
