@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-18T16:00:49Z",
+  "edition": "2026-12-18T17:00:54Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+      "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+      "link": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg",
+      "published": "2026-12-18T16:33:50Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "published": "2026-12-18T16:33:45Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "published": "2026-12-18T16:25:48Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "ChatGPT's voice mode can see now too",
+      "summary": "The feature won't automatically turn on your camera.",
+      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "image": "https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg",
+      "published": "2026-12-18T16:03:45Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+      "published": "2026-12-18T16:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
       "published": "2026-12-18T14:00:56Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-      "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge…",
-      "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-      "image": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4",
-      "published": "2026-12-18T14:00:10Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Science",
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above…",
-      "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "image": "https://spectrum.ieee.org/media-library/aerial-image-of-a-mustache-shaped-island-with-a-plume-of-volcanic-smoke-coming-from-it.jpg?id=68899187&width=980",
-      "published": "2026-12-18T14:00:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat.",
-      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T14:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Smartwatch, Smart Ring or Band? The 5 Fitness Trackers I Just Can’t Quit",
-      "summary": "After months of testing, these are the wearables I’d spend my money on, whether you’re training for a race or just trying to get a better handle on your health.",
-      "link": "https://www.cnet.com/tech/smartwatch-vs-smart-ring-the-top-favorite-wearables-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/doubleouraring5_cc64d5.jpg",
-      "published": "2026-12-18T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
-      "summary": "They didn't see everything, your honor.",
-      "link": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
-      "image": "https://www.engadget.com/img/gallery/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/l-intro-1797600750.jpg",
-      "published": "2026-12-18T13:33:53Z"
     }
   ]
 }
