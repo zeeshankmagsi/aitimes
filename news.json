@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-18T00:39:12Z",
+  "edition": "2026-12-18T01:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "summary": "SPONSORED EXPLAINER: Closing the dual exposure…",
+      "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "image": "https://image.theregister.com/?imageId=5317238&width=800",
+      "published": "2026-12-18T01:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+      "summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+      "image": "https://image.theregister.com/?imageId=5316459&width=800",
+      "published": "2026-12-18T01:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+      "summary": "Also helpfully close to ‘world’s busiest’ re-entry…",
+      "link": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+      "image": "https://image.theregister.com/?imageId=5243156&width=800",
+      "published": "2026-12-18T00:34:06Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
@@ -9,6 +36,15 @@
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "published": "2026-12-18T00:32:48Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
+      "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user…",
+      "link": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+      "image": "https://image.theregister.com/?imageId=5317562&width=800",
+      "published": "2026-12-18T00:30:30Z"
     },
     {
       "source": "CNET",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-17T23:05:35Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all…",
-      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-17T23:04:20Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "image": "",
-      "published": "2026-12-17T22:51:03Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Inception joins the ARTEX hacking party",
-      "summary": "Unit 42 spotted the extortionists using the AI framework to target…",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-      "image": "https://image.theregister.com/?imageId=226936&width=800",
-      "published": "2026-12-17T22:28:50Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
-      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
-      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
-      "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg",
-      "published": "2026-12-17T22:15:00Z"
     }
   ]
 }
