@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T19:00:48Z",
+  "edition": "2026-12-19T20:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What to do if your MacBook cursor keeps moving on its own",
+      "summary": "A cursor moving on its own can be creepy. Thankfully, it's probably not a ghost taking over your MacBook. Here are some places and settings to check.",
+      "link": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
+      "image": "https://www.engadget.com/img/gallery/what-to-do-if-your-macbook-cursor-keeps-moving-on-its-own/l-intro-1797013271.jpg",
+      "published": "2026-12-19T19:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can build a working 3D printer almost entirely from Lego bricks",
+      "summary": "University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.",
+      "link": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/",
+      "image": "https://www.engadget.com/img/gallery/you-can-build-a-working-3d-printer-with-30-of-lego/l-intro-1797015703.jpg",
+      "published": "2026-12-19T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "6 Windows security settings you should check immediately",
+      "summary": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
+      "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
+      "image": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg",
+      "published": "2026-12-19T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why you should never buy a video doorbell without two-factor authentication",
+      "summary": "It's a must for protecting your sensitive footage.",
+      "link": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-buy-a-video-doorbell-without-two-factor-authentication/l-intro-1796839625.jpg",
+      "published": "2026-12-19T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
       "image": "https://www.engadget.com/img/gallery/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/l-intro-1797695726.jpg",
       "published": "2026-12-19T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 possible reasons why your iPhone won't let you access iCloud email",
-      "summary": "When Apple's Mail app suddenly goes quiet, the cause is usually mundane. Work through these quick checks before assuming anything is permanently broken.",
-      "link": "https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/",
-      "image": "https://www.engadget.com/img/gallery/5-possible-reasons-why-your-iphone-wont-let-you-access-icloud-email/l-intro-1796997812.jpg",
-      "published": "2026-12-19T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "iOS 27 added a feature that might save your relationship",
-      "summary": "Call Context can add another layer of info when you place calls.",
-      "link": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
-      "image": "https://www.engadget.com/img/gallery/ios-27-added-a-feature-that-might-save-your-relationship/l-intro-1796829144.jpg",
-      "published": "2026-12-19T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How much power does a PlayStation 5 actually use?",
-      "summary": "Wondering if your PlayStation 5 is behind your higher power bill? Here's what the console really uses and what it could mean for your wallet.",
-      "link": "https://www.engadget.com/2345225/how-much-power-playstation-5-uses/",
-      "image": "https://www.engadget.com/img/gallery/how-much-power-does-a-playstation-5-actually-use/l-intro-1796849249.jpg",
-      "published": "2026-12-19T15:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why new electric toothbrushes now include Bluetooth",
-      "summary": "Bluetooth electric toothbrushes promise better brushing through a companion app. Here's what the feature adds and who might want to pay for it.",
-      "link": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
-      "image": "https://www.engadget.com/img/gallery/why-new-electric-toothbrushes-now-include-bluetooth/l-intro-1797013456.jpg",
-      "published": "2026-12-19T15:30:00Z"
     }
   ]
 }
