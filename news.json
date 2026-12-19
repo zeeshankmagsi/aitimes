@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T14:11:13Z",
+  "edition": "2026-12-19T15:00:50Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-19T15:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The reason why your PlayStation 5 and Xbox don't have a DisplayPort",
+      "summary": "Consoles have come a long way, but DisplayPort still isn't on the menu. Here's what's behind that choice and what it could mean for the PS6 and next Xbox.",
+      "link": "https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-and-xbox-dont-have-a-displayport/l-intro-1796921865.jpg",
+      "published": "2026-12-19T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to record your screen (with audio) on your iPad",
+      "summary": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
+      "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
+      "image": "https://www.engadget.com/img/gallery/how-to-record-your-screen-with-audio-on-your-ipad/l-intro-1797025739.jpg",
+      "published": "2026-12-19T14:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "Why does iOS 27 take up so much storage? (And how to clear space)",
+      "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
+      "link": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/",
+      "image": "https://www.engadget.com/img/gallery/why-does-ios-27-take-up-so-much-storage-and-how-to-clear-space/l-intro-1797224973.jpg",
+      "published": "2026-12-19T14:15:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Home-screen.jpg",
       "published": "2026-12-19T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First",
-      "summary": "GTA 6 is pushing PS5 consoles to the limit, and a little console prep could save a gamer’s Christmas morning.",
-      "link": "https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GTA-6-Lucia-gun-cash-duffel.jpg",
-      "published": "2026-12-19T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Apple’s iPhone Is Photography King, and Not Just Because of Its Cameras",
-      "summary": "Commentary: Android has a lot of work cut out for it to seize the crown from Apple.",
-      "link": "https://www.cnet.com/tech/apples-iphone-is-photography-king-for-more-reasons-than-its-cameras/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/iphone-18-pro-pixel-11-s26-ultra-lanxon-7.jpg",
-      "published": "2026-12-19T13:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-      "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
-      "published": "2026-12-19T12:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-      "published": "2026-12-19T12:15:32Z"
     }
   ]
 }
