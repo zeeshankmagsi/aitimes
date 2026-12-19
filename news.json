@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-19T01:00:47Z",
+  "edition": "2026-12-19T02:00:47Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Tech Now",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
+      "published": "2026-12-19T01:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "iFixit Tears Down OLED iPad Mini, Bumps Up Repairability Score Slightly",
+      "summary": "Improvements include better adhesive and a “little screw marathon” with nothing but a Phillips head.",
+      "link": "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ifixit-ipad-mini-oled.jpg",
+      "published": "2026-12-19T00:36:42Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
       "published": "2026-12-18T21:59:31Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 19, #817",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #817 on Saturday, Dec. 19, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-19-puzzle-817/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-18T21:59:19Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Perplexity's new agent collaborates with a medley of models",
-      "summary": "Perplexity for Engineering adds to its namesake company's confusing product…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "image": "https://image.theregister.com/?imageId=5317829&width=800",
-      "published": "2026-12-18T21:24:17Z"
     }
   ]
 }
