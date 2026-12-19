@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T12:00:43Z",
+  "edition": "2026-12-19T13:00:50Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
+      "published": "2026-12-19T12:30:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "published": "2026-12-19T12:15:32Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in…",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "image": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
+      "published": "2026-12-19T12:00:38Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/master/pass/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
+      "published": "2026-12-19T12:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
       "image": "https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg",
       "published": "2026-12-18T23:41:56Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 tech gifts for the dad who has everything",
-      "summary": "If you can't get Dad something new, at least give him an upgrade.",
-      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
-      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg",
-      "published": "2026-12-18T23:36:58Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
-      "published": "2026-12-18T23:23:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T23:04:08Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
-      "published": "2026-12-18T22:55:08Z"
     }
   ]
 }
