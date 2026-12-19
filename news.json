@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-19T21:00:47Z",
+  "edition": "2026-12-19T22:00:41Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's…",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "published": "2026-12-19T21:46:30Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+      "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
+      "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
+      "image": "https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg",
+      "published": "2026-12-19T21:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+      "image": "https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg",
+      "published": "2026-12-19T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
       "image": "https://www.engadget.com/img/gallery/3-under-the-radar-roku-features-you-should-know-about/l-intro-1796923542.jpg",
       "published": "2026-12-19T17:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "10 fun gadgets under $50 that are actually useful",
-      "summary": "You don't have to spend a lot to find fun devices that you'll appreciate using - sometimes every day.",
-      "link": "https://www.engadget.com/2345018/gadgets-under-50-actually-useful/",
-      "image": "https://www.engadget.com/img/gallery/10-fun-gadgets-under-50-that-are-actually-useful/l-intro-1796417102.jpg",
-      "published": "2026-12-19T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Don't get rid of your old Amazon Echo, do this instead",
-      "summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
-      "link": "https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/",
-      "image": "https://www.engadget.com/img/gallery/dont-get-rid-of-your-old-amazon-echo-do-this-instead/l-intro-1796828652.jpg",
-      "published": "2026-12-19T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to recover deleted texts on your iPhone or Android",
-      "summary": "Deleting texts can feel liberating - until you realize you shouldn't have done so. Thankfully, you can recover them, provided you don't wait too long.",
-      "link": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
-      "image": "https://www.engadget.com/img/gallery/how-to-recover-deleted-texts-on-your-iphone-or-android/l-intro-1796890216.jpg",
-      "published": "2026-12-19T17:00:00Z"
     }
   ]
 }
