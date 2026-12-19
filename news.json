@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T10:00:45Z",
+  "edition": "2026-12-19T11:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "summary": "Turntag is the tenth known strain of ICS…",
+      "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "image": "https://image.theregister.com/?imageId=5294407&width=800",
+      "published": "2026-12-19T10:39:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+      "summary": "The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.",
+      "link": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+      "image": "https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg",
+      "published": "2026-12-19T10:10:37Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+      "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+      "image": "https://media.wired.com/photos/6b1bff418b70ba29c758c29a/master/pass/DES-cr.CTIO_NOIRLab_NSF_AURA_T.%20Matsopoulos-Lede.jpg",
+      "published": "2026-12-19T10:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+      "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
+      "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+      "image": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg",
+      "published": "2026-12-19T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Science",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-18T22:37:33Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-      "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
-      "published": "2026-12-18T22:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
-      "summary": "The big AI brands are pulling out all the stops before the end of the year.",
-      "link": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/777b659a-4f68-4dc8-a70b-ebd3c2d03519.jpg",
-      "published": "2026-12-18T22:13:58Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 19, #1021",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1021 on Saturday, Dec. 19.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-19-puzzle-1021/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-18T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Saturday, Dec. 19, #1287",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,287 on Saturday, Dec. 19, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-18T22:00:00Z"
     }
   ]
 }
