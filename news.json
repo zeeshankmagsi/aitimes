@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T16:00:46Z",
+  "edition": "2026-12-19T17:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Is a numeric PIN or a lettered password more secure for your phone's lock screen?",
+      "summary": "Thieves, snoops and shoulder surfers all test their luck, yet some pry much harder. Here's what separates an easy guess from entry that stays out of reach.",
+      "link": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+      "image": "https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg",
+      "published": "2026-12-19T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Google released Gemini Decision 2 — here's what's new and better than before",
+      "summary": "The new decision model is both faster and more accurate than Gemini Decision 1.",
+      "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+      "image": "https://www.engadget.com/img/gallery/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/l-intro-1797695726.jpg",
+      "published": "2026-12-19T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 possible reasons why your iPhone won't let you access iCloud email",
+      "summary": "When Apple's Mail app suddenly goes quiet, the cause is usually mundane. Work through these quick checks before assuming anything is permanently broken.",
+      "link": "https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/",
+      "image": "https://www.engadget.com/img/gallery/5-possible-reasons-why-your-iphone-wont-let-you-access-icloud-email/l-intro-1796997812.jpg",
+      "published": "2026-12-19T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "iOS 27 added a feature that might save your relationship",
+      "summary": "Call Context can add another layer of info when you place calls.",
+      "link": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
+      "image": "https://www.engadget.com/img/gallery/ios-27-added-a-feature-that-might-save-your-relationship/l-intro-1796829144.jpg",
+      "published": "2026-12-19T16:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-19T14:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its…",
-      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 family-friendly Apple TV features you should know about",
-      "summary": "Make video calls from your sofa, have a karaoke session, play games and more.",
-      "link": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
-      "image": "https://www.engadget.com/img/gallery/5-family-friendly-apple-tv-features-you-should-know-about/l-intro-1797263446.jpg",
-      "published": "2026-12-19T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "4 things to try when your Windows 11 search bar isn't working",
-      "summary": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.",
-      "link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/",
-      "image": "https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
-      "published": "2026-12-19T13:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How long do LTO batteries last?",
-      "summary": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too.",
-      "link": "https://www.engadget.com/2345037/lto-battery-how-long-last/",
-      "image": "https://www.engadget.com/img/gallery/how-long-do-lto-batteries-last/l-intro-1797026216.jpg",
-      "published": "2026-12-19T13:30:00Z"
     }
   ]
 }
