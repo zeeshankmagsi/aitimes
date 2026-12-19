@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-19T20:00:43Z",
+  "edition": "2026-12-19T21:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+      "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+      "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+      "image": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg",
+      "published": "2026-12-19T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can measure your yard with Google Maps - here's how",
+      "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
+      "link": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
+      "image": "https://www.engadget.com/img/gallery/you-can-measure-your-yard-with-google-maps-heres-how/l-intro-1797265741.jpg",
+      "published": "2026-12-19T20:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
       "image": "https://www.engadget.com/img/gallery/how-to-recover-deleted-texts-on-your-iphone-or-android/l-intro-1796890216.jpg",
       "published": "2026-12-19T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Is a numeric PIN or a lettered password more secure for your phone's lock screen?",
-      "summary": "Thieves, snoops and shoulder surfers all test their luck, yet some pry much harder. Here's what separates an easy guess from entry that stays out of reach.",
-      "link": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
-      "image": "https://www.engadget.com/img/gallery/is-a-numeric-pin-or-a-lettered-password-more-secure-for-your-phones-lock-screen/l-intro-1796925156.jpg",
-      "published": "2026-12-19T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-      "summary": "The new decision model is both faster and more accurate than Gemini Decision 1.",
-      "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
-      "image": "https://www.engadget.com/img/gallery/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/l-intro-1797695726.jpg",
-      "published": "2026-12-19T16:30:00Z"
     }
   ]
 }
