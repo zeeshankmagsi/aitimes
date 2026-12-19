@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-19T02:11:46Z",
+  "edition": "2026-12-19T03:01:01Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
+      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
+      "published": "2026-12-19T02:24:49Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-19-puzzle-2009/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-18T22:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your…",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
-      "published": "2026-12-18T21:59:31Z"
     }
   ]
 }
