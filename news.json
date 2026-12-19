@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-19T22:09:49Z",
+  "edition": "2026-12-19T23:01:05Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+      "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
+      "published": "2026-12-19T22:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What's the difference between a power strip and a surge protector?",
+      "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
+      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
+      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-a-power-strip-and-a-surge-protector/l-intro-1796845671.jpg",
+      "published": "2026-12-19T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2010 on Sunday, Dec. 20, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-19T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1022 on Sunday, Dec. 20.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-19T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,288 on Sunday, Dec. 20, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-19T22:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
       "image": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
       "published": "2026-12-19T18:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How your phone's photos reveal your location through metadata",
-      "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-      "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-      "image": "https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg",
-      "published": "2026-12-19T18:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
-      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "6 Subaru Trailseeker features we wish every car had",
-      "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-      "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
-      "image": "https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg",
-      "published": "2026-12-19T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Extended warranties aren't always the best bang for the buck – do this instead",
-      "summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
-      "link": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
-      "image": "https://www.engadget.com/img/gallery/extended-warranties-arent-always-the-best-bang-for-the-buck-do-this-instead/l-intro-1796838564.jpg",
-      "published": "2026-12-19T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 under-the-radar Roku features you should know about",
-      "summary": "Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them.",
-      "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
-      "image": "https://www.engadget.com/img/gallery/3-under-the-radar-roku-features-you-should-know-about/l-intro-1796923542.jpg",
-      "published": "2026-12-19T17:30:00Z"
     }
   ]
 }
