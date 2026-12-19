@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-19T15:00:50Z",
+  "edition": "2026-12-19T16:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How much power does a PlayStation 5 actually use?",
+      "summary": "Wondering if your PlayStation 5 is behind your higher power bill? Here's what the console really uses and what it could mean for your wallet.",
+      "link": "https://www.engadget.com/2345225/how-much-power-playstation-5-uses/",
+      "image": "https://www.engadget.com/img/gallery/how-much-power-does-a-playstation-5-actually-use/l-intro-1796849249.jpg",
+      "published": "2026-12-19T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why new electric toothbrushes now include Bluetooth",
+      "summary": "Bluetooth electric toothbrushes promise better brushing through a companion app. Here's what the feature adds and who might want to pay for it.",
+      "link": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
+      "image": "https://www.engadget.com/img/gallery/why-new-electric-toothbrushes-now-include-bluetooth/l-intro-1797013456.jpg",
+      "published": "2026-12-19T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
+      "summary": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
+      "link": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
+      "image": "https://www.engadget.com/img/gallery/tesla-may-restrict-supercharger-access-for-drivers-who-skip-the-virtual-queue/l-intro-1797692766.jpg",
+      "published": "2026-12-19T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "These 5 settings can make your monitor easier on the eyes",
+      "summary": "Eye strain isn't inevitable if you have to use a computer all day. Changing your habits and a few settings can help make the experience more comfortable.",
+      "link": "https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/",
+      "image": "https://www.engadget.com/img/gallery/these-5-settings-can-make-your-monitor-easier-on-the-eyes/l-intro-1797009862.jpg",
+      "published": "2026-12-19T15:15:00Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -8,6 +44,24 @@
       "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
       "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-19T15:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-19T15:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How much would it cost to replace an out-of-warranty iPhone battery?",
+      "summary": "Every iPhone battery fails eventually, and when that time comes, you'd best be ready to pay for a replacement. How much that'll cost depends on several factors.",
+      "link": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/",
+      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-replace-an-out-of-warranty-iphone-battery/l-intro-1796877905.jpg",
       "published": "2026-12-19T15:00:00Z"
     },
     {
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2345037/lto-battery-how-long-last/",
       "image": "https://www.engadget.com/img/gallery/how-long-do-lto-batteries-last/l-intro-1797026216.jpg",
       "published": "2026-12-19T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
-      "summary": "At the very least, Infinity Vision pushed theaters to make some upgrades.",
-      "link": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-      "image": "https://www.engadget.com/img/gallery/disneys-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/l-intro-1797643216.jpg",
-      "published": "2026-12-19T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "10 cloud security tips you'll want to follow to protect your data",
-      "summary": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.",
-      "link": "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/",
-      "image": "https://www.engadget.com/img/gallery/10-cloud-security-tips-youll-want-to-follow-to-protect-your-data/l-intro-1795808437.jpg",
-      "published": "2026-12-19T13:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The graphics card most similar to the Steam Deck might surprise you",
-      "summary": "Handhelds and desktops seem worlds apart, yet an old budget part from a past build can tell you what to expect when you load up a game on the Steam Deck.",
-      "link": "https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/",
-      "image": "https://www.engadget.com/img/gallery/the-graphics-card-most-similar-to-the-steam-deck-might-surprise-you/l-intro-1797260324.jpg",
-      "published": "2026-12-19T13:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T13:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
-      "published": "2026-12-19T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
-      "summary": "While this flip phone can run nearly any Android app, the nostalgic T9 keyboard actually helped me use this phone less.",
-      "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Home-screen.jpg",
-      "published": "2026-12-19T13:00:00Z"
     }
   ]
 }
