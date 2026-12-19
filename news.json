@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-19T18:26:35Z",
+  "edition": "2026-12-19T19:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These Android apps can stop video playback when you accidentally fall asleep",
+      "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
+      "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
+      "image": "https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg",
+      "published": "2026-12-19T18:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+      "summary": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
+      "link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
+      "image": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
+      "published": "2026-12-19T18:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How your phone's photos reveal your location through metadata",
+      "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
+      "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+      "image": "https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg",
+      "published": "2026-12-19T18:15:00Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
       "image": "https://www.engadget.com/img/gallery/why-new-electric-toothbrushes-now-include-bluetooth/l-intro-1797013456.jpg",
       "published": "2026-12-19T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
-      "summary": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
-      "link": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
-      "image": "https://www.engadget.com/img/gallery/tesla-may-restrict-supercharger-access-for-drivers-who-skip-the-virtual-queue/l-intro-1797692766.jpg",
-      "published": "2026-12-19T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "These 5 settings can make your monitor easier on the eyes",
-      "summary": "Eye strain isn't inevitable if you have to use a computer all day. Changing your habits and a few settings can help make the experience more comfortable.",
-      "link": "https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/",
-      "image": "https://www.engadget.com/img/gallery/these-5-settings-can-make-your-monitor-easier-on-the-eyes/l-intro-1797009862.jpg",
-      "published": "2026-12-19T15:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
-      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T15:00:00Z"
     }
   ]
 }
