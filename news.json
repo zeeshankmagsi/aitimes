@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-19T17:00:48Z",
+  "edition": "2026-12-19T18:00:52Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Extended warranties aren't always the best bang for the buck – do this instead",
+      "summary": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
+      "link": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
+      "image": "https://www.engadget.com/img/gallery/extended-warranties-arent-always-the-best-bang-for-the-buck-do-this-instead/l-intro-1796838564.jpg",
+      "published": "2026-12-19T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 under-the-radar Roku features you should know about",
+      "summary": "Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them.",
+      "link": "https://www.engadget.com/2345254/overlooked-roku-features-to-know/",
+      "image": "https://www.engadget.com/img/gallery/3-under-the-radar-roku-features-you-should-know-about/l-intro-1796923542.jpg",
+      "published": "2026-12-19T17:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "10 fun gadgets under $50 that are actually useful",
+      "summary": "You don't have to spend a lot to find fun devices that you'll appreciate using - sometimes every day.",
+      "link": "https://www.engadget.com/2345018/gadgets-under-50-actually-useful/",
+      "image": "https://www.engadget.com/img/gallery/10-fun-gadgets-under-50-that-are-actually-useful/l-intro-1796417102.jpg",
+      "published": "2026-12-19T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Don't get rid of your old Amazon Echo, do this instead",
+      "summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
+      "link": "https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/",
+      "image": "https://www.engadget.com/img/gallery/dont-get-rid-of-your-old-amazon-echo-do-this-instead/l-intro-1796828652.jpg",
+      "published": "2026-12-19T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to recover deleted texts on your iPhone or Android",
+      "summary": "Deleting texts can feel liberating - until you realize you shouldn't have done so. Thankfully, you can recover them, provided you don't wait too long.",
+      "link": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
+      "image": "https://www.engadget.com/img/gallery/how-to-recover-deleted-texts-on-your-iphone-or-android/l-intro-1796890216.jpg",
+      "published": "2026-12-19T17:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Security",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/",
       "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-replace-an-out-of-warranty-iphone-battery/l-intro-1796877905.jpg",
       "published": "2026-12-19T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The reason why your PlayStation 5 and Xbox don't have a DisplayPort",
-      "summary": "Consoles have come a long way, but DisplayPort still isn't on the menu. Here's what's behind that choice and what it could mean for the PS6 and next Xbox.",
-      "link": "https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/",
-      "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-and-xbox-dont-have-a-displayport/l-intro-1796921865.jpg",
-      "published": "2026-12-19T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to record your screen (with audio) on your iPad",
-      "summary": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
-      "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
-      "image": "https://www.engadget.com/img/gallery/how-to-record-your-screen-with-audio-on-your-ipad/l-intro-1797025739.jpg",
-      "published": "2026-12-19T14:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Why does iOS 27 take up so much storage? (And how to clear space)",
-      "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.",
-      "link": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/",
-      "image": "https://www.engadget.com/img/gallery/why-does-ios-27-take-up-so-much-storage-and-how-to-clear-space/l-intro-1797224973.jpg",
-      "published": "2026-12-19T14:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are…",
-      "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
-      "published": "2026-12-19T14:00:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement,…",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T14:00:00Z"
     }
   ]
 }
