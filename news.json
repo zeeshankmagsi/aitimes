@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-19T11:00:45Z",
+  "edition": "2026-12-19T12:00:43Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
+      "link": "https://www.wired.com/story/best-atandt-plan/",
+      "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
+      "published": "2026-12-19T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+      "published": "2026-12-19T11:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Security",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "published": "2026-12-18T22:55:08Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
-      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "image": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg",
-      "published": "2026-12-18T22:49:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ)…",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-18T22:37:33Z"
     }
   ]
 }
