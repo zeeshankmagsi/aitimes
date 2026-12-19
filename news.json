@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-19T09:00:46Z",
+  "edition": "2026-12-19T10:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "British space worms splash down to help long-term space missions",
+      "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space…",
+      "link": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+      "image": "https://image.theregister.com/?imageId=5225714&width=800",
+      "published": "2026-12-19T09:19:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -134,15 +143,6 @@
       "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,287 on Saturday, Dec. 19, then all four answers.",
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-18T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 19, #2009",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2,009 on Saturday, Dec. 19, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-19-puzzle-2009/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-18T22:00:00Z"
     }
   ]
