@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-19T18:00:52Z",
+  "edition": "2026-12-19T18:26:35Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-19T18:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "6 Subaru Trailseeker features we wish every car had",
+      "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
+      "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+      "image": "https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg",
+      "published": "2026-12-19T18:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -125,24 +143,6 @@
       "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
       "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T15:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-19T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How much would it cost to replace an out-of-warranty iPhone battery?",
-      "summary": "Every iPhone battery fails eventually, and when that time comes, you'd best be ready to pay for a replacement. How much that'll cost depends on several factors.",
-      "link": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/",
-      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-replace-an-out-of-warranty-iphone-battery/l-intro-1796877905.jpg",
       "published": "2026-12-19T15:00:00Z"
     }
   ]
