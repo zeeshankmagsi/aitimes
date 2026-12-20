@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-20T22:24:16Z",
+  "edition": "2026-12-20T23:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
+      "published": "2026-12-20T22:30:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -17,6 +26,33 @@
       "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
       "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
       "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
+      "published": "2026-12-20T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 21, #1023",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1023 on Monday, Dec. 21.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-21-puzzle-1023/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-20T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 21, #1289",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,289 on Monday, Dec. 21, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-21-puzzle-1289/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-20T22:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 21, #2011",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2011 on Monday, Dec. 21, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-21-puzzle-2011/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-20T22:00:00Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
       "image": "https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg",
       "published": "2026-12-20T18:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-20T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
-      "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
-      "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-      "image": "https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg",
-      "published": "2026-12-20T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Change these settings on your Blink security cameras right away",
-      "summary": "Ensure your footage is secure, and stop your camera from draining its battery.",
-      "link": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
-      "image": "https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg",
-      "published": "2026-12-20T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to turn off the MacBook Pro glowing LED logo",
-      "summary": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
-      "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
-      "image": "https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg",
-      "published": "2026-12-20T17:30:00Z"
     }
   ]
 }
