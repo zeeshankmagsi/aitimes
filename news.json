@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-20T09:00:42Z",
+  "edition": "2026-12-20T10:00:43Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she…",
+      "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
+      "published": "2026-12-20T07:00:03Z"
+    },
     {
       "source": "The Guardian",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-19T22:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's…",
-      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-      "published": "2026-12-19T21:46:30Z"
     }
   ]
 }
