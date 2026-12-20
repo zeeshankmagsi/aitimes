@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-20T19:00:59Z",
+  "edition": "2026-12-20T20:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 underrated Xbox Series X features you'll want to use",
+      "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
+      "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+      "image": "https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg",
+      "published": "2026-12-20T19:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+      "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "image": "https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg",
+      "published": "2026-12-20T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Before you replace your Wi-Fi router, do this first",
+      "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
+      "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
+      "image": "https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg",
+      "published": "2026-12-20T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to hide your notification previews on Mac",
+      "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
+      "link": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
+      "image": "https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg",
+      "published": "2026-12-20T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Science",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
       "image": "https://www.engadget.com/img/gallery/does-your-phone-keep-a-history-of-who-youve-shared-your-location-with/l-intro-1796816748.jpg",
       "published": "2026-12-20T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
-      "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto. A fix is on its way.",
-      "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
-      "image": "https://www.engadget.com/img/gallery/a-samsung-one-ui-9-issue-that-broke-android-auto-has-been-fixed/l-intro-1796982162.jpg",
-      "published": "2026-12-20T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How portable power stations have changed from 2016 vs. 2026",
-      "summary": "Backup power once meant huge, heavy, fuel-guzzling generators but that changed when multiple brands introduced new generations of portable power stations.",
-      "link": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
-      "image": "https://www.engadget.com/img/gallery/how-portable-power-stations-have-changed-from-2016-vs-2026/l-intro-1796749502.jpg",
-      "published": "2026-12-20T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Which discs does the Xbox Series X support? Here's what you need to know",
-      "summary": "Microsoft did a good job making the disc version of the Series X backward compatible, but not every single game ever made for an Xbox console will work.",
-      "link": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
-      "image": "https://www.engadget.com/img/gallery/which-discs-does-the-xbox-series-x-support-heres-what-you-need-to-know/l-intro-1797024016.jpg",
-      "published": "2026-12-20T15:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to clear your browser cache on Google Chrome and what happens when you do?",
-      "summary": "Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.",
-      "link": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
-      "image": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-on-google-chrome-and-what-happens-when-you-do/l-intro-1797025017.jpg",
-      "published": "2026-12-20T15:30:00Z"
     }
   ]
 }
