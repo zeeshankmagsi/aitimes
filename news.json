@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-20T11:00:51Z",
+  "edition": "2026-12-20T12:00:44Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-20T11:59:15Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+      "published": "2026-12-20T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "link": "https://www.wired.com/story/best-coffee-subscription/",
+      "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
+      "published": "2026-12-20T11:06:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
       "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
       "published": "2026-12-19T22:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What's the difference between a power strip and a surge protector?",
-      "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
-      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
-      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-a-power-strip-and-a-surge-protector/l-intro-1796845671.jpg",
-      "published": "2026-12-19T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2010 on Sunday, Dec. 20, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-19T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1022 on Sunday, Dec. 20.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-19T22:00:00Z"
     }
   ]
 }
