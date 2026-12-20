@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-20T18:00:44Z",
+  "edition": "2026-12-20T18:22:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What are those white squares on top of traffic lights actually for?",
+      "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
+      "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
+      "image": "https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg",
+      "published": "2026-12-20T18:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-20T18:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
+      "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
+      "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
+      "image": "https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg",
+      "published": "2026-12-20T18:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
       "image": "https://www.engadget.com/img/gallery/what-the-little-satellite-icon-means-on-your-iphone/l-intro-1796924348.jpg",
       "published": "2026-12-20T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's what the Parallel Port on older PCs was used for",
-      "summary": "They were used for more than just printers.",
-      "link": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
-      "image": "https://www.engadget.com/img/gallery/heres-what-the-parallel-port-on-older-pcs-was-used-for/l-intro-1797012523.jpg",
-      "published": "2026-12-20T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
-      "summary": "Are Uber drivers legally allowed to record passengers? It depends on what they're recording and where.",
-      "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
-      "image": "https://www.engadget.com/img/gallery/are-uber-drivers-allowed-to-have-cameras-in-their-cars-and-can-they-legally-record-you/l-intro-1796980755.jpg",
-      "published": "2026-12-20T14:45:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
-      "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
-      "link": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg",
-      "published": "2026-12-20T14:41:34Z"
     }
   ]
 }
