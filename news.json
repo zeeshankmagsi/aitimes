@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-20T07:00:57Z",
+  "edition": "2026-12-20T08:00:55Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks…",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
+      "published": "2026-12-20T02:27:23Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "published": "2026-12-19T21:46:30Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
-      "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
-      "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
-      "image": "https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg",
-      "published": "2026-12-19T21:30:00Z"
     }
   ]
 }
