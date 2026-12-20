@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-20T00:01:02Z",
+  "edition": "2026-12-20T00:58:35Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "published": "2026-12-20T00:40:33Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
+      "published": "2026-12-20T00:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "9 things you should never do with lithium-ion batteries",
+      "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+      "image": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
+      "published": "2026-12-20T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "summary": "Who's up for a good DIY project?",
+      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+      "image": "https://www.engadget.com/img/gallery/you-can-turn-your-old-dvd-player-into-a-media-center-using-raspberry-pi/l-intro-1796927462.jpg",
+      "published": "2026-12-20T00:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
       "image": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg",
       "published": "2026-12-19T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can measure your yard with Google Maps - here's how",
-      "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
-      "link": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
-      "image": "https://www.engadget.com/img/gallery/you-can-measure-your-yard-with-google-maps-heres-how/l-intro-1797265741.jpg",
-      "published": "2026-12-19T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What to do if your MacBook cursor keeps moving on its own",
-      "summary": "A cursor moving on its own can be creepy. Thankfully, it's probably not a ghost taking over your MacBook. Here are some places and settings to check.",
-      "link": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
-      "image": "https://www.engadget.com/img/gallery/what-to-do-if-your-macbook-cursor-keeps-moving-on-its-own/l-intro-1797013271.jpg",
-      "published": "2026-12-19T19:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can build a working 3D printer almost entirely from Lego bricks",
-      "summary": "University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.",
-      "link": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/",
-      "image": "https://www.engadget.com/img/gallery/you-can-build-a-working-3d-printer-with-30-of-lego/l-intro-1797015703.jpg",
-      "published": "2026-12-19T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "6 Windows security settings you should check immediately",
-      "summary": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
-      "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
-      "image": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg",
-      "published": "2026-12-19T19:15:00Z"
     }
   ]
 }
