@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-20T13:00:47Z",
+  "edition": "2026-12-20T13:20:04Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is the meaning of a blue dot next to an Android text message?",
+      "summary": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
+      "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+      "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
+      "published": "2026-12-20T13:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why are long-lasting electronics rarely sold these days?",
+      "summary": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
+      "link": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "image": "https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg",
+      "published": "2026-12-20T13:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The US is supercharging car dependency",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt…",
+      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-20T13:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
       "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
       "published": "2026-12-20T00:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "9 things you should never do with lithium-ion batteries",
-      "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
-      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
-      "image": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
-      "published": "2026-12-20T00:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
-      "summary": "Who's up for a good DIY project?",
-      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
-      "image": "https://www.engadget.com/img/gallery/you-can-turn-your-old-dvd-player-into-a-media-center-using-raspberry-pi/l-intro-1796927462.jpg",
-      "published": "2026-12-20T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
-      "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
-      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
-      "image": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
-      "published": "2026-12-19T23:30:00Z"
     }
   ]
 }
