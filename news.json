@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-20T14:00:50Z",
+  "edition": "2026-12-20T15:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
+      "summary": "Are Uber drivers legally allowed to record passengers? It depends on what they're recording and where.",
+      "link": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/",
+      "image": "https://www.engadget.com/img/gallery/are-uber-drivers-allowed-to-have-cameras-in-their-cars-and-can-they-legally-record-you/l-intro-1796980755.jpg",
+      "published": "2026-12-20T14:45:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
+      "summary": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
+      "link": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg",
+      "published": "2026-12-20T14:41:34Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How a Nest thermostat can help explain your energy bill",
+      "summary": "Utility spending is hard to pin down. Find out where the money goes and which small tweaks could keep household budgets in check.",
+      "link": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/",
+      "image": "https://www.engadget.com/img/gallery/how-a-nest-thermostat-can-help-explain-your-energy-bill/l-intro-1796925632.jpg",
+      "published": "2026-12-20T14:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Change these Outlook settings to make it more like Gmail",
+      "summary": "There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.",
+      "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
+      "image": "https://www.engadget.com/img/gallery/change-these-outlook-settings-to-make-it-more-like-gmail/l-intro-1796754014.jpg",
+      "published": "2026-12-20T14:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Stage Tour review – Guitar Hero revival hits a bum note",
+      "summary": "PlayStation 5, Xbox, PC, Switch 2; RedOctane I wanted to like this pop-rock rhythm game – but as I picked out a Duran Duran keyboard melody on the neck of my plastic guitar, I felt only disappointment Whatever possessed young millennials…",
+      "link": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+      "image": "https://i.guim.co.uk/img/media/bf64599acb8afb8b91adf87a20b31dae1392a6ea/1607_266_1449_1159/master/1449.jpg?width=140&quality=85&auto=format&fit=max&s=d9fb140cfd4f8a51a66ea26e6e0c6507",
+      "published": "2026-12-20T14:00:08Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+      "published": "2026-12-20T14:00:07Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -8,6 +62,15 @@
       "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
       "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-20T14:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "5 helpful MacBook Pro features you've probably never heard of",
+      "summary": "How old were you when you found out that highlighting a file in Finder and hitting spacebar lets you see it without actually opening it?",
+      "link": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
+      "image": "https://www.engadget.com/img/gallery/5-helpful-macbook-pro-features-youve-probably-never-heard-of/l-intro-1796749820.jpg",
       "published": "2026-12-20T14:00:00Z"
     },
     {
@@ -81,69 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "published": "2026-12-20T12:05:36Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "How long can organisations keep your data, and should you be concerned?",
-      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many…",
-      "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-      "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=140&quality=85&auto=format&fit=max&s=efcf2061a3fb13d317704d1131c9f6aa",
-      "published": "2026-12-20T12:00:05Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
-      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
-      "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
-      "published": "2026-12-20T12:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-20T11:59:15Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
-      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
-      "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
-      "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
-      "published": "2026-12-20T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
-      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
-      "link": "https://www.wired.com/story/best-coffee-subscription/",
-      "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
-      "published": "2026-12-20T11:06:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
-      "published": "2026-12-20T10:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she…",
-      "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-      "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
-      "published": "2026-12-20T07:00:03Z"
     }
   ]
 }
