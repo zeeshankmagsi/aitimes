@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-20T17:00:44Z",
+  "edition": "2026-12-20T18:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Change these settings on your Blink security cameras right away",
+      "summary": "Ensure your footage is secure, and stop your camera from draining its battery.",
+      "link": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
+      "image": "https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg",
+      "published": "2026-12-20T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to turn off the MacBook Pro glowing LED logo",
+      "summary": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
+      "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
+      "image": "https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg",
+      "published": "2026-12-20T17:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "11 Gmail alternatives with better privacy protections",
+      "summary": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.",
+      "link": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
+      "image": "https://www.engadget.com/img/gallery/11-gmail-alternatives-with-better-privacy-protections/l-intro-1797262168.jpg",
+      "published": "2026-12-20T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "4 warning signs a Play Store app could threaten your security",
+      "summary": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
+      "link": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
+      "image": "https://www.engadget.com/img/gallery/4-warning-signs-a-play-store-app-could-threaten-your-security/l-intro-1796924852.jpg",
+      "published": "2026-12-20T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 recent Gmail features every Android user should know",
+      "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.",
+      "link": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
+      "image": "https://www.engadget.com/img/gallery/5-recent-gmail-features-every-android-user-should-know/l-intro-1797004523.jpg",
+      "published": "2026-12-20T17:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg",
       "published": "2026-12-20T14:41:34Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How a Nest thermostat can help explain your energy bill",
-      "summary": "Utility spending is hard to pin down. Find out where the money goes and which small tweaks could keep household budgets in check.",
-      "link": "https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/",
-      "image": "https://www.engadget.com/img/gallery/how-a-nest-thermostat-can-help-explain-your-energy-bill/l-intro-1796925632.jpg",
-      "published": "2026-12-20T14:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Change these Outlook settings to make it more like Gmail",
-      "summary": "There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.",
-      "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
-      "image": "https://www.engadget.com/img/gallery/change-these-outlook-settings-to-make-it-more-like-gmail/l-intro-1796754014.jpg",
-      "published": "2026-12-20T14:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Stage Tour review – Guitar Hero revival hits a bum note",
-      "summary": "PlayStation 5, Xbox, PC, Switch 2; RedOctane I wanted to like this pop-rock rhythm game – but as I picked out a Duran Duran keyboard melody on the neck of my plastic guitar, I felt only disappointment Whatever possessed young millennials…",
-      "link": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
-      "image": "https://i.guim.co.uk/img/media/bf64599acb8afb8b91adf87a20b31dae1392a6ea/1607_266_1449_1159/master/1449.jpg?width=140&quality=85&auto=format&fit=max&s=d9fb140cfd4f8a51a66ea26e6e0c6507",
-      "published": "2026-12-20T14:00:08Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-      "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
-      "published": "2026-12-20T14:00:07Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
-      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-20T14:00:00Z"
     }
   ]
 }
