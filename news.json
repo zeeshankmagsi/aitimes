@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-20T20:00:47Z",
+  "edition": "2026-12-20T21:32:16Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+      "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+      "published": "2026-12-20T21:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
+      "published": "2026-12-20T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 signs you need to replace your home security camera",
+      "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
+      "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "image": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg",
+      "published": "2026-12-20T20:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
       "image": "https://www.engadget.com/img/gallery/4-warning-signs-a-play-store-app-could-threaten-your-security/l-intro-1796924852.jpg",
       "published": "2026-12-20T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 recent Gmail features every Android user should know",
-      "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.",
-      "link": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
-      "image": "https://www.engadget.com/img/gallery/5-recent-gmail-features-every-android-user-should-know/l-intro-1797004523.jpg",
-      "published": "2026-12-20T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "20 unexpected gadgets you're allowed to take through TSA",
-      "summary": "If you're hoping to fly with your favorite gadgets in your carry-on bag anytime soon, make sure the TSA isn't going to stop you.",
-      "link": "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/",
-      "image": "https://www.engadget.com/img/gallery/20-unexpected-gadgets-youre-allowed-to-take-through-tsa/l-intro-1797015944.jpg",
-      "published": "2026-12-20T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Does your phone keep a history of who you've shared your location with?",
-      "summary": "Your phone doesn't keep a record of past location shares, but old message threads and map history tools still store data. Here's how to manage both.",
-      "link": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
-      "image": "https://www.engadget.com/img/gallery/does-your-phone-keep-a-history-of-who-youve-shared-your-location-with/l-intro-1796816748.jpg",
-      "published": "2026-12-20T16:30:00Z"
     }
   ]
 }
