@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-20T12:00:44Z",
+  "edition": "2026-12-20T13:00:47Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+      "published": "2026-12-20T12:30:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "published": "2026-12-20T12:05:36Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
+      "published": "2026-12-20T12:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
       "image": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
       "published": "2026-12-19T23:30:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "published": "2026-12-19T23:05:29Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
-      "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
-      "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
-      "image": "https://www.engadget.com/img/gallery/the-keyboard-settings-you-should-be-using-on-your-apple-tv-4k-for-faster-typing/l-intro-1796919305.jpg",
-      "published": "2026-12-19T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-      "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
-      "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
-      "published": "2026-12-19T22:30:00Z"
     }
   ]
 }
