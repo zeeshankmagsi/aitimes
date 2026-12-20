@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-20T18:22:51Z",
+  "edition": "2026-12-20T19:00:59Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
+      "summary": "Clear up some space by checking a storage category you might've overlooked.",
+      "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
+      "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
+      "published": "2026-12-20T18:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 ways to reduce cord clutter in your car",
+      "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
+      "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
+      "image": "https://www.engadget.com/img/gallery/3-ways-to-reduce-cord-clutter-in-your-car/l-intro-1796419389.jpg",
+      "published": "2026-12-20T18:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
       "image": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-on-google-chrome-and-what-happens-when-you-do/l-intro-1797025017.jpg",
       "published": "2026-12-20T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "These Ring devices will stop getting security updates after 2027",
-      "summary": "Ring cameras and accessories don't last forever. Find out when yours will lose support, as it might be sooner than you'd expect.",
-      "link": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
-      "image": "https://www.engadget.com/img/gallery/these-ring-devices-will-stop-getting-security-updates-after-2027/l-intro-1797351795.jpg",
-      "published": "2026-12-20T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What the little satellite icon means on your iPhone",
-      "summary": "Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.",
-      "link": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
-      "image": "https://www.engadget.com/img/gallery/what-the-little-satellite-icon-means-on-your-iphone/l-intro-1796924348.jpg",
-      "published": "2026-12-20T15:15:00Z"
     }
   ]
 }
