@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-20T01:00:48Z",
+  "edition": "2026-12-20T02:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What do the different lines mean on Google Maps?",
+      "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+      "image": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
+      "published": "2026-12-20T01:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What does it mean when your Roku player has a red light?",
+      "summary": "Figure out how to get your streamer running like new.",
+      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+      "image": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg",
+      "published": "2026-12-20T01:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
       "image": "https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg",
       "published": "2026-12-19T21:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
-      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
-      "image": "https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg",
-      "published": "2026-12-19T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "You can mass-delete all of your iCloud emails in only a few clicks",
-      "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
-      "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
-      "image": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg",
-      "published": "2026-12-19T20:30:00Z"
     }
   ]
 }
