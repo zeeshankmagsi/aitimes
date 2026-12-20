@@ -1,14 +1,41 @@
 {
-  "edition": "2026-12-20T13:20:04Z",
+  "edition": "2026-12-20T14:00:50Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers…",
+      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-20T14:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
-      "title": "What is the meaning of a blue dot next to an Android text message?",
-      "summary": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
-      "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
-      "published": "2026-12-20T13:15:00Z"
+      "title": "You can easily set your Apple TV to automatically update",
+      "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.",
+      "link": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+      "image": "https://www.engadget.com/img/gallery/you-can-easily-set-your-apple-tv-to-automatically-update/l-intro-1796321550.jpg",
+      "published": "2026-12-20T13:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "9 cool Googlebook tricks new owners should know",
+      "summary": "Here are the basics to get the most out of your new Googlebook.",
+      "link": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
+      "image": "https://www.engadget.com/img/gallery/9-cool-googlebook-tricks-new-owners-should-know/l-intro-1797018313.jpg",
+      "published": "2026-12-20T13:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+      "summary": "Sluggish builds or garbage-collected…",
+      "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "image": "https://image.theregister.com/?imageId=5317854&width=800",
+      "published": "2026-12-20T13:30:00Z"
     },
     {
       "source": "Engadget",
@@ -17,6 +44,15 @@
       "summary": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
       "link": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
       "image": "https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg",
+      "published": "2026-12-20T13:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is the meaning of a blue dot next to an Android text message?",
+      "summary": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
+      "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+      "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
       "published": "2026-12-20T13:15:00Z"
     },
     {
@@ -45,6 +81,15 @@
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "published": "2026-12-20T12:05:36Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "How long can organisations keep your data, and should you be concerned?",
+      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many…",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=140&quality=85&auto=format&fit=max&s=efcf2061a3fb13d317704d1131c9f6aa",
+      "published": "2026-12-20T12:00:05Z"
     },
     {
       "source": "WIRED",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
       "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
       "published": "2026-12-20T07:00:03Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks…",
-      "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-      "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
-      "published": "2026-12-20T02:27:23Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What do the different lines mean on Google Maps?",
-      "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
-      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
-      "image": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
-      "published": "2026-12-20T01:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What does it mean when your Roku player has a red light?",
-      "summary": "Figure out how to get your streamer running like new.",
-      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
-      "image": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg",
-      "published": "2026-12-20T01:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "published": "2026-12-20T00:40:33Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "These Chromebooks will stop getting updates in 2027",
-      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
-      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
-      "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
-      "published": "2026-12-20T00:30:00Z"
     }
   ]
 }
