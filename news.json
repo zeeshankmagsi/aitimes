@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-20T16:00:55Z",
+  "edition": "2026-12-20T17:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "20 unexpected gadgets you're allowed to take through TSA",
+      "summary": "If you're hoping to fly with your favorite gadgets in your carry-on bag anytime soon, make sure the TSA isn't going to stop you.",
+      "link": "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/",
+      "image": "https://www.engadget.com/img/gallery/20-unexpected-gadgets-youre-allowed-to-take-through-tsa/l-intro-1797015944.jpg",
+      "published": "2026-12-20T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Does your phone keep a history of who you've shared your location with?",
+      "summary": "Your phone doesn't keep a record of past location shares, but old message threads and map history tools still store data. Here's how to manage both.",
+      "link": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
+      "image": "https://www.engadget.com/img/gallery/does-your-phone-keep-a-history-of-who-youve-shared-your-location-with/l-intro-1796816748.jpg",
+      "published": "2026-12-20T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
+      "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto. A fix is on its way.",
+      "link": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+      "image": "https://www.engadget.com/img/gallery/a-samsung-one-ui-9-issue-that-broke-android-auto-has-been-fixed/l-intro-1796982162.jpg",
+      "published": "2026-12-20T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How portable power stations have changed from 2016 vs. 2026",
+      "summary": "Backup power once meant huge, heavy, fuel-guzzling generators but that changed when multiple brands introduced new generations of portable power stations.",
+      "link": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/how-portable-power-stations-have-changed-from-2016-vs-2026/l-intro-1796749502.jpg",
+      "published": "2026-12-20T16:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-20T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "5 helpful MacBook Pro features you've probably never heard of",
-      "summary": "How old were you when you found out that highlighting a file in Finder and hitting spacebar lets you see it without actually opening it?",
-      "link": "https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/",
-      "image": "https://www.engadget.com/img/gallery/5-helpful-macbook-pro-features-youve-probably-never-heard-of/l-intro-1796749820.jpg",
-      "published": "2026-12-20T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can easily set your Apple TV to automatically update",
-      "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.",
-      "link": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
-      "image": "https://www.engadget.com/img/gallery/you-can-easily-set-your-apple-tv-to-automatically-update/l-intro-1796321550.jpg",
-      "published": "2026-12-20T13:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "9 cool Googlebook tricks new owners should know",
-      "summary": "Here are the basics to get the most out of your new Googlebook.",
-      "link": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
-      "image": "https://www.engadget.com/img/gallery/9-cool-googlebook-tricks-new-owners-should-know/l-intro-1797018313.jpg",
-      "published": "2026-12-20T13:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
-      "summary": "Sluggish builds or garbage-collected…",
-      "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
-      "image": "https://image.theregister.com/?imageId=5317854&width=800",
-      "published": "2026-12-20T13:30:00Z"
     }
   ]
 }
