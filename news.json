@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-20T15:00:46Z",
+  "edition": "2026-12-20T16:00:55Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Which discs does the Xbox Series X support? Here's what you need to know",
+      "summary": "Microsoft did a good job making the disc version of the Series X backward compatible, but not every single game ever made for an Xbox console will work.",
+      "link": "https://www.engadget.com/2345417/which-discs-xbox-series-x-support/",
+      "image": "https://www.engadget.com/img/gallery/which-discs-does-the-xbox-series-x-support-heres-what-you-need-to-know/l-intro-1797024016.jpg",
+      "published": "2026-12-20T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to clear your browser cache on Google Chrome and what happens when you do?",
+      "summary": "Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.",
+      "link": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-on-google-chrome-and-what-happens-when-you-do/l-intro-1797025017.jpg",
+      "published": "2026-12-20T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These Ring devices will stop getting security updates after 2027",
+      "summary": "Ring cameras and accessories don't last forever. Find out when yours will lose support, as it might be sooner than you'd expect.",
+      "link": "https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/",
+      "image": "https://www.engadget.com/img/gallery/these-ring-devices-will-stop-getting-security-updates-after-2027/l-intro-1797351795.jpg",
+      "published": "2026-12-20T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What the little satellite icon means on your iPhone",
+      "summary": "Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.",
+      "link": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
+      "image": "https://www.engadget.com/img/gallery/what-the-little-satellite-icon-means-on-your-iphone/l-intro-1796924348.jpg",
+      "published": "2026-12-20T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's what the Parallel Port on older PCs was used for",
+      "summary": "They were used for more than just printers.",
+      "link": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/",
+      "image": "https://www.engadget.com/img/gallery/heres-what-the-parallel-port-on-older-pcs-was-used-for/l-intro-1797012523.jpg",
+      "published": "2026-12-20T15:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
       "image": "https://image.theregister.com/?imageId=5317854&width=800",
       "published": "2026-12-20T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why are long-lasting electronics rarely sold these days?",
-      "summary": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
-      "link": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
-      "image": "https://www.engadget.com/img/gallery/why-are-long-lasting-electronics-rarely-sold-these-days/l-intro-1796847024.jpg",
-      "published": "2026-12-20T13:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is the meaning of a blue dot next to an Android text message?",
-      "summary": "Spotted a blue dot next to a contact in Google Messages? Here's what that icon means for your Android texts, read receipts and encryption.",
-      "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
-      "published": "2026-12-20T13:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The US is supercharging car dependency",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt…",
-      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-20T13:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-      "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
-      "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
-      "published": "2026-12-20T12:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
-      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
-      "published": "2026-12-20T12:05:36Z"
     }
   ]
 }
