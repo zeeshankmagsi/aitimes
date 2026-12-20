@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-19T23:01:05Z",
+  "edition": "2026-12-20T00:01:02Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+      "image": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
+      "published": "2026-12-19T23:30:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "published": "2026-12-19T23:05:29Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+      "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+      "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+      "image": "https://www.engadget.com/img/gallery/the-keyboard-settings-you-should-be-using-on-your-apple-tv-4k-for-faster-typing/l-intro-1796919305.jpg",
+      "published": "2026-12-19T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
       "image": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg",
       "published": "2026-12-19T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why you should never buy a video doorbell without two-factor authentication",
-      "summary": "It's a must for protecting your sensitive footage.",
-      "link": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-buy-a-video-doorbell-without-two-factor-authentication/l-intro-1796839625.jpg",
-      "published": "2026-12-19T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "These Android apps can stop video playback when you accidentally fall asleep",
-      "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
-      "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
-      "image": "https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg",
-      "published": "2026-12-19T18:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
-      "summary": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
-      "link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
-      "image": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
-      "published": "2026-12-19T18:30:00Z"
     }
   ]
 }
