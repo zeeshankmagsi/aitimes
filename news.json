@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-20T22:00:45Z",
+  "edition": "2026-12-20T22:24:16Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word…",
+      "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
+      "published": "2026-12-20T22:03:31Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
+      "published": "2026-12-20T22:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
       "image": "https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg",
       "published": "2026-12-20T17:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "11 Gmail alternatives with better privacy protections",
-      "summary": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.",
-      "link": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-      "image": "https://www.engadget.com/img/gallery/11-gmail-alternatives-with-better-privacy-protections/l-intro-1797262168.jpg",
-      "published": "2026-12-20T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "4 warning signs a Play Store app could threaten your security",
-      "summary": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
-      "link": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
-      "image": "https://www.engadget.com/img/gallery/4-warning-signs-a-play-store-app-could-threaten-your-security/l-intro-1796924852.jpg",
-      "published": "2026-12-20T17:15:00Z"
     }
   ]
 }
