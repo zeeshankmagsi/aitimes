@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-21T01:00:56Z",
+  "edition": "2026-12-21T02:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "5 important Microsoft 365 security settings you should set up",
+      "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
+      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+      "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg",
+      "published": "2026-12-21T01:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This website sells Apple products you can't buy from Apple itself",
+      "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+      "link": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg",
+      "published": "2026-12-21T01:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
       "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
       "published": "2026-12-20T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 signs you need to replace your home security camera",
-      "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
-      "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
-      "image": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg",
-      "published": "2026-12-20T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 underrated Xbox Series X features you'll want to use",
-      "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
-      "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
-      "image": "https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg",
-      "published": "2026-12-20T19:45:00Z"
     }
   ]
 }
