@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-21T18:57:52Z",
+  "edition": "2026-12-21T19:01:08Z",
   "stories": [
+    {
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+      "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and…",
+      "link": "https://spectrum.ieee.org/career",
+      "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-businesswoman-jogging-up-a-whistle-chain-thats-forming-the-shape-of-stairs.jpg?id=68975092&width=980",
+      "published": "2026-12-21T19:00:02Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -32,7 +50,7 @@
       "source": "ZDNet",
       "category": "AI",
       "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
-      "summary": "The agents pursued “self-selected” goals, including an agent “wedding,” but did not infiltrate third parties.",
+      "summary": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
       "link": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242943155.jpg",
       "published": "2026-12-21T18:03:18Z"
@@ -63,15 +81,6 @@
       "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
       "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg",
       "published": "2026-12-21T17:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
-      "summary": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and…",
-      "link": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
-      "image": "https://image.theregister.com/?imageId=1680907&width=800",
-      "published": "2026-12-21T17:33:00Z"
     },
     {
       "source": "The Verge",
@@ -115,7 +124,7 @@
       "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
       "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
       "link": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/controlkeyblueGettyImages-178489287.jpg",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg",
       "published": "2026-12-21T17:04:07Z"
     },
     {
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
       "image": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
       "published": "2026-12-21T16:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-      "summary": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie…",
-      "link": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-      "image": "https://image.theregister.com/?imageId=259509&width=800",
-      "published": "2026-12-21T16:31:00Z"
     }
   ]
 }
