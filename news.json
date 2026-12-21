@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-21T18:00:52Z",
+  "edition": "2026-12-21T18:57:52Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How much does a refurbished PlayStation 5 typically cost?",
+      "summary": "Is a refurbished PS5 worth buying? What are your other options?",
+      "link": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
+      "image": "https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg",
+      "published": "2026-12-21T18:15:00Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "Tech",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "image": "",
+      "published": "2026-12-21T18:12:39Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+      "published": "2026-12-21T18:11:26Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+      "summary": "The agents pursued “self-selected” goals, including an agent “wedding,” but did not infiltrate third parties.",
+      "link": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242943155.jpg",
+      "published": "2026-12-21T18:03:18Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
       "image": "https://image.theregister.com/?imageId=259509&width=800",
       "published": "2026-12-21T16:31:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "We Folded the iPhone Duo Over a Million Times, and It Still Works",
-      "summary": "CNET Lab Exclusive: Our data shows that the iPhone Duo’s screen and hinge can last over “32 years” of simulated opens and closes.",
-      "link": "https://www.cnet.com/tech/mobile/iphone-duo-million-folds-test/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/2422.jpeg",
-      "published": "2026-12-21T16:30:12Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Security",
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
-      "published": "2026-12-21T16:23:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is CPU clock speed, and how much does it matter for real-world performance?",
-      "summary": "Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.",
-      "link": "https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/",
-      "image": "https://www.engadget.com/img/gallery/what-is-cpu-clock-speed-and-how-much-does-it-matter-for-real-world-performance/l-intro-1797277754.jpg",
-      "published": "2026-12-21T16:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
-      "published": "2026-12-21T16:00:33Z"
     }
   ]
 }
