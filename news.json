@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-21T10:00:49Z",
+  "edition": "2026-12-21T11:00:51Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+      "published": "2026-12-21T10:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Santa has a database... But how does it work?",
+      "summary": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1…",
+      "link": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
+      "image": "https://image.theregister.com/?imageId=252804&width=800",
+      "published": "2026-12-21T10:34:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "How to Get the Best AT&T Trade-In Deal",
+      "summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
+      "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+      "image": "https://media.wired.com/photos/6b25c37536950ba23cf032d2/master/pass/Review--Google-Pixel-11-Pro-and-Pixel-11-Pro-XL.jpg",
+      "published": "2026-12-21T10:30:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "published": "2026-12-21T10:22:56Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The six worst technologies of 2026",
+      "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of…",
+      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+      "published": "2026-12-21T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
       "image": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
       "published": "2026-12-21T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Which automakers are planning to use CarPlay Ultra?",
-      "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
-      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
-      "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg",
-      "published": "2026-12-20T23:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why Windows updates take so long (and how to make the next one faster)",
-      "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
-      "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
-      "image": "https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg",
-      "published": "2026-12-20T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
-      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-      "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
-      "published": "2026-12-20T22:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-      "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word…",
-      "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-      "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
-      "published": "2026-12-20T22:03:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
-      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-      "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
-      "published": "2026-12-20T22:00:00Z"
     }
   ]
 }
