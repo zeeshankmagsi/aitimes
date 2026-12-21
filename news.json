@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-20T23:00:46Z",
+  "edition": "2026-12-21T00:01:06Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Which automakers are planning to use CarPlay Ultra?",
+      "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+      "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg",
+      "published": "2026-12-20T23:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why Windows updates take so long (and how to make the next one faster)",
+      "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
+      "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
+      "image": "https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg",
+      "published": "2026-12-20T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Security",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
       "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
       "published": "2026-12-20T18:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 ways to reduce cord clutter in your car",
-      "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
-      "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
-      "image": "https://www.engadget.com/img/gallery/3-ways-to-reduce-cord-clutter-in-your-car/l-intro-1796419389.jpg",
-      "published": "2026-12-20T18:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What are those white squares on top of traffic lights actually for?",
-      "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
-      "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
-      "image": "https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg",
-      "published": "2026-12-20T18:15:00Z"
     }
   ]
 }
