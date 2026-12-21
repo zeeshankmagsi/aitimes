@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-21T02:00:45Z",
+  "edition": "2026-12-21T02:05:33Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T02:03:04Z"
+    },
     {
       "source": "Engadget",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
       "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
       "published": "2026-12-20T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-      "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
-      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
-      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
-      "published": "2026-12-20T20:30:00Z"
     }
   ]
 }
