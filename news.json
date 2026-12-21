@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-21T19:01:08Z",
+  "edition": "2026-12-21T20:00:47Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
+      "summary": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year – versus 67% of SMBs without agents.",
+      "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/buildingsgrowthGettyImages-2272042684.jpg",
+      "published": "2026-12-21T19:47:31Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
+      "summary": "These are likely its last model releases of the year.",
+      "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg",
+      "published": "2026-12-21T19:42:34Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on…",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "image": "",
+      "published": "2026-12-21T19:26:41Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+      "summary": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+      "image": "https://image.theregister.com/?imageId=249462&width=800",
+      "published": "2026-12-21T19:22:25Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "AT&T will pay out millions of dollars following two massive data breaches",
+      "summary": "This is to settle allegations that the company failed to protect customer data.",
+      "link": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+      "image": "https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg",
+      "published": "2026-12-21T19:22:04Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
+      "published": "2026-12-21T19:11:18Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
+      "published": "2026-12-21T19:08:04Z"
+    },
     {
       "source": "IEEE Spectrum",
       "category": "AI",
@@ -17,6 +80,15 @@
       "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T19:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why this Nintendo handheld console was rarely seen in the US",
+      "summary": "Between the Gameboy and the Gameboy Color, there was another variant.",
+      "link": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
+      "image": "https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg",
       "published": "2026-12-21T19:00:00Z"
     },
     {
@@ -72,78 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2310191952.jpg",
       "published": "2026-12-21T17:46:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 ways your AirPods changed with iOS 27",
-      "summary": "What new features does iOS 27 bring to your AirPods?",
-      "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
-      "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg",
-      "published": "2026-12-21T17:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to…",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T17:22:16Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "summary": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
-      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-      "image": "https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg",
-      "published": "2026-12-21T17:17:57Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Smart TV updates aren't always for your benefit — Here's why",
-      "summary": "Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.",
-      "link": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
-      "image": "https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg",
-      "published": "2026-12-21T17:15:00Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "image": "",
-      "published": "2026-12-21T17:08:49Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
-      "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
-      "link": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg",
-      "published": "2026-12-21T17:04:07Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
-      "published": "2026-12-21T16:54:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What features should you look for when buying a vehicle phone mount?",
-      "summary": "If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.",
-      "link": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
-      "image": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
-      "published": "2026-12-21T16:45:00Z"
     }
   ]
 }
