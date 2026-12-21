@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-21T00:01:06Z",
+  "edition": "2026-12-21T01:00:56Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How you can give your old Apple Watch a new purpose around your home",
+      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+      "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg",
+      "published": "2026-12-21T00:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+      "published": "2026-12-21T00:19:42Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "8 popular '90s gadgets you can still experience today",
+      "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+      "image": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg",
+      "published": "2026-12-21T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to back up your Android phone files to a USB flash drive",
+      "summary": "Here's where to find your photos, videos and downloads.",
+      "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
+      "image": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+      "published": "2026-12-21T00:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
       "image": "https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg",
       "published": "2026-12-20T19:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "3 cool AI features you can try on your Apple Watch",
-      "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-      "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-      "image": "https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg",
-      "published": "2026-12-20T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Before you replace your Wi-Fi router, do this first",
-      "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
-      "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
-      "image": "https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg",
-      "published": "2026-12-20T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to hide your notification previews on Mac",
-      "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
-      "link": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
-      "image": "https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg",
-      "published": "2026-12-20T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "summary": "Clear up some space by checking a storage category you might've overlooked.",
-      "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-      "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
-      "published": "2026-12-20T18:45:00Z"
     }
   ]
 }
