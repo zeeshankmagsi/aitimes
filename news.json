@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-21T12:01:10Z",
+  "edition": "2026-12-21T13:00:50Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Why would I deceive you? How the techlash took over screens in 2026",
+      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters…",
+      "link": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
+      "published": "2026-12-21T12:46:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "published": "2026-12-21T12:40:14Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began…",
+      "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "image": "https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=58b13ba7185296424abe89c24aad685d",
+      "published": "2026-12-21T12:35:50Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+      "summary": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.",
+      "link": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+      "image": "https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/l-intro-1797856373.jpg",
+      "published": "2026-12-21T12:34:08Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+      "summary": "Rail operator warns customer and booking details may have been exposed in third-party software…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+      "image": "https://image.theregister.com/?imageId=5317911&width=800",
+      "published": "2026-12-21T12:32:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Xbox and Skydance team up to make a Halo movie and Warcraft TV series",
+      "summary": "Xbox is making a Halo movie and Warcraft TV show with the help of Skydance, which is behind the Minecraft and Call of Duty films.",
+      "link": "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
+      "image": "https://www.engadget.com/img/gallery/xbox-confirms-a-halo-movie-is-finally-happening-along-with-a-warcraft-tv-show/l-intro-1797855991.jpg",
+      "published": "2026-12-21T12:31:22Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+      "published": "2026-12-21T12:00:51Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -8,6 +71,15 @@
       "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
       "published": "2026-12-21T12:00:00Z"
     },
     {
@@ -29,6 +101,15 @@
       "published": "2026-12-21T11:45:00Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "It's not the end of the world as we know it, and we don't feel fine",
+      "summary": "The Kettle crew looks back at all the apocalypses that didn't happen in…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
+      "image": "https://image.theregister.com/?imageId=234715&width=800",
+      "published": "2026-12-21T11:31:00Z"
+    },
+    {
       "source": "WIRED",
       "category": "Science",
       "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
@@ -36,15 +117,6 @@
       "link": "https://www.wired.com/story/winter-solstice/",
       "image": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
       "published": "2026-12-21T11:30:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T11:21:05Z"
     },
     {
       "source": "WIRED",
@@ -72,78 +144,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
       "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
       "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-      "image": "https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg",
-      "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
-      "image": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg",
-      "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-      "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
-      "link": "https://www.wired.com/review/klipsch-flexus-core-300/",
-      "image": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg",
-      "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
-      "published": "2026-12-21T10:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "How to Get the Best AT&T Trade-In Deal",
-      "summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
-      "link": "https://www.wired.com/story/best-att-trade-in-deals/",
-      "image": "https://media.wired.com/photos/6b25c37536950ba23cf032d2/master/pass/Review--Google-Pixel-11-Pro-and-Pixel-11-Pro-XL.jpg",
-      "published": "2026-12-21T10:30:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T10:22:56Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The six worst technologies of 2026",
-      "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of…",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
-      "published": "2026-12-21T10:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-      "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this…",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-      "image": "https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=38c6a79876a348fa7b910dbddb204147",
-      "published": "2026-12-21T07:00:30Z"
     }
   ]
 }
