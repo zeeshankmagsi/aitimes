@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-21T20:00:47Z",
+  "edition": "2026-12-21T21:00:51Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The…",
+      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T20:50:41Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "published": "2026-12-21T20:46:23Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "published": "2026-12-21T20:29:59Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "A Grand Theft Auto 6 Expansion? Here’s What We Know",
+      "summary": "There are unused areas within the game that could be home for some fun new story missions.",
+      "link": "https://www.cnet.com/tech/gaming/gta-6-story-expansion/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Jason_and_Lucia_08.jpg",
+      "published": "2026-12-21T20:25:29Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
+      "published": "2026-12-21T20:15:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+      "summary": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+      "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg",
+      "published": "2026-12-21T20:01:35Z"
+    },
     {
       "source": "ZDNet",
       "category": "AI",
@@ -13,8 +67,8 @@
     {
       "source": "ZDNet",
       "category": "AI",
-      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
-      "summary": "These are likely its last model releases of the year.",
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+      "summary": "The company said its six-week training pause did not apply to these releases.",
       "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg",
       "published": "2026-12-21T19:42:34Z"
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
       "image": "https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg",
       "published": "2026-12-21T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How much does a refurbished PlayStation 5 typically cost?",
-      "summary": "Is a refurbished PS5 worth buying? What are your other options?",
-      "link": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
-      "image": "https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg",
-      "published": "2026-12-21T18:15:00Z"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "Tech",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "image": "",
-      "published": "2026-12-21T18:12:39Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
-      "published": "2026-12-21T18:11:26Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
-      "summary": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
-      "link": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242943155.jpg",
-      "published": "2026-12-21T18:03:18Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now,…",
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T17:57:29Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Timothée Chalamet Uses SNL to Call for AI Guardrails",
-      "summary": "The Dune star stopped short of calling for a Butlerian Jihad.",
-      "link": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2310191952.jpg",
-      "published": "2026-12-21T17:46:05Z"
     }
   ]
 }
