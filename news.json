@@ -1,6 +1,105 @@
 {
-  "edition": "2026-12-21T11:00:51Z",
+  "edition": "2026-12-21T12:01:10Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the…",
+      "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T11:53:59Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
+      "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in-person matches.",
+      "link": "https://www.wired.com/story/best-smart-chess-boards/",
+      "image": "https://media.wired.com/photos/6a29e83ec33929cf4244d286/master/pass/The-Best-Smart-Chess-Boards.jpg",
+      "published": "2026-12-21T11:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "link": "https://www.wired.com/story/winter-solstice/",
+      "image": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
+      "published": "2026-12-21T11:30:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "published": "2026-12-21T11:21:05Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+      "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+      "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "image": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+      "image": "https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "link": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+      "image": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
+      "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
+      "link": "https://www.wired.com/review/klipsch-flexus-core-300/",
+      "image": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg",
+      "published": "2026-12-21T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -9,15 +108,6 @@
       "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
       "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
       "published": "2026-12-21T10:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Santa has a database... But how does it work?",
-      "summary": "El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1…",
-      "link": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
-      "image": "https://image.theregister.com/?imageId=252804&width=800",
-      "published": "2026-12-21T10:34:00Z"
     },
     {
       "source": "WIRED",
@@ -47,24 +137,6 @@
       "published": "2026-12-21T10:00:00Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Hey, AI labs. We have something you need and this time you can't steal it",
-      "summary": "Make us an offer. It's payback…",
-      "link": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
-      "image": "https://image.theregister.com/?imageId=5317631&width=800",
-      "published": "2026-12-21T09:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
-      "summary": "Another reader played God with…",
-      "link": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
-      "image": "https://image.theregister.com/?imageId=228005&width=800",
-      "published": "2026-12-21T08:35:00Z"
-    },
-    {
       "source": "The Guardian",
       "category": "Tech",
       "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
@@ -72,78 +144,6 @@
       "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
       "image": "https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=38c6a79876a348fa7b910dbddb204147",
       "published": "2026-12-21T07:00:30Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-      "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the…",
-      "link": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-      "image": "https://i.guim.co.uk/img/media/561681f84fe886223335296c8c60005dbd616d55/1068_680_6349_5080/master/6349.jpg?width=140&quality=85&auto=format&fit=max&s=3ffe27f605d06daa2c2f832ee53765cb",
-      "published": "2026-12-21T07:00:27Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T02:03:04Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "5 important Microsoft 365 security settings you should set up",
-      "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
-      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-      "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg",
-      "published": "2026-12-21T01:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This website sells Apple products you can't buy from Apple itself",
-      "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
-      "link": "https://www.engadget.com/2345214/apple-unsold-products/",
-      "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg",
-      "published": "2026-12-21T01:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How you can give your old Apple Watch a new purpose around your home",
-      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
-      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-      "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg",
-      "published": "2026-12-21T00:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
-      "published": "2026-12-21T00:19:42Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "8 popular '90s gadgets you can still experience today",
-      "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
-      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-      "image": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg",
-      "published": "2026-12-21T00:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to back up your Android phone files to a USB flash drive",
-      "summary": "Here's where to find your photos, videos and downloads.",
-      "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
-      "image": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
-      "published": "2026-12-21T00:00:00Z"
     }
   ]
 }
