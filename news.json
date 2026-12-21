@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-21T09:00:48Z",
+  "edition": "2026-12-21T10:00:49Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Hey, AI labs. We have something you need and this time you can't steal it",
+      "summary": "Make us an offer. It's payback…",
+      "link": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
+      "image": "https://image.theregister.com/?imageId=5317631&width=800",
+      "published": "2026-12-21T09:30:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -9,6 +18,15 @@
       "link": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
       "image": "https://image.theregister.com/?imageId=228005&width=800",
       "published": "2026-12-21T08:35:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
+      "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this…",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
+      "image": "https://i.guim.co.uk/img/media/eb3c64a4ac071adac5e0dfd7ad61cc889a563d8f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=38c6a79876a348fa7b910dbddb204147",
+      "published": "2026-12-21T07:00:30Z"
     },
     {
       "source": "The Guardian",
@@ -125,24 +143,6 @@
       "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
       "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
       "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
-      "published": "2026-12-20T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 21, #1023",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1023 on Monday, Dec. 21.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-21-puzzle-1023/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-20T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 21, #1289",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,289 on Monday, Dec. 21, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-21-puzzle-1289/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-20T22:00:00Z"
     }
   ]
