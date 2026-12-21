@@ -1,14 +1,41 @@
 {
-  "edition": "2026-12-21T13:00:50Z",
+  "edition": "2026-12-21T14:00:46Z",
   "stories": [
     {
-      "source": "The Guardian",
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how much an iPod cost in 2001 vs 2026",
+      "summary": "The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.",
+      "link": "https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg",
+      "published": "2026-12-21T13:45:00Z"
+    },
+    {
+      "source": "ZDNet",
       "category": "AI",
-      "title": "Why would I deceive you? How the techlash took over screens in 2026",
-      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters…",
-      "link": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
-      "published": "2026-12-21T12:46:00Z"
+      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
+      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+      "link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg",
+      "published": "2026-12-21T13:35:56Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "ESA BepiColombo suffers sunshield attachment issues",
+      "summary": "There's nothing worse than that guest who won't take the…",
+      "link": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
+      "image": "https://image.theregister.com/?imageId=1681073&width=800",
+      "published": "2026-12-21T13:35:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 common problems with the Xbox Series X and how to fix them",
+      "summary": "Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.",
+      "link": "https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix/",
+      "image": "https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg",
+      "published": "2026-12-21T13:15:00Z"
     },
     {
       "source": "BBC News",
@@ -17,7 +44,34 @@
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T12:40:14Z"
+      "published": "2026-12-21T13:12:53Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of…",
+      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+      "published": "2026-12-21T13:10:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "My kingdom for better Big Tech criticism in Hollywood",
+      "summary": "Let's learn from the failure of The Social Reckoning.",
+      "link": "https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/",
+      "image": "https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg",
+      "published": "2026-12-21T13:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Why would I deceive you? How the techlash took over screens in 2026",
+      "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters…",
+      "link": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
+      "published": "2026-12-21T12:46:00Z"
     },
     {
       "source": "The Guardian",
@@ -90,60 +144,6 @@
       "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-21T11:53:59Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-      "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in-person matches.",
-      "link": "https://www.wired.com/story/best-smart-chess-boards/",
-      "image": "https://media.wired.com/photos/6a29e83ec33929cf4244d286/master/pass/The-Best-Smart-Chess-Boards.jpg",
-      "published": "2026-12-21T11:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "It's not the end of the world as we know it, and we don't feel fine",
-      "summary": "The Kettle crew looks back at all the apocalypses that didn't happen in…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
-      "image": "https://image.theregister.com/?imageId=234715&width=800",
-      "published": "2026-12-21T11:31:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-      "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
-      "link": "https://www.wired.com/story/winter-solstice/",
-      "image": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
-      "published": "2026-12-21T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-      "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-      "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-      "image": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg",
-      "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-      "published": "2026-12-21T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-      "published": "2026-12-21T11:00:00Z"
     }
   ]
 }
