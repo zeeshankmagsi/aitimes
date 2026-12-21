@@ -1,6 +1,96 @@
 {
-  "edition": "2026-12-21T15:00:51Z",
+  "edition": "2026-12-21T16:00:46Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+      "summary": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.",
+      "link": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+      "image": "https://image.theregister.com/?imageId=5317398&width=800",
+      "published": "2026-12-21T16:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "published": "2026-12-21T15:54:41Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the…",
+      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T15:45:26Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
+      "summary": "Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.",
+      "link": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
+      "image": "https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg",
+      "published": "2026-12-21T15:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the…",
+      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T15:42:24Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+      "summary": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
+      "link": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+      "image": "https://image.theregister.com/?imageId=228060&width=800",
+      "published": "2026-12-21T15:39:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+      "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
+      "published": "2026-12-21T15:19:10Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 21",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Monday, Dec.…",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-21-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-21T15:07:03Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Tech",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a…",
+      "link": "https://spectrum.ieee.org/chinese-memory-industry",
+      "image": "https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&width=980",
+      "published": "2026-12-21T15:00:02Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick…",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T15:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -29,15 +119,6 @@
       "published": "2026-12-21T14:41:07Z"
     },
     {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T14:30:59Z"
-    },
-    {
       "source": "The Register",
       "category": "Security",
       "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
@@ -63,87 +144,6 @@
       "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
       "image": "https://spectrum.ieee.org/media-library/a-man-sitting-in-a-living-room-holds-a-toddler-on-his-lap-while-a-woman-sits-next-to-him.jpg?id=68908679&width=980",
       "published": "2026-12-21T14:00:01Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping…",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "source": "OpenAI",
-      "category": "AI",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "link": "https://openai.com/index/voyager",
-      "image": "",
-      "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
-      "summary": "Creative AI models have improved a lot this year, for better or worse. This is where industry experts say it’s headed next.",
-      "link": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ec8f2552-bac8-4a00-ae94-c3bb74e5d280.png",
-      "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's how much an iPod cost in 2001 vs 2026",
-      "summary": "The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.",
-      "link": "https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg",
-      "published": "2026-12-21T13:45:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
-      "summary": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
-      "link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg",
-      "published": "2026-12-21T13:35:56Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "ESA BepiColombo suffers sunshield attachment issues",
-      "summary": "There's nothing worse than that guest who won't take the…",
-      "link": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
-      "image": "https://image.theregister.com/?imageId=1681073&width=800",
-      "published": "2026-12-21T13:35:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 common problems with the Xbox Series X and how to fix them",
-      "summary": "Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.",
-      "link": "https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix/",
-      "image": "https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg",
-      "published": "2026-12-21T13:15:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of…",
-      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
-      "published": "2026-12-21T13:10:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "My kingdom for better Big Tech criticism in Hollywood",
-      "summary": "Let's learn from the failure of The Social Reckoning.",
-      "link": "https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/",
-      "image": "https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg",
-      "published": "2026-12-21T13:00:00Z"
     }
   ]
 }
