@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-21T08:00:48Z",
+  "edition": "2026-12-21T08:54:43Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
+      "summary": "Another reader played God with…",
+      "link": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
+      "image": "https://image.theregister.com/?imageId=228005&width=800",
+      "published": "2026-12-21T08:35:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -134,15 +143,6 @@
       "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,289 on Monday, Dec. 21, then all four answers.",
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-21-puzzle-1289/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-20T22:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 21, #2011",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2011 on Monday, Dec. 21, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-21-puzzle-2011/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-20T22:00:00Z"
     }
   ]
