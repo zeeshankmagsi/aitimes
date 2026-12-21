@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-21T22:00:45Z",
+  "edition": "2026-12-21T23:00:48Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "published": "2026-12-21T22:46:57Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept…",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T22:37:01Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "published": "2026-12-21T22:11:56Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-21T22:00:16Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,290 on Tuesday, Dec. 22, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-21T22:00:15Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 22, #1024",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1024 on Tuesday, Dec. 22.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-22-puzzle-1024/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-21T22:00:14Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+      "published": "2026-12-21T21:56:24Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -81,69 +144,6 @@
       "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-21T20:50:41Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-      "published": "2026-12-21T20:46:23Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-      "published": "2026-12-21T20:29:59Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "A Grand Theft Auto 6 Expansion? Here’s What We Know",
-      "summary": "There are unused areas within the game that could be home for some fun new story missions.",
-      "link": "https://www.cnet.com/tech/gaming/gta-6-story-expansion/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Jason_and_Lucia_08.jpg",
-      "published": "2026-12-21T20:25:29Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-      "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
-      "published": "2026-12-21T20:15:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
-      "summary": "Samsung appears to be planning to give Galaxy phones a new wake word.",
-      "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg",
-      "published": "2026-12-21T20:01:35Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Winter Solstice Marks the Shortest Day of the Year, but Don’t Expect the Sun to Start Rising Earlier",
-      "summary": "It’s the shortest day of the year for the Northern Hemisphere. Learn what that means exactly.",
-      "link": "https://www.cnet.com/science/longest-night-guide-to-the-winter-solstice/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gary-Hershorn-solstice-nyc-GettyImages-2311023321.jpg",
-      "published": "2026-12-21T19:55:07Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
-      "summary": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year – versus 67% of SMBs without agents.",
-      "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/buildingsgrowthGettyImages-2272042684.jpg",
-      "published": "2026-12-21T19:47:31Z"
     }
   ]
 }
