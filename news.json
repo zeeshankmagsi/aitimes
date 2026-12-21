@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-21T17:01:03Z",
+  "edition": "2026-12-21T18:00:52Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now,…",
+      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T17:57:29Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Timothée Chalamet Uses SNL to Call for AI Guardrails",
+      "summary": "The Dune star stopped short of calling for a Butlerian Jihad.",
+      "link": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2310191952.jpg",
+      "published": "2026-12-21T17:46:05Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 ways your AirPods changed with iOS 27",
+      "summary": "What new features does iOS 27 bring to your AirPods?",
+      "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
+      "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg",
+      "published": "2026-12-21T17:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+      "summary": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+      "image": "https://image.theregister.com/?imageId=1680907&width=800",
+      "published": "2026-12-21T17:33:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to…",
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T17:22:16Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+      "summary": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
+      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+      "image": "https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg",
+      "published": "2026-12-21T17:17:57Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Smart TV updates aren't always for your benefit — Here's why",
+      "summary": "Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.",
+      "link": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
+      "image": "https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg",
+      "published": "2026-12-21T17:15:00Z"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "image": "",
+      "published": "2026-12-21T17:08:49Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "summary": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+      "link": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/controlkeyblueGettyImages-178489287.jpg",
+      "published": "2026-12-21T17:04:07Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -18,6 +99,15 @@
       "link": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
       "image": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
       "published": "2026-12-21T16:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+      "summary": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie…",
+      "link": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+      "image": "https://image.theregister.com/?imageId=259509&width=800",
+      "published": "2026-12-21T16:31:00Z"
     },
     {
       "source": "CNET",
@@ -54,96 +144,6 @@
       "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
       "published": "2026-12-21T16:00:33Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T15:54:41Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Monday, Dec. 21, #819",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #819 on Monday, Dec. 21, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-21-puzzle-819/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-21T15:49:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the…",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T15:45:26Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
-      "summary": "Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.",
-      "link": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
-      "image": "https://www.engadget.com/img/gallery/5-reasons-why-your-magsafe-wallet-wont-stay-attached-and-how-to-fix-it/l-intro-1797278273.jpg",
-      "published": "2026-12-21T15:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the…",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T15:42:24Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
-      "published": "2026-12-21T15:19:10Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 21",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Monday, Dec.…",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-21-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-21T15:07:03Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-      "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a…",
-      "link": "https://spectrum.ieee.org/chinese-memory-industry",
-      "image": "https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&width=980",
-      "published": "2026-12-21T15:00:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick…",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T15:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T14:53:39Z"
     }
   ]
 }
