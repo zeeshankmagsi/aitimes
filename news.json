@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-21T21:00:51Z",
+  "edition": "2026-12-21T22:00:45Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "published": "2026-12-21T21:52:38Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+      "published": "2026-12-21T21:44:38Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM),…",
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T21:42:20Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "summary": "But the company's still using AI to make its own stuff.",
+      "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "image": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg",
+      "published": "2026-12-21T21:33:20Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+      "published": "2026-12-21T21:31:05Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "summary": "The model is the problem and the…",
+      "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "image": "https://image.theregister.com/?imageId=5318062&width=800",
+      "published": "2026-12-21T21:18:51Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+      "published": "2026-12-21T21:08:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How the RAM crisis is destroying budget-friendly tech",
+      "summary": "The days of the cheap Android smartphone are coming to an end.",
+      "link": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
+      "image": "https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg",
+      "published": "2026-12-21T21:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "Science",
@@ -56,6 +128,15 @@
       "published": "2026-12-21T20:01:35Z"
     },
     {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Winter Solstice Marks the Shortest Day of the Year, but Don’t Expect the Sun to Start Rising Earlier",
+      "summary": "It’s the shortest day of the year for the Northern Hemisphere. Learn what that means exactly.",
+      "link": "https://www.cnet.com/science/longest-night-guide-to-the-winter-solstice/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gary-Hershorn-solstice-nyc-GettyImages-2311023321.jpg",
+      "published": "2026-12-21T19:55:07Z"
+    },
+    {
       "source": "ZDNet",
       "category": "AI",
       "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
@@ -63,87 +144,6 @@
       "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/buildingsgrowthGettyImages-2272042684.jpg",
       "published": "2026-12-21T19:47:31Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-      "summary": "The company said its six-week training pause did not apply to these releases.",
-      "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg",
-      "published": "2026-12-21T19:42:34Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on…",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "image": "",
-      "published": "2026-12-21T19:26:41Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-      "summary": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-      "image": "https://image.theregister.com/?imageId=249462&width=800",
-      "published": "2026-12-21T19:22:25Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "AT&T will pay out millions of dollars following two massive data breaches",
-      "summary": "This is to settle allegations that the company failed to protect customer data.",
-      "link": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
-      "image": "https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg",
-      "published": "2026-12-21T19:22:04Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
-      "published": "2026-12-21T19:11:18Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
-      "published": "2026-12-21T19:08:04Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-      "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and…",
-      "link": "https://spectrum.ieee.org/career",
-      "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-businesswoman-jogging-up-a-whistle-chain-thats-forming-the-shape-of-stairs.jpg?id=68975092&width=980",
-      "published": "2026-12-21T19:00:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why this Nintendo handheld console was rarely seen in the US",
-      "summary": "Between the Gameboy and the Gameboy Color, there was another variant.",
-      "link": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
-      "image": "https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg",
-      "published": "2026-12-21T19:00:00Z"
     }
   ]
 }
