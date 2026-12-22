@@ -1,122 +1,41 @@
 {
-  "edition": "2026-12-22T14:00:49Z",
+  "edition": "2026-12-22T15:00:47Z",
   "stories": [
     {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing…",
-      "link": "https://spectrum.ieee.org/recurrent-neural-network",
-      "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
-      "published": "2026-12-22T14:00:01Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to protect your devices before a power outage",
-      "summary": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
-      "link": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
-      "image": "https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg",
-      "published": "2026-12-22T13:45:00Z"
-    },
-    {
       "source": "The Register",
       "category": "AI",
-      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-      "summary": "Britain's reliance on taxing wages for revenue could backfire if enough workers get replaced by AI in…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-      "image": "https://image.theregister.com/?imageId=5239850&width=800",
-      "published": "2026-12-22T13:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search…",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T13:27:18Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 22, #820",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #820 on Tuesday, Dec. 22, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-22-puzzle-820/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-22T13:25:17Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
-      "summary": "The space station might get extended to 2032, and, oh dear, the cooling system has broken down…",
-      "link": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
-      "image": "https://image.theregister.com/?imageId=5313436&width=800",
-      "published": "2026-12-22T13:21:56Z"
+      "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+      "summary": "Meet Rambler…",
+      "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+      "image": "https://image.theregister.com/?imageId=5318065&width=800",
+      "published": "2026-12-22T15:00:00Z"
     },
     {
       "source": "Engadget",
       "category": "Tech",
-      "title": "What is the meaning of TFW on your iPhone's status bar?",
-      "summary": "Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.",
-      "link": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg",
-      "published": "2026-12-22T13:15:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top…",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-      "published": "2026-12-22T13:10:00Z"
+      "title": "How your iPhone can help you save money on app subscriptions",
+      "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
+      "link": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
+      "image": "https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg",
+      "published": "2026-12-22T14:45:00Z"
     },
     {
       "source": "The Verge",
       "category": "Tech",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
-      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T13:07:33Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the High-End Phones in 7 Ways",
-      "summary": "I took the two Android flagships on a field day across the city to see the different way they capture colors and details.",
-      "link": "https://www.cnet.com/tech/mobile/motorola-signature-27-vs-samsung-galaxy-s26-ultra-cameras-i-compared-the-high-end-phones-in-7-ways/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/DSC01421.jpeg",
-      "published": "2026-12-22T13:00:05Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared…",
-      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T13:00:00Z"
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us…",
+      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T14:44:11Z"
     },
     {
       "source": "Engadget",
       "category": "AI",
-      "title": "Chinese companies showed us that smartphones don't have to fold to be interesting",
-      "summary": "Who cares about a phone that folds when one has a robot arm?",
-      "link": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
-      "image": "",
-      "published": "2026-12-22T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
-      "summary": "Just don't toss out your regular buds, because these things aren't great for playing normal tunes.",
-      "link": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
-      "image": "https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg",
-      "published": "2026-12-22T13:00:00Z"
+      "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
+      "summary": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
+      "link": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+      "image": "https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg",
+      "published": "2026-12-22T14:28:16Z"
     },
     {
       "source": "BBC News",
@@ -125,25 +44,106 @@
       "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
       "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "published": "2026-12-22T12:44:31Z"
+      "published": "2026-12-22T14:22:21Z"
     },
     {
       "source": "The Register",
       "category": "AI",
-      "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
-      "summary": "Why? Warning: You'll groan. Department was mid-migration so it thought it should JUST WAIT FOR THE NEW…",
-      "link": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
-      "image": "https://image.theregister.com/?imageId=4094072&width=800",
-      "published": "2026-12-22T12:32:00Z"
+      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid…",
+      "link": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "image": "https://image.theregister.com/?imageId=5318169&width=800",
+      "published": "2026-12-22T14:16:13Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why it's tough to compare mini PC specs to standard PCs",
+      "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.",
+      "link": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
+      "image": "https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg",
+      "published": "2026-12-22T14:15:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
+      "published": "2026-12-22T14:12:21Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,290 on Tuesday, Dec. 22, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-22T14:10:23Z"
     },
     {
       "source": "The Verge",
+      "category": "AI",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of…",
+      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T14:09:36Z"
+    },
+    {
+      "source": "Google DeepMind",
+      "category": "AI",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "published": "2026-12-22T14:02:46Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
+      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/illia-bondar-party-cleanup-unsplash.jpg",
+      "published": "2026-12-22T14:00:29Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
+      "summary": "The AI-driven memory shortage defined 2026, making its apocalyptic nickname an easy pick for our Word of the Year.",
+      "link": "https://www.cnet.com/tech/word-of-the-year-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ramageddon-no-word.png",
+      "published": "2026-12-22T14:00:14Z"
+    },
+    {
+      "source": "CNET",
       "category": "Tech",
-      "title": "The danger in Surprise",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in…",
-      "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T12:30:00Z"
+      "title": "How to Protect Your Last-Minute Packages From Porch Thieves This Holiday Season",
+      "summary": "A doorbell camera can record a theft, but it rarely prevents one. Here’s how to keep packages off your porch in the first place.",
+      "link": "https://www.cnet.com/home/security/package-theft-advice/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-33.png",
+      "published": "2026-12-22T14:00:14Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five…",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+      "image": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
+      "published": "2026-12-22T14:00:07Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing…",
+      "link": "https://spectrum.ieee.org/recurrent-neural-network",
+      "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
+      "published": "2026-12-22T14:00:01Z"
     }
   ]
 }
