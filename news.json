@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-22T08:54:29Z",
+  "edition": "2026-12-22T09:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "The missing middle of AI infrastructure",
+      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+      "image": "https://image.theregister.com/?imageId=5317765&width=800",
+      "published": "2026-12-22T09:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
       "image": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
       "published": "2026-12-21T23:14:35Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Samsung Introduces Bottom Audio Channel With Premium 2027 Soundbar",
-      "summary": "The Samsung HW-Q1000J is a Dolby Atmos soundbar that makes footsteps sound like they’re coming from below you.",
-      "link": "https://www.cnet.com/tech/samsung-bottom-audio-channel-premium-2027-soundbar/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Samsung-Q1000J.jpg",
-      "published": "2026-12-21T23:09:45Z"
     }
   ]
 }
