@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-22T17:00:51Z",
+  "edition": "2026-12-22T18:00:53Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and…",
+      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T17:49:44Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
+      "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
+      "link": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+      "image": "https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg",
+      "published": "2026-12-22T17:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "image": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
+      "published": "2026-12-22T17:27:10Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "published": "2026-12-22T17:21:29Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+      "published": "2026-12-22T17:20:26Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why spam calls keep using your own area code",
+      "summary": "Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.",
+      "link": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
+      "image": "https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg",
+      "published": "2026-12-22T17:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -90,60 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
       "published": "2026-12-22T15:22:25Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
-      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T15:19:40Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "First trailer for The Legend of Zelda movie released",
-      "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf The first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast…",
-      "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
-      "image": "https://i.guim.co.uk/img/media/0967576182e5ae49c3036ae8e22306ebd1d02251/432_0_995_796/master/995.jpg?width=140&quality=85&auto=format&fit=max&s=9b225ffb37ea532ca4cd7537e6a40562",
-      "published": "2026-12-22T15:02:18Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "published": "2026-12-22T15:01:38Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-      "summary": "Meet Rambler…",
-      "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "image": "https://image.theregister.com/?imageId=5318065&width=800",
-      "published": "2026-12-22T15:00:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-      "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
-      "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Apple-ios-2731-update.jpg",
-      "published": "2026-12-22T14:59:22Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
-      "published": "2026-12-22T14:55:11Z"
     }
   ]
 }
