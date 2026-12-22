@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-22T01:26:16Z",
+  "edition": "2026-12-22T02:01:07Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-22T01:59:48Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 reasons you should start using a VPN",
+      "summary": "Easily keep your data secure and view region-locked content with a VPN.",
+      "link": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+      "image": "https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg",
+      "published": "2026-12-22T01:30:00Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -27,15 +45,6 @@
       "link": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308331709.jpg",
       "published": "2026-12-22T00:15:50Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "summary": "All of those 'we don't hurt people' claims seem a little…",
-      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-      "image": "https://image.theregister.com/?imageId=252487&width=800",
-      "published": "2026-12-22T00:02:45Z"
     },
     {
       "source": "CNET",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-21T22:37:01Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-      "published": "2026-12-21T22:11:56Z"
     }
   ]
 }
