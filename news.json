@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-22T11:00:48Z",
+  "edition": "2026-12-22T12:01:03Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The smart home in 2026 was all talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee…",
+      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+      "published": "2026-12-22T11:56:42Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+      "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+      "image": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
+      "published": "2026-12-22T11:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service…",
+      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "image": "https://image.theregister.com/?imageId=5308391&width=800",
+      "published": "2026-12-22T11:26:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "summary": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
+      "published": "2026-12-22T11:15:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
+      "published": "2026-12-22T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "published": "2026-12-22T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -81,69 +144,6 @@
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
       "published": "2026-12-22T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Tech",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters…",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "image": "",
-      "published": "2026-12-22T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
-      "summary": "The next in our series of festive database solutions for Christmas present…",
-      "link": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
-      "image": "https://image.theregister.com/?imageId=250810&width=800",
-      "published": "2026-12-22T09:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "The missing middle of AI infrastructure",
-      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-      "image": "https://image.theregister.com/?imageId=5317765&width=800",
-      "published": "2026-12-22T09:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office…",
-      "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "image": "https://i.guim.co.uk/img/media/124aa10e1d6cfbf90511090047f8b6d4ed98192d/480_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=eb2e02517d612279a50798cfee0b348e",
-      "published": "2026-12-22T08:35:26Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-      "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
-      "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
-      "image": "https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg",
-      "published": "2026-12-22T05:00:39Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-      "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-      "image": "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=140&quality=85&auto=format&fit=max&s=f59af01ebc52e8b54ae0d294c64c80b7",
-      "published": "2026-12-22T03:55:45Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to…",
-      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
-      "published": "2026-12-22T03:49:39Z"
     }
   ]
 }
