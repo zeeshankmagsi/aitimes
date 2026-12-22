@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-22T05:00:45Z",
+  "edition": "2026-12-22T06:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+      "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+      "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+      "image": "https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg",
+      "published": "2026-12-22T05:00:39Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to…",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+      "published": "2026-12-22T03:49:39Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/samsung-bottom-audio-channel-premium-2027-soundbar/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Samsung-Q1000J.jpg",
       "published": "2026-12-21T23:09:45Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package…",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T23:05:26Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
-      "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
-      "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/samsung27.jpg",
-      "published": "2026-12-21T23:00:10Z"
     }
   ]
 }
