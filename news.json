@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-22T02:01:07Z",
+  "edition": "2026-12-22T03:00:52Z",
   "stories": [
     {
       "source": "BBC News",
@@ -7,8 +7,17 @@
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-22T01:59:48Z"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "published": "2026-12-22T02:55:57Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+      "image": "https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg",
+      "published": "2026-12-22T02:11:05Z"
     },
     {
       "source": "Engadget",
@@ -45,6 +54,15 @@
       "link": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308331709.jpg",
       "published": "2026-12-22T00:15:50Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "summary": "All of those 'we don't hurt people' claims seem a little…",
+      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+      "image": "https://image.theregister.com/?imageId=252487&width=800",
+      "published": "2026-12-22T00:02:45Z"
     },
     {
       "source": "CNET",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
       "image": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg",
       "published": "2026-12-21T23:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "published": "2026-12-21T22:46:57Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept…",
-      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T22:37:01Z"
     }
   ]
 }
