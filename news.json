@@ -1,6 +1,96 @@
 {
-  "edition": "2026-12-22T10:00:51Z",
+  "edition": "2026-12-22T11:00:48Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+      "link": "https://www.wired.com/review/amflow-tl-carbon/",
+      "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
+      "published": "2026-12-22T10:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the…",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T10:41:22Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+      "summary": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
+      "link": "https://www.wired.com/story/best-multi-use-air-purifier/",
+      "image": "https://media.wired.com/photos/6b23739606c99330fb15d499/master/pass/The-Best-Multiuse-Air-Purifiers-Do-More-Than-Just-Clean-the-Room.jpg",
+      "published": "2026-12-22T10:35:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+      "summary": "The 'more eyes on the code' idea is amplified with…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+      "image": "https://image.theregister.com/?imageId=240906&width=800",
+      "published": "2026-12-22T10:34:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "The 20 best video games of 2026",
+      "summary": "Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games Share your top five games of the year​ on socials with our…",
+      "link": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
+      "image": "https://i.guim.co.uk/img/media/303352b4f2d93de55e332b2d5df0f30d1d256129/1214_86_2417_1935/master/2417.jpg?width=140&quality=85&auto=format&fit=max&s=c4fb8833f4a4c3a5e9739364160c0bda",
+      "published": "2026-12-22T10:00:49Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 22, #1024",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1024 on Tuesday, Dec. 22.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-22-puzzle-1024/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-22T10:00:25Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,290 on Tuesday, Dec. 22, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-22T10:00:09Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+      "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+      "link": "https://www.wired.com/review/pebble-time-2/",
+      "image": "https://media.wired.com/photos/6b240bfd76ab80bf72084782/master/pass/DSC_0773.jpg",
+      "published": "2026-12-22T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the…",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "published": "2026-12-22T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Tech",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters…",
+      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "image": "",
+      "published": "2026-12-22T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -25,7 +115,7 @@
       "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
       "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office…",
       "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "image": "https://i.guim.co.uk/img/media/abc0aecfef69593fa4954ed5f235a152a81a463c/0_25_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=b4380a11afdf036aa292b95c152095ff",
+      "image": "https://i.guim.co.uk/img/media/124aa10e1d6cfbf90511090047f8b6d4ed98192d/480_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=eb2e02517d612279a50798cfee0b348e",
       "published": "2026-12-22T08:35:26Z"
     },
     {
@@ -54,96 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
       "published": "2026-12-22T03:49:39Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
-      "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty…",
-      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
-      "image": "https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg",
-      "published": "2026-12-22T03:11:41Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-      "published": "2026-12-22T02:55:57Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
-      "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
-      "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-      "image": "https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg",
-      "published": "2026-12-22T02:11:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 reasons you should start using a VPN",
-      "summary": "Easily keep your data secure and view region-locked content with a VPN.",
-      "link": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
-      "image": "https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg",
-      "published": "2026-12-22T01:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
-      "summary": "The company will block third parties from training AI on its games and expand parents’ legal responsibility for their kids’ spending.",
-      "link": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/fortnite-winter-fest-2026.jpg",
-      "published": "2026-12-22T00:52:42Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Improve your Apple TV 4K experience by doing these simple things",
-      "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
-      "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
-      "image": "https://www.engadget.com/img/gallery/improve-your-apple-tv-4k-experience-by-doing-these-simple-things/l-intro-1797346433.jpg",
-      "published": "2026-12-22T00:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads",
-      "summary": "The new feature will share data collected by Muse AI with advertisers starting in March 2027.",
-      "link": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308331709.jpg",
-      "published": "2026-12-22T00:15:50Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "summary": "All of those 'we don't hurt people' claims seem a little…",
-      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-      "image": "https://image.theregister.com/?imageId=252487&width=800",
-      "published": "2026-12-22T00:02:45Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Amazon’s New AI Agent, Instinct, Can Browse and Shop but Can’t Buy",
-      "summary": "The retail giant finally allows an AI agent access to its massive inventory.",
-      "link": "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/amazon-instinct-hero.jpg",
-      "published": "2026-12-21T23:58:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-      "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
-      "published": "2026-12-21T23:50:55Z"
     }
   ]
 }
