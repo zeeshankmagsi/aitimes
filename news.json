@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-22T16:00:52Z",
+  "edition": "2026-12-22T16:46:40Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
+      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/illia-bondar-party-cleanup-unsplash.jpg",
+      "published": "2026-12-22T16:29:43Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These 4 major tech brands are all owned by the same Danish company",
+      "summary": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
+      "link": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
+      "image": "https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg",
+      "published": "2026-12-22T16:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+      "summary": "Bliss, bloom ... or just boom, as far as Windows is…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+      "image": "https://image.theregister.com/?imageId=5318164&width=800",
+      "published": "2026-12-22T16:05:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -83,6 +110,15 @@
       "published": "2026-12-22T14:59:22Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
+      "published": "2026-12-22T14:55:11Z"
+    },
+    {
       "source": "Engadget",
       "category": "Tech",
       "title": "How your iPhone can help you save money on app subscriptions",
@@ -108,42 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
       "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4",
       "published": "2026-12-22T14:33:22Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
-      "summary": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
-      "link": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
-      "image": "https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg",
-      "published": "2026-12-22T14:28:16Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid…",
-      "link": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "image": "https://image.theregister.com/?imageId=5318169&width=800",
-      "published": "2026-12-22T14:16:13Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why it's tough to compare mini PC specs to standard PCs",
-      "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.",
-      "link": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
-      "image": "https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg",
-      "published": "2026-12-22T14:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-      "published": "2026-12-22T14:12:21Z"
     }
   ]
 }
