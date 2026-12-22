@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-22T21:58:09Z",
+  "edition": "2026-12-22T22:01:06Z",
   "stories": [
     {
       "source": "CNET",
@@ -128,21 +128,21 @@
       "published": "2026-12-22T19:24:37Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-      "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later…",
-      "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
-      "image": "https://image.theregister.com/?imageId=5318216&width=800",
-      "published": "2026-12-22T19:20:23Z"
-    },
-    {
       "source": "OpenAI",
       "category": "AI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "",
+      "published": "2026-12-22T19:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How iOS 27's performance compares to iOS 26",
+      "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+      "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+      "image": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
       "published": "2026-12-22T19:00:00Z"
     }
   ]
