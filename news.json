@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-22T01:00:44Z",
+  "edition": "2026-12-22T01:26:16Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
+      "summary": "The company will block third parties from training AI on its games and expand parents’ legal responsibility for their kids’ spending.",
+      "link": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/fortnite-winter-fest-2026.jpg",
+      "published": "2026-12-22T00:52:42Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -18,6 +27,15 @@
       "link": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308331709.jpg",
       "published": "2026-12-22T00:15:50Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "summary": "All of those 'we don't hurt people' claims seem a little…",
+      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+      "image": "https://image.theregister.com/?imageId=252487&width=800",
+      "published": "2026-12-22T00:02:45Z"
     },
     {
       "source": "CNET",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
       "published": "2026-12-21T22:11:56Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Anthropic's AI-first language rattles suspicious programmers",
-      "summary": "Rattle aims to cut down on bugs with contracts, but haters gonna…",
-      "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
-      "image": "https://image.theregister.com/?imageId=5318068&width=800",
-      "published": "2026-12-21T22:07:38Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-21T22:00:16Z"
     }
   ]
 }
