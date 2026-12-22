@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-22T03:00:52Z",
+  "edition": "2026-12-22T04:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+      "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty…",
+      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+      "image": "https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg",
+      "published": "2026-12-22T03:11:41Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/samsung27.jpg",
       "published": "2026-12-21T23:00:10Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
-      "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
-      "link": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
-      "image": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg",
-      "published": "2026-12-21T23:00:00Z"
     }
   ]
 }
