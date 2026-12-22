@@ -1,14 +1,86 @@
 {
-  "edition": "2026-12-22T15:00:47Z",
+  "edition": "2026-12-22T16:00:52Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off…",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IWTV_S2_LESTAT_LH_0704_0847_RT-e1719353582863.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T16:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Memory-centric design helps AI data centers work smarter, not harder",
+      "summary": "PARTNER CONTENT: A new center of…",
+      "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+      "image": "https://image.theregister.com/?imageId=5317248&width=800",
+      "published": "2026-12-22T16:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This is one component that can follow you from one PC build to the next",
+      "summary": "While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.",
+      "link": "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
+      "image": "https://www.engadget.com/img/gallery/this-is-one-component-that-can-follow-you-from-one-pc-build-to-the-next/l-intro-1796919160.jpg",
+      "published": "2026-12-22T15:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
+      "published": "2026-12-22T15:22:25Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
+      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T15:19:40Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "First trailer for The Legend of Zelda movie released",
+      "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf The first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast…",
+      "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+      "image": "https://i.guim.co.uk/img/media/fe935774f3a95002426ed5fb6bc59c6ec7bcf8e3/840_431_1744_1395/master/1744.jpg?width=140&quality=85&auto=format&fit=max&s=a738521c0de4c9c05e08ac9592bcc5de",
+      "published": "2026-12-22T15:02:18Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "published": "2026-12-22T15:01:38Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
       "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
       "summary": "Meet Rambler…",
       "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "image": "https://image.theregister.com/?imageId=5318065&width=800",
+      "image": "https://image.theregister.com/?imageId=5318189&width=800",
       "published": "2026-12-22T15:00:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+      "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
+      "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Apple-ios-2731-update.jpg",
+      "published": "2026-12-22T14:59:22Z"
     },
     {
       "source": "Engadget",
@@ -29,6 +101,15 @@
       "published": "2026-12-22T14:44:11Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "AI changed work in 2026 – just not how most predicted",
+      "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week,…",
+      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+      "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4",
+      "published": "2026-12-22T14:33:22Z"
+    },
+    {
       "source": "Engadget",
       "category": "AI",
       "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
@@ -36,15 +117,6 @@
       "link": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
       "image": "https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg",
       "published": "2026-12-22T14:28:16Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "published": "2026-12-22T14:22:21Z"
     },
     {
       "source": "The Register",
@@ -72,78 +144,6 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
       "published": "2026-12-22T14:12:21Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,290 on Tuesday, Dec. 22, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-22T14:10:23Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of…",
-      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T14:09:36Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "AI",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "published": "2026-12-22T14:02:46Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Science",
-      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/illia-bondar-party-cleanup-unsplash.jpg",
-      "published": "2026-12-22T14:00:29Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-      "summary": "The AI-driven memory shortage defined 2026, making its apocalyptic nickname an easy pick for our Word of the Year.",
-      "link": "https://www.cnet.com/tech/word-of-the-year-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ramageddon-no-word.png",
-      "published": "2026-12-22T14:00:14Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "How to Protect Your Last-Minute Packages From Porch Thieves This Holiday Season",
-      "summary": "A doorbell camera can record a theft, but it rarely prevents one. Here’s how to keep packages off your porch in the first place.",
-      "link": "https://www.cnet.com/home/security/package-theft-advice/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-33.png",
-      "published": "2026-12-22T14:00:14Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five…",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-      "image": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
-      "published": "2026-12-22T14:00:07Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing…",
-      "link": "https://spectrum.ieee.org/recurrent-neural-network",
-      "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
-      "published": "2026-12-22T14:00:01Z"
     }
   ]
 }
