@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-22T19:00:45Z",
+  "edition": "2026-12-22T20:00:43Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Security",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+      "published": "2026-12-22T19:55:05Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T19:43:10Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the…",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T19:33:44Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "This Christmas Season Supermoon Is a Truly Rare Sighting",
+      "summary": "Supermoons don’t happen this close to Christmas very often.",
+      "link": "https://www.cnet.com/science/space/december-supermoon-christmas-eve-luminosity/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Dark-Craters-Bright-Views.jpg",
+      "published": "2026-12-22T19:32:17Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be…",
+      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
+      "published": "2026-12-22T19:30:18Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Federal government joins states for first time in lawsuit against Roblox",
+      "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived The federal government and two more states have sued the maker of the popular online game Roblox, saying children and teens have been…",
+      "link": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+      "image": "https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=140&quality=85&auto=format&fit=max&s=8f0863472b89d9a56825466560c22aba",
+      "published": "2026-12-22T19:24:37Z"
+    },
+    {
+      "source": "OpenAI",
+      "category": "AI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image": "",
+      "published": "2026-12-22T19:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How iOS 27's performance compares to iOS 26",
+      "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+      "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+      "image": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
+      "published": "2026-12-22T19:00:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -72,78 +144,6 @@
       "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
       "image": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
       "published": "2026-12-22T17:27:10Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "published": "2026-12-22T17:21:29Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it…",
-      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-      "published": "2026-12-22T17:20:26Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why spam calls keep using your own area code",
-      "summary": "Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.",
-      "link": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
-      "image": "https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg",
-      "published": "2026-12-22T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-      "summary": "The company said this in a blog post that it quickly deleted.",
-      "link": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-      "image": "https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg",
-      "published": "2026-12-22T16:51:21Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The types of MacBook apps you should probably stay away from",
-      "summary": "Before you fill a new laptop with downloads, find out which kinds of programs Apple's built-in tools already cover and which ones deserve a second look.",
-      "link": "https://www.engadget.com/2347862/macbook-app-types-to-avoid/",
-      "image": "https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg",
-      "published": "2026-12-22T16:45:00Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "summary": "You basically need to sign in or start over from scratch.",
-      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg",
-      "published": "2026-12-22T16:38:12Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Science",
-      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/illia-bondar-party-cleanup-unsplash.jpg",
-      "published": "2026-12-22T16:29:43Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "These 4 major tech brands are all owned by the same Danish company",
-      "summary": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
-      "link": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
-      "image": "https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg",
-      "published": "2026-12-22T16:15:00Z"
     }
   ]
 }
