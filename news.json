@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-21T23:00:48Z",
+  "edition": "2026-12-22T00:00:58Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
+      "published": "2026-12-21T23:50:55Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "What Does the Shakeup at Nvidia Mean for the Gaming Industry?",
+      "summary": "Nvidia had a rocky end to the year. How will it affect the gaming industry?",
+      "link": "https://www.cnet.com/tech/nvidia-shakeup-mean-for-gaming-industry/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Nvidia-Stock-Crash-Getty.jpg",
+      "published": "2026-12-21T23:35:24Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why the difference between Ethernet cable types and categories matter",
+      "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+      "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+      "image": "https://www.engadget.com/img/gallery/why-the-difference-between-ethernet-cable-types-and-categories-matter/l-intro-1797291028.jpg",
+      "published": "2026-12-21T23:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted…",
+      "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+      "image": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
+      "published": "2026-12-21T23:14:35Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Samsung Introduces Bottom Audio Channel With Premium 2027 Soundbar",
+      "summary": "The Samsung HW-Q1000J is a Dolby Atmos soundbar that makes footsteps sound like they’re coming from below you.",
+      "link": "https://www.cnet.com/tech/samsung-bottom-audio-channel-premium-2027-soundbar/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Samsung-Q1000J.jpg",
+      "published": "2026-12-21T23:09:45Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package…",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-21T23:05:26Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+      "summary": "Samsung’s CES 2027 home theater lineup came early — here’s what I’m looking forward to.",
+      "link": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/samsung27.jpg",
+      "published": "2026-12-21T23:00:10Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
+      "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
+      "link": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
+      "image": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg",
+      "published": "2026-12-21T23:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -27,6 +99,15 @@
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
       "published": "2026-12-21T22:11:56Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Anthropic's AI-first language rattles suspicious programmers",
+      "summary": "Rattle aims to cut down on bugs with contracts, but haters gonna…",
+      "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+      "image": "https://image.theregister.com/?imageId=5318068&width=800",
+      "published": "2026-12-21T22:07:38Z"
     },
     {
       "source": "CNET",
@@ -63,87 +144,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
       "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
       "published": "2026-12-21T21:56:24Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-      "published": "2026-12-21T21:52:38Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-      "published": "2026-12-21T21:44:38Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM),…",
-      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T21:42:20Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Epic Games bans the use of its game code and content for AI training",
-      "summary": "But the company's still using AI to make its own stuff.",
-      "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
-      "image": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg",
-      "published": "2026-12-21T21:33:20Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
-      "published": "2026-12-21T21:31:05Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-      "summary": "The model is the problem and the…",
-      "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-      "image": "https://image.theregister.com/?imageId=5318062&width=800",
-      "published": "2026-12-21T21:18:51Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-      "published": "2026-12-21T21:08:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How the RAM crisis is destroying budget-friendly tech",
-      "summary": "The days of the cheap Android smartphone are coming to an end.",
-      "link": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
-      "image": "https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg",
-      "published": "2026-12-21T21:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Science",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The…",
-      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-21T20:50:41Z"
     }
   ]
 }
