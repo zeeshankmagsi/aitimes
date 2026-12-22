@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-22T12:01:03Z",
+  "edition": "2026-12-22T13:01:10Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared…",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T13:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "published": "2026-12-22T12:44:31Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+      "summary": "Why? Warning: You'll groan. Department was mid-migration so it thought it should JUST WAIT FOR THE NEW…",
+      "link": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+      "image": "https://image.theregister.com/?imageId=4094072&width=800",
+      "published": "2026-12-22T12:32:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The danger in Surprise",
+      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in…",
+      "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T12:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+      "link": "https://www.wired.com/story/the-best-android-tablets/",
+      "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
+      "published": "2026-12-22T12:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "An Xbox outage is stopping users from playing 'most games'",
+      "summary": "Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.",
+      "link": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+      "image": "https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg",
+      "published": "2026-12-22T12:21:29Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox…",
+      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "image": "https://image.theregister.com/?imageId=5318137&width=800",
+      "published": "2026-12-22T12:18:08Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Slate's no-frills electric pickup is now in production",
+      "summary": "Slate confirmed it has begun production of its no-frills electric truck, which starts at $24,950.",
+      "link": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+      "image": "https://www.engadget.com/img/gallery/slates-no-frills-electric-pickup-is-now-in-production/l-intro-1797941295.jpg",
+      "published": "2026-12-22T12:11:26Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+      "summary": "Whoa, we're halfway there...",
+      "link": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+      "image": "https://image.theregister.com/?imageId=5318105&width=800",
+      "published": "2026-12-22T12:02:00Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -8,6 +89,15 @@
       "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee…",
       "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+      "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+      "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+      "image": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
       "published": "2026-12-22T12:00:00Z"
     },
     {
@@ -54,96 +144,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
       "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
       "published": "2026-12-22T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-      "published": "2026-12-22T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-      "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
-      "link": "https://www.wired.com/review/amflow-tl-carbon/",
-      "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
-      "published": "2026-12-22T10:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the…",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T10:41:22Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-      "summary": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
-      "link": "https://www.wired.com/story/best-multi-use-air-purifier/",
-      "image": "https://media.wired.com/photos/6b23739606c99330fb15d499/master/pass/The-Best-Multiuse-Air-Purifiers-Do-More-Than-Just-Clean-the-Room.jpg",
-      "published": "2026-12-22T10:35:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
-      "summary": "The 'more eyes on the code' idea is amplified with…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-      "image": "https://image.theregister.com/?imageId=240906&width=800",
-      "published": "2026-12-22T10:34:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The 20 best video games of 2026",
-      "summary": "Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games Share your top five games of the year​ on socials with our…",
-      "link": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
-      "image": "https://i.guim.co.uk/img/media/303352b4f2d93de55e332b2d5df0f30d1d256129/1214_86_2417_1935/master/2417.jpg?width=140&quality=85&auto=format&fit=max&s=c4fb8833f4a4c3a5e9739364160c0bda",
-      "published": "2026-12-22T10:00:49Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 22, #1024",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1024 on Tuesday, Dec. 22.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-22-puzzle-1024/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-22T10:00:25Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,290 on Tuesday, Dec. 22, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-22T10:00:09Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-      "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
-      "link": "https://www.wired.com/review/pebble-time-2/",
-      "image": "https://media.wired.com/photos/6b240bfd76ab80bf72084782/master/pass/DSC_0773.jpg",
-      "published": "2026-12-22T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the…",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "published": "2026-12-22T10:00:00Z"
     }
   ]
 }
