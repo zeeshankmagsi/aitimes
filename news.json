@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-22T16:46:40Z",
+  "edition": "2026-12-22T17:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+      "summary": "The company said this in a blog post that it quickly deleted.",
+      "link": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+      "image": "https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg",
+      "published": "2026-12-22T16:51:21Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The types of MacBook apps you should probably stay away from",
+      "summary": "Before you fill a new laptop with downloads, find out which kinds of programs Apple's built-in tools already cover and which ones deserve a second look.",
+      "link": "https://www.engadget.com/2347862/macbook-app-types-to-avoid/",
+      "image": "https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg",
+      "published": "2026-12-22T16:45:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "summary": "You basically need to sign in or start over from scratch.",
+      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg",
+      "published": "2026-12-22T16:38:12Z"
+    },
     {
       "source": "CNET",
       "category": "Science",
@@ -79,7 +106,7 @@
       "title": "First trailer for The Legend of Zelda movie released",
       "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf The first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast…",
       "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
-      "image": "https://i.guim.co.uk/img/media/fe935774f3a95002426ed5fb6bc59c6ec7bcf8e3/840_431_1744_1395/master/1744.jpg?width=140&quality=85&auto=format&fit=max&s=a738521c0de4c9c05e08ac9592bcc5de",
+      "image": "https://i.guim.co.uk/img/media/0967576182e5ae49c3036ae8e22306ebd1d02251/432_0_995_796/master/995.jpg?width=140&quality=85&auto=format&fit=max&s=9b225ffb37ea532ca4cd7537e6a40562",
       "published": "2026-12-22T15:02:18Z"
     },
     {
@@ -97,7 +124,7 @@
       "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
       "summary": "Meet Rambler…",
       "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "image": "https://image.theregister.com/?imageId=5318189&width=800",
+      "image": "https://image.theregister.com/?imageId=5318065&width=800",
       "published": "2026-12-22T15:00:00Z"
     },
     {
@@ -117,33 +144,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
       "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a",
       "published": "2026-12-22T14:55:11Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How your iPhone can help you save money on app subscriptions",
-      "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
-      "link": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
-      "image": "https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg",
-      "published": "2026-12-22T14:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us…",
-      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T14:44:11Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "AI changed work in 2026 – just not how most predicted",
-      "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week,…",
-      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4",
-      "published": "2026-12-22T14:33:22Z"
     }
   ]
 }
