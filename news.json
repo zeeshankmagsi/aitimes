@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-22T21:00:47Z",
+  "edition": "2026-12-22T21:58:09Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
+      "summary": "The care guide for the iPhone Duo includes avoiding soap and sand and advises you not to store physical objects inside the phone’s hinge.",
+      "link": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_0993.jpeg",
+      "published": "2026-12-22T21:36:13Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+      "summary": "Three viral videos show a creepier side of the latest Astra model from OpenAI.",
+      "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
+      "published": "2026-12-22T21:18:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
+      "summary": "“Production is rolling,” the company said in a social media post, with just days to spare to hit its promise of late 2026 deliveries.",
+      "link": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dcb800ce-625f-4c4b-8ae4-c18eb563f204.jpg",
+      "published": "2026-12-22T21:01:52Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What happens to your data when two tech companies merge?",
+      "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+      "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+      "image": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg",
+      "published": "2026-12-22T21:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "",
       "published": "2026-12-22T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How iOS 27's performance compares to iOS 26",
-      "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
-      "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
-      "image": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
-      "published": "2026-12-22T19:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-      "summary": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI…",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-      "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=c5b608334eaf42206c3e7675165df924",
-      "published": "2026-12-22T18:30:10Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
-      "published": "2026-12-22T18:00:43Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-      "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-      "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
-      "image": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg",
-      "published": "2026-12-22T18:00:00Z"
     }
   ]
 }
