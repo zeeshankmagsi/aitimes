@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-23T13:00:50Z",
+  "edition": "2026-12-23T14:00:52Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly…",
+      "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Android Auto is finally getting widgets — here's what we know so far",
+      "summary": "Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.",
+      "link": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "image": "https://www.engadget.com/img/gallery/android-auto-is-finally-getting-widgets-heres-what-we-know-so-far/l-intro-1797998494.jpg",
+      "published": "2026-12-23T13:15:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries…",
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+      "published": "2026-12-23T13:10:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Former Acorn bigwig on taking the BBC Micro to market",
+      "summary": "It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
+      "image": "https://image.theregister.com/?imageId=183275&width=800",
+      "published": "2026-12-23T13:03:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "This $800 Phone Is One of the Most Underrated Flagships of 2026",
+      "summary": "The Poco F9 Ultra might seem like an iterative upgrade, but it is one of the rare value-for-money devices in 2026.",
+      "link": "https://www.cnet.com/tech/mobile/poco-f9-ultra-hands-on/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_20261215_130940.jpg",
+      "published": "2026-12-23T13:00:04Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "AirPods 4 Pro Likely Land in 2027, Complete With Cameras to Capture the World",
+      "summary": "Many people thought the rumored AirPods Pro with infrared cameras would arrive in 2026. But we got only the new AirPods 5. Here’s the latest skinny on Apple’s next-gen AirPods Pro buds.",
+      "link": "https://www.cnet.com/tech/airpods-4-pro-likely-in-2027-with-cameras/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AirPods-4-Carnoy-AI-Concept-1.png",
+      "published": "2026-12-23T13:00:03Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -11,12 +65,30 @@
       "published": "2026-12-23T13:00:00Z"
     },
     {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Tech's biggest winners of 2026",
+      "summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
+      "link": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
+      "image": "https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
+      "published": "2026-12-23T13:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a…",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
+      "published": "2026-12-23T12:48:31Z"
+    },
+    {
       "source": "BBC News",
       "category": "AI",
       "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
       "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
       "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a811/live/ace5d0e0-fec9-11f1-9636-1b6afc693e7b.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "published": "2026-12-23T12:36:17Z"
     },
     {
@@ -29,13 +101,13 @@
       "published": "2026-12-23T12:30:00Z"
     },
     {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly The pension provider Fidelity International has become the latest major corporate business to suffer a cyber-attack after it said…",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
-      "published": "2026-12-23T12:27:00Z"
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI…",
+      "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "image": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=980",
+      "published": "2026-12-23T12:17:45Z"
     },
     {
       "source": "Ars Technica",
@@ -72,78 +144,6 @@
       "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-23T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-      "image": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
-      "published": "2026-12-23T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-      "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-      "image": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
-      "published": "2026-12-23T11:45:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
-      "link": "https://www.wired.com/story/best-unlimited-phone-plans/",
-      "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
-      "published": "2026-12-23T11:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Some New Home Security Systems Need Permits. Here’s How to Check Yours",
-      "summary": "If you’re getting a new security device or alarm, you should know what the laws in your area may require. My guide has everything you need.",
-      "link": "https://www.cnet.com/home/security/who-needs-a-permit-for-a-new-home-security-or-alarm-system/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1460633498.jpg",
-      "published": "2026-12-23T11:00:05Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Waymo Wars Are Just Beginning",
-      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-      "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
-      "published": "2026-12-23T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Security",
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-      "image": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
-      "published": "2026-12-23T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-      "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-      "link": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
-      "image": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
-      "published": "2026-12-23T10:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "This $99 phone has a vibe-codable OS",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established…",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T10:39:56Z"
     }
   ]
 }
