@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-23T09:59:57Z",
+  "edition": "2026-12-23T10:01:07Z",
   "stories": [
     {
       "source": "BBC News",
@@ -9,15 +9,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "published": "2026-12-23T09:57:01Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
-      "summary": "Brit innovations from a London suburb. And Windows…",
-      "link": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
-      "image": "https://image.theregister.com/?imageId=5317386&width=800",
-      "published": "2026-12-23T09:30:00Z"
     },
     {
       "source": "Engadget",
@@ -128,15 +119,6 @@
       "published": "2026-12-22T22:54:35Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-      "image": "https://image.theregister.com/?imageId=5318243&width=800",
-      "published": "2026-12-22T22:48:00Z"
-    },
-    {
       "source": "Ars Technica",
       "category": "AI",
       "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
@@ -144,6 +126,24 @@
       "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
       "published": "2026-12-22T22:30:19Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Tech Life",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+      "published": "2026-12-22T22:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-22T22:00:19Z"
     }
   ]
 }
