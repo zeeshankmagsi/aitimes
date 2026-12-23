@@ -1,6 +1,105 @@
 {
-  "edition": "2026-12-23T10:01:07Z",
+  "edition": "2026-12-23T11:00:53Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
+      "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
+      "link": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
+      "image": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
+      "published": "2026-12-23T10:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "This $99 phone has a vibe-codable OS",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established…",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T10:39:56Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
+      "summary": "The next in our series of festive database solutions for Christmas present…",
+      "link": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
+      "image": "https://image.theregister.com/?imageId=4094220&width=800",
+      "published": "2026-12-23T10:35:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Dell Laptops and Monitors (2026)",
+      "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
+      "link": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+      "image": "https://media.wired.com/photos/6b298d398cb604c47e6d621f/master/pass/dell%2027%20plus%204k%2002.jpg",
+      "published": "2026-12-23T10:31:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+      "published": "2026-12-23T10:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1291 on Wednesday, Dec. 23, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-23T10:29:24Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to…",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
+      "published": "2026-12-23T10:03:28Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1025 on Wednesday, Dec. 23.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-23T10:00:27Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2013 on Wedneday, Dec. 23, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-23T10:00:07Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
+      "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "image": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
+      "published": "2026-12-23T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Tech",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,”…",
+      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "image": "",
+      "published": "2026-12-23T10:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -9,6 +108,15 @@
       "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "published": "2026-12-23T09:57:01Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
+      "summary": "Brit innovations from a London suburb. And Windows…",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
+      "image": "https://image.theregister.com/?imageId=5317386&width=800",
+      "published": "2026-12-23T09:30:00Z"
     },
     {
       "source": "Engadget",
@@ -20,6 +128,15 @@
       "published": "2026-12-23T07:12:08Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Christmas turkeys: the 11 worst films released in 2026",
+      "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a…",
+      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=140&quality=85&auto=format&fit=max&s=f90c0b7b146092f81cd4f3263b8d565d",
+      "published": "2026-12-23T07:00:25Z"
+    },
+    {
       "source": "WIRED",
       "category": "Tech",
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
@@ -27,123 +144,6 @@
       "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
       "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
       "published": "2026-12-23T07:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Meet Pangram, the AI Detector Dividing the Literary World",
-      "summary": "Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm gets it wrong.",
-      "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308275801.jpg",
-      "published": "2026-12-23T02:18:35Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-      "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
-      "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-      "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
-      "published": "2026-12-23T01:40:59Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to clear the cache on your Apple TV",
-      "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
-      "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
-      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-your-apple-tv/l-intro-1796839912.jpg",
-      "published": "2026-12-23T01:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent…",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
-      "published": "2026-12-23T00:48:56Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "published": "2026-12-23T00:01:37Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
-      "summary": "AI Network Guard cuts apps off from the internet altogether.",
-      "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
-      "image": "https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg",
-      "published": "2026-12-23T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Google Home received an update in time for Christmas: Here's what's different",
-      "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
-      "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
-      "image": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg",
-      "published": "2026-12-22T23:29:46Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
-      "published": "2026-12-22T23:14:44Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why it's important to regularly clean your Fitbit",
-      "summary": "Your fitness tracker can pick up a ton of bacteria.",
-      "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-      "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
-      "published": "2026-12-22T23:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-22T22:54:35Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
-      "published": "2026-12-22T22:30:19Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
-      "published": "2026-12-22T22:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-22T22:00:19Z"
     }
   ]
 }
