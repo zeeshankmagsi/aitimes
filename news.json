@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-23T11:00:53Z",
+  "edition": "2026-12-23T12:00:50Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced…",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+      "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+      "image": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
+      "published": "2026-12-23T11:45:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
+      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
+      "link": "https://www.wired.com/story/best-unlimited-phone-plans/",
+      "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
+      "published": "2026-12-23T11:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Some New Home Security Systems Need Permits. Here’s How to Check Yours",
+      "summary": "If you’re getting a new security device or alarm, you should know what the laws in your area may require. My guide has everything you need.",
+      "link": "https://www.cnet.com/home/security/who-needs-a-permit-for-a-new-home-security-or-alarm-system/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1460633498.jpg",
+      "published": "2026-12-23T11:00:05Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "The Waymo Wars Are Just Beginning",
+      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+      "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
+      "published": "2026-12-23T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Security",
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "image": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
+      "published": "2026-12-23T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -90,60 +144,6 @@
       "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
       "image": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
       "published": "2026-12-23T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Tech",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,”…",
-      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "image": "",
-      "published": "2026-12-23T10:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-      "published": "2026-12-23T09:57:01Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
-      "summary": "Brit innovations from a London suburb. And Windows…",
-      "link": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
-      "image": "https://image.theregister.com/?imageId=5317386&width=800",
-      "published": "2026-12-23T09:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-      "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
-      "link": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-      "image": "https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg",
-      "published": "2026-12-23T07:12:08Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a…",
-      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=140&quality=85&auto=format&fit=max&s=f90c0b7b146092f81cd4f3263b8d565d",
-      "published": "2026-12-23T07:00:25Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-      "published": "2026-12-23T07:00:00Z"
     }
   ]
 }
