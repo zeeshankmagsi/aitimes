@@ -1,10 +1,37 @@
 {
-  "edition": "2026-12-23T18:00:47Z",
+  "edition": "2026-12-23T19:00:45Z",
   "stories": [
     {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader…",
+      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T18:47:35Z"
+    },
+    {
       "source": "Ars Technica",
-      "category": "Science",
-      "title": "Researchers find many papers have randomly generated data",
+      "category": "AI",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+      "published": "2026-12-23T18:30:32Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+      "summary": "It premieres January 14.",
+      "link": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+      "image": "https://www.engadget.com/img/gallery/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/l-intro-1798049950.jpg",
+      "published": "2026-12-23T18:20:02Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Hundreds of papers include randomly generated data",
       "summary": "Only a subset of cases present the random data as genuine, though.",
       "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
@@ -117,33 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
       "published": "2026-12-23T16:20:56Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "That AI wearable you don't like just got worse (again)",
-      "summary": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!",
-      "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "image": "https://www.engadget.com/img/gallery/that-ai-wearable-you-dont-like-just-got-worse-again/l-intro-1798042215.jpg",
-      "published": "2026-12-23T16:14:04Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR,…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T16:07:21Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "published": "2026-12-23T16:01:07Z"
     }
   ]
 }
