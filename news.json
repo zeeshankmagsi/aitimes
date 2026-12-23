@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-23T07:00:45Z",
+  "edition": "2026-12-23T08:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+      "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
+      "link": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "image": "https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg",
+      "published": "2026-12-23T07:12:08Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+      "published": "2026-12-23T07:00:00Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
       "published": "2026-12-22T22:00:05Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2013 on Wedneday, Dec. 23, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-22T22:00:04Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,291 on Wednesday, Dec. 23, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-22T22:00:04Z"
     }
   ]
 }
