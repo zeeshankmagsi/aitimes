@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-23T17:17:37Z",
+  "edition": "2026-12-23T18:00:47Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "Researchers find many papers have randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "published": "2026-12-23T17:50:51Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+      "summary": "If you're not an Apple fan, you can still get a great streaming experience by going with one of these Android TV alternatives for the Apple TV 4K.",
+      "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+      "image": "https://www.engadget.com/img/gallery/which-android-streaming-box-is-the-most-similar-to-the-apple-tv-4k/l-intro-1797437143.jpg",
+      "published": "2026-12-23T17:45:00Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+      "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+      "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg",
+      "published": "2026-12-23T17:29:40Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+      "published": "2026-12-23T17:22:03Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "summary": "Users can opt out of recommendations.",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "published": "2026-12-23T17:20:38Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Train schedule board derails to demand an update",
+      "summary": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
+      "image": "https://image.theregister.com/?imageId=5318291&width=800",
+      "published": "2026-12-23T17:20:09Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in…",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+      "published": "2026-12-23T17:14:53Z"
+    },
     {
       "source": "MIT Technology Review",
       "category": "AI",
@@ -81,69 +144,6 @@
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "published": "2026-12-23T16:01:07Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-      "summary": "Is a phone still a phone if it can't make calls?",
-      "link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-      "image": "https://www.engadget.com/img/gallery/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/l-intro-1798041362.jpg",
-      "published": "2026-12-23T16:00:54Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "2026, shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026…",
-      "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T16:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Wednesday, Dec. 23",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 23.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-23-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-23T15:54:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Handy tech tips that will get you through TSA faster this holiday season",
-      "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds.",
-      "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
-      "image": "https://www.engadget.com/img/gallery/handy-tech-tips-that-will-get-you-through-tsa-faster-this-holiday-season/l-intro-1797442495.jpg",
-      "published": "2026-12-23T15:45:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-      "published": "2026-12-23T15:34:47Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-      "published": "2026-12-23T15:30:14Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the…",
-      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T15:15:42Z"
     }
   ]
 }
