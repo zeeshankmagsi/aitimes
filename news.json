@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-23T02:21:02Z",
+  "edition": "2026-12-23T03:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Meet Pangram, the AI Detector Dividing the Literary World",
+      "summary": "Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm gets it wrong.",
+      "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308275801.jpg",
+      "published": "2026-12-23T02:18:35Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+      "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+      "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+      "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
+      "published": "2026-12-23T01:40:59Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to clear the cache on your Apple TV",
+      "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
+      "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-your-apple-tv/l-intro-1796839912.jpg",
+      "published": "2026-12-23T01:00:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -11,6 +38,24 @@
       "published": "2026-12-23T00:01:37Z"
     },
     {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+      "summary": "AI Network Guard cuts apps off from the internet altogether.",
+      "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "image": "https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg",
+      "published": "2026-12-23T00:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Google Home received an update in time for Christmas: Here's what's different",
+      "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+      "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+      "image": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg",
+      "published": "2026-12-22T23:29:46Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "Science",
       "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
@@ -18,6 +63,15 @@
       "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
       "published": "2026-12-22T23:14:44Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why it's important to regularly clean your Fitbit",
+      "summary": "Your fitness tracker can pick up a ton of bacteria.",
+      "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
+      "published": "2026-12-22T23:00:00Z"
     },
     {
       "source": "The Verge",
@@ -90,60 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-22T22:00:04Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "I tried Google Home’s big December update – now Santa is a command away",
-      "summary": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
-      "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg",
-      "published": "2026-12-22T21:38:31Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
-      "summary": "The care guide for the iPhone Duo includes avoiding soap and sand and advises you not to store physical objects inside the phone’s hinge.",
-      "link": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_0993.jpeg",
-      "published": "2026-12-22T21:36:13Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
-      "summary": "Three viral videos show a creepier side of the latest Astra model from OpenAI.",
-      "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
-      "published": "2026-12-22T21:18:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
-      "summary": "“Production is rolling,” the company said in a social media post, with just days to spare to hit its promise of late 2026 deliveries.",
-      "link": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dcb800ce-625f-4c4b-8ae4-c18eb563f204.jpg",
-      "published": "2026-12-22T21:01:52Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
-      "published": "2026-12-22T20:54:28Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Select paid Claude plans will also get double the usage limit during the holidays.",
-      "link": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Hero-Claude-Opus-5.6-and-Sonnet-5.6.jpg",
-      "published": "2026-12-22T20:31:25Z"
     }
   ]
 }
