@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-23T19:00:45Z",
+  "edition": "2026-12-23T20:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "LG is updating the webOS home screen for 2027",
+      "summary": "The new LG webOS Home puts content (and personalized recommendations) first.",
+      "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
+      "image": "https://www.engadget.com/img/gallery/lg-is-updating-the-webos-home-screen-for-2027/l-intro-1798054790.jpg",
+      "published": "2026-12-23T19:40:41Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+      "published": "2026-12-23T19:00:10Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -18,6 +36,15 @@
       "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
       "published": "2026-12-23T18:30:32Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker…",
+      "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "image": "https://image.theregister.com/?imageId=5311670&width=800",
+      "published": "2026-12-23T18:29:19Z"
     },
     {
       "source": "Engadget",
@@ -117,33 +144,6 @@
       "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
       "published": "2026-12-23T17:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new…",
-      "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T16:46:55Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
-      "summary": "Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.",
-      "link": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-02.jpg",
-      "published": "2026-12-23T16:28:29Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 23, #821",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition No. 821 on Wednesday, Dec. 23, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-23T16:20:56Z"
     }
   ]
 }
