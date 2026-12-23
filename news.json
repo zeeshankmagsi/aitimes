@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-23T12:00:50Z",
+  "edition": "2026-12-23T13:00:50Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The year wearables got creepy",
+      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times…",
+      "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T13:00:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a811/live/ace5d0e0-fec9-11f1-9636-1b6afc693e7b.jpg",
+      "published": "2026-12-23T12:36:17Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates…",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T12:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly The pension provider Fidelity International has become the latest major corporate business to suffer a cyber-attack after it said…",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
+      "published": "2026-12-23T12:27:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
+      "published": "2026-12-23T12:00:55Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Ars Technica's top video games of 2026",
+      "summary": "Wait, were there games released this year that weren't GTA VI ?",
+      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+      "published": "2026-12-23T12:00:48Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
+      "summary": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it’s fair to say I’ve proved them wrong My boomer parents were somewhat suspicious of technology. We didn’t have a computer in our house until the late…",
+      "link": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+      "image": "https://i.guim.co.uk/img/media/d0600bcfbcf77072c77f1291c2d0e5900c982e4c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94de633bd2d7c099fb5b9c4bf4b19f31",
+      "published": "2026-12-23T12:00:32Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -8,6 +71,15 @@
       "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced…",
       "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+      "image": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
       "published": "2026-12-23T12:00:00Z"
     },
     {
@@ -72,78 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-23T10:39:56Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
-      "summary": "The next in our series of festive database solutions for Christmas present…",
-      "link": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
-      "image": "https://image.theregister.com/?imageId=4094220&width=800",
-      "published": "2026-12-23T10:35:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Dell Laptops and Monitors (2026)",
-      "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-      "link": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
-      "image": "https://media.wired.com/photos/6b298d398cb604c47e6d621f/master/pass/dell%2027%20plus%204k%2002.jpg",
-      "published": "2026-12-23T10:31:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "published": "2026-12-23T10:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1291 on Wednesday, Dec. 23, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-23T10:29:24Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to…",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
-      "published": "2026-12-23T10:03:28Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1025 on Wednesday, Dec. 23.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-23T10:00:27Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2013 on Wedneday, Dec. 23, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-23T10:00:07Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-      "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "image": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
-      "published": "2026-12-23T10:00:00Z"
     }
   ]
 }
