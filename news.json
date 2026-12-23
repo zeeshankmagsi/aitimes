@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-23T14:00:52Z",
+  "edition": "2026-12-23T15:00:51Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining…",
+      "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T15:00:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+      "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+      "published": "2026-12-23T14:41:35Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence…",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=09e90ae115a18112621a3b37e7185527",
+      "published": "2026-12-23T14:38:20Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "SpaceX ticks full recovery off its Starship list",
+      "summary": "Catch a falling Starship, and then launch it…",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+      "image": "https://image.theregister.com/?imageId=5318276&width=800",
+      "published": "2026-12-23T14:12:53Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T14:03:21Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Science",
+      "title": "Guarding the Planet from Solar Storms",
+      "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper,…",
+      "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "image": "https://spectrum.ieee.org/media-library/a-metal-assembly-containing-a-cylindrical-object-is-connected-to-multiple-wiring-harnesses-and-emits-a-faint-plume-of-bluish-lig.jpg?id=68908748&width=980",
+      "published": "2026-12-23T14:00:01Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -84,66 +138,12 @@
     },
     {
       "source": "BBC News",
-      "category": "AI",
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "category": "Security",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "published": "2026-12-23T12:36:17Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates…",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T12:30:00Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI…",
-      "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-      "image": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=980",
-      "published": "2026-12-23T12:17:45Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
-      "published": "2026-12-23T12:00:55Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Ars Technica's top video games of 2026",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
-      "published": "2026-12-23T12:00:48Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
-      "summary": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it’s fair to say I’ve proved them wrong My boomer parents were somewhat suspicious of technology. We didn’t have a computer in our house until the late…",
-      "link": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
-      "image": "https://i.guim.co.uk/img/media/d0600bcfbcf77072c77f1291c2d0e5900c982e4c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94de633bd2d7c099fb5b9c4bf4b19f31",
-      "published": "2026-12-23T12:00:32Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "No human in the loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced…",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T12:00:00Z"
     }
   ]
 }
