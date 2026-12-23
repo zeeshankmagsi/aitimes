@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-23T21:00:44Z",
+  "edition": "2026-12-23T22:00:47Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-23T21:48:33Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "California Weighs $2.5M Waymo Fine Over Transporting Minors",
+      "summary": "State regulators say Waymo has run afoul of rules prohibiting robotaxi trips for unaccompanied riders under 18.",
+      "link": "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ace52b13-e59e-44ee-b68d-dcfa84f01798.png",
+      "published": "2026-12-23T21:41:55Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the…",
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T21:40:44Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its…",
+      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T21:09:22Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+      "published": "2026-12-23T21:00:50Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Ways you can improve your Google search results",
+      "summary": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
+      "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+      "image": "https://www.engadget.com/img/gallery/ways-you-can-improve-your-google-search-results/l-intro-1797517952.jpg",
+      "published": "2026-12-23T21:00:00Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -90,60 +144,6 @@
       "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg",
       "published": "2026-12-23T17:29:40Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-      "published": "2026-12-23T17:22:03Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "summary": "Users can opt out of recommendations.",
-      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
-      "published": "2026-12-23T17:20:38Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Train schedule board derails to demand an update",
-      "summary": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
-      "link": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
-      "image": "https://image.theregister.com/?imageId=5318291&width=800",
-      "published": "2026-12-23T17:20:09Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in…",
-      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
-      "published": "2026-12-23T17:14:53Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The problem with crop-based jet fuel",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn…",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "image": "",
-      "published": "2026-12-23T17:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Tech",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for…",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "image": "",
-      "published": "2026-12-23T17:00:00Z"
     }
   ]
 }
