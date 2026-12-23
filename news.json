@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-23T00:00:49Z",
+  "edition": "2026-12-23T01:00:44Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "published": "2026-12-23T00:01:37Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+      "summary": "AI Network Guard cuts apps off from the internet altogether.",
+      "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "image": "https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg",
+      "published": "2026-12-23T00:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
       "published": "2026-12-22T21:18:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
-      "summary": "“Production is rolling,” the company said in a social media post, with just days to spare to hit its promise of late 2026 deliveries.",
-      "link": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dcb800ce-625f-4c4b-8ae4-c18eb563f204.jpg",
-      "published": "2026-12-22T21:01:52Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What happens to your data when two tech companies merge?",
-      "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
-      "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
-      "image": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg",
-      "published": "2026-12-22T21:00:00Z"
     }
   ]
 }
