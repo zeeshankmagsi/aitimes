@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-23T15:00:51Z",
+  "edition": "2026-12-23T16:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Handy tech tips that will get you through TSA faster this holiday season",
+      "summary": "Millions of travelers will line up for screening over the holidays. A little prep on your phone and in your carry-on can keep you moving past the crowds.",
+      "link": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/",
+      "image": "https://www.engadget.com/img/gallery/handy-tech-tips-that-will-get-you-through-tsa-faster-this-holiday-season/l-intro-1797442495.jpg",
+      "published": "2026-12-23T15:45:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
+      "published": "2026-12-23T15:34:47Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "published": "2026-12-23T15:30:14Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the…",
+      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T15:15:42Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-23T15:13:22Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+      "summary": "Looking to ease seasonal affective disorder, sleep better or lift your mood? We spent months putting daylight lamps – and even a pair of glasses – to the test • The best sunrise alarm clocks A friend of mine was once told something…",
+      "link": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+      "image": "https://i.guim.co.uk/img/media/0616753cc1ed9af91ab3b80af603c5d780ce51de/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a07e01a986fe15181e02f23fea396f92",
+      "published": "2026-12-23T15:00:36Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Hidden gems and unexpected favourites: ​the best games of 2026 according to you",
+      "summary": "This wonderfully eclectic collection from our readers proves that not every great gaming experience shows up on the best-of lists • Don’t get Pushing Buttons delivered to your inbox? Sign up here Over the past few weeks, you have been…",
+      "link": "https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
+      "image": "https://i.guim.co.uk/img/media/664c261b400d56f1652e501d1f25ef8f9f3d67ea/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7899bb43e4791cba57dc003651452281",
+      "published": "2026-12-23T15:00:35Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Stop Falling for AI Photos: Google’s SynthID Spots AI-Generated Slop",
+      "summary": "Photos that seem too good to be true can be checked against an online tool, though it’s not foolproof.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/synthid-detector-coyote-trampoline.jpg",
+      "published": "2026-12-23T15:00:10Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -9,6 +81,15 @@
       "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-23T15:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Mercedes-AMG GT 55 First Drive: This 805HP EV Does a Convincing V8 Impression",
+      "summary": "AMG’s electric super sedan brings 600 kW charging, axial-flux motors and a whole lot of theatrics to Circuit of the Americas.",
+      "link": "https://www.cnet.com/home/electric-vehicles/mercedes-amg-gt-55-ev-sedan-first-drive-review/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/mercedes-amg-gt-55-track-MAS20921.jpg",
+      "published": "2026-12-23T14:58:13Z"
     },
     {
       "source": "Ars Technica",
@@ -63,87 +144,6 @@
       "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-23T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Android Auto is finally getting widgets — here's what we know so far",
-      "summary": "Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.",
-      "link": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
-      "image": "https://www.engadget.com/img/gallery/android-auto-is-finally-getting-widgets-heres-what-we-know-so-far/l-intro-1797998494.jpg",
-      "published": "2026-12-23T13:15:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries…",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-      "published": "2026-12-23T13:10:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Former Acorn bigwig on taking the BBC Micro to market",
-      "summary": "It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...",
-      "link": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
-      "image": "https://image.theregister.com/?imageId=183275&width=800",
-      "published": "2026-12-23T13:03:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "This $800 Phone Is One of the Most Underrated Flagships of 2026",
-      "summary": "The Poco F9 Ultra might seem like an iterative upgrade, but it is one of the rare value-for-money devices in 2026.",
-      "link": "https://www.cnet.com/tech/mobile/poco-f9-ultra-hands-on/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_20261215_130940.jpg",
-      "published": "2026-12-23T13:00:04Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "AirPods 4 Pro Likely Land in 2027, Complete With Cameras to Capture the World",
-      "summary": "Many people thought the rumored AirPods Pro with infrared cameras would arrive in 2026. But we got only the new AirPods 5. Here’s the latest skinny on Apple’s next-gen AirPods Pro buds.",
-      "link": "https://www.cnet.com/tech/airpods-4-pro-likely-in-2027-with-cameras/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AirPods-4-Carnoy-AI-Concept-1.png",
-      "published": "2026-12-23T13:00:03Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The year wearables got creepy",
-      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times…",
-      "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Tech's biggest winners of 2026",
-      "summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
-      "link": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "image": "https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
-      "published": "2026-12-23T13:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a…",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=140&quality=85&auto=format&fit=max&s=6e75573e90ca859452e8f7517781ac56",
-      "published": "2026-12-23T12:48:31Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-23T12:36:17Z"
     }
   ]
 }
