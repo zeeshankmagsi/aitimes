@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-23T20:00:46Z",
+  "edition": "2026-12-23T21:00:44Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
+      "summary": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
+      "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
+      "published": "2026-12-23T20:14:39Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -134,15 +143,6 @@
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for…",
       "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "image": "",
-      "published": "2026-12-23T17:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Tech",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the…",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
       "published": "2026-12-23T17:00:00Z"
     }
   ]
