@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-22T23:00:44Z",
+  "edition": "2026-12-23T00:00:49Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Google Home received an update in time for Christmas: Here's what's different",
+      "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+      "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+      "image": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg",
+      "published": "2026-12-22T23:29:46Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+      "published": "2026-12-22T23:14:44Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why it's important to regularly clean your Fitbit",
+      "summary": "Your fitness tracker can pick up a ton of bacteria.",
+      "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
+      "published": "2026-12-22T23:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +36,15 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-22T22:54:35Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "image": "https://image.theregister.com/?imageId=5318243&width=800",
+      "published": "2026-12-22T22:48:00Z"
     },
     {
       "source": "Ars Technica",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
       "image": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg",
       "published": "2026-12-22T21:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
-      "published": "2026-12-22T20:54:28Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
-      "summary": "Select paid Claude plans will also get double the usage limit during the holidays.",
-      "link": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Hero-Claude-Opus-5.6-and-Sonnet-5.6.jpg",
-      "published": "2026-12-22T20:31:25Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
-      "published": "2026-12-22T20:30:45Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
-      "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things As a kid in the 90s, a portable CD…",
-      "link": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
-      "image": "https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=22482caa686a6e03e435edba0911b97e",
-      "published": "2026-12-22T20:15:12Z"
     }
   ]
 }
