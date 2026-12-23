@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-23T09:01:04Z",
+  "edition": "2026-12-23T09:59:57Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "published": "2026-12-23T09:57:01Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "The UK's National Physical Laboratory talks sovereignty in timekeeping",
+      "summary": "Brit innovations from a London suburb. And Windows…",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
+      "image": "https://image.theregister.com/?imageId=5317386&width=800",
+      "published": "2026-12-23T09:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -45,6 +63,15 @@
       "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
       "image": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-your-apple-tv/l-intro-1796839912.jpg",
       "published": "2026-12-23T01:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent…",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
+      "published": "2026-12-23T00:48:56Z"
     },
     {
       "source": "BBC News",
@@ -117,33 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
       "published": "2026-12-22T22:30:19Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
-      "published": "2026-12-22T22:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-22T22:00:19Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1025 on Wednesday, Dec. 23.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-22T22:00:05Z"
     }
   ]
 }
