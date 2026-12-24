@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-24T17:44:59Z",
+  "edition": "2026-12-24T18:00:47Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-24T18:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "4 downsides of using solar thermal energy you should know about",
+      "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+      "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+      "image": "https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg",
+      "published": "2026-12-24T17:45:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/symbolgridfeb7connections2026.jpeg",
       "published": "2026-12-24T14:00:03Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile…",
-      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
-      "published": "2026-12-24T14:00:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
-      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-      "image": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg",
-      "published": "2026-12-24T13:55:27Z"
     }
   ]
 }
