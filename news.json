@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-24T20:00:50Z",
+  "edition": "2026-12-24T21:00:47Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do…",
+      "link": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "image": "https://image.theregister.com/?imageId=5284570&width=800",
+      "published": "2026-12-24T19:46:48Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the…",
+      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "image": "https://image.theregister.com/?imageId=254465&width=800",
+      "published": "2026-12-24T19:24:22Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -29,6 +47,15 @@
       "published": "2026-12-24T18:44:38Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five…",
+      "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "image": "https://image.theregister.com/?imageId=1685686&width=800",
+      "published": "2026-12-24T18:28:16Z"
+    },
+    {
       "source": "The Verge",
       "category": "AI",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -54,6 +81,15 @@
       "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
       "image": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=3f3c35de18567bf6594b57ceb89490ad",
       "published": "2026-12-24T17:00:28Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "summary": "Publicly disclosed, but no known exploitation -…",
+      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "image": "https://image.theregister.com/?imageId=5274310&width=800",
+      "published": "2026-12-24T16:48:25Z"
     },
     {
       "source": "BBC News",
@@ -92,6 +128,15 @@
       "published": "2026-12-24T15:45:00Z"
     },
     {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+      "summary": "Teenage trundlebot likes a nap or two, but still sending home the…",
+      "link": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+      "image": "https://image.theregister.com/?imageId=5318414&width=800",
+      "published": "2026-12-24T15:44:00Z"
+    },
+    {
       "source": "The Verge",
       "category": "Science",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
@@ -99,51 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-24T15:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "published": "2026-12-24T15:00:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Thursday, Dec. 24",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Thursday, Dec.…",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-24T14:42:10Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the…",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
-      "published": "2026-12-24T14:01:14Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque…",
-      "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "image": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
-      "published": "2026-12-24T14:00:27Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
-      "summary": "Let’s see how you fared against the nastiest grids of 2026 — and which categories always broke your streak.",
-      "link": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/symbolgridfeb7connections2026.jpeg",
-      "published": "2026-12-24T14:00:03Z"
     }
   ]
 }
