@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-24T00:00:48Z",
+  "edition": "2026-12-24T01:00:44Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+      "summary": "The upgraded AI pendant is clearly aimed at a niche market of wealthy early adopters with money to burn, not the general public.",
+      "link": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Friend-Pendant.jpg",
+      "published": "2026-12-24T00:35:31Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
       "published": "2026-12-23T19:00:10Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader…",
-      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T18:47:35Z"
     }
   ]
 }
