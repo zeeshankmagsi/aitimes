@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-24T10:34:19Z",
+  "edition": "2026-12-24T11:00:50Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2014 on Thursday, Dec. 24, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-24T10:57:26Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 24, #1026",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1026 on Thursday, Dec. 24.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-24-puzzle-1026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-24T10:55:24Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 24, #1292",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1,292 on Thursday, Dec. 24, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-24T10:54:49Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-24T10:50:37Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "link": "https://www.wired.com/review/klh-audio-model-four/",
+      "image": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
+      "published": "2026-12-24T10:45:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -11,22 +56,22 @@
       "published": "2026-12-24T10:30:00Z"
     },
     {
-      "source": "CNET",
+      "source": "The Register",
       "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 24, #1292",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,292 on Thursday, Dec. 24, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-24T10:00:58Z"
+      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+      "summary": "The next in our series of festive database solutions for Christmas present…",
+      "link": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+      "image": "https://image.theregister.com/?imageId=5317688&width=800",
+      "published": "2026-12-24T10:28:00Z"
     },
     {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 2,014 on Thursday, Dec. 24, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-24T10:00:44Z"
+      "source": "The Register",
+      "category": "AI",
+      "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+      "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "image": "https://image.theregister.com/?imageId=5317857&width=800",
+      "published": "2026-12-24T10:03:00Z"
     },
     {
       "source": "The Guardian",
@@ -36,15 +81,6 @@
       "link": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
       "image": "https://i.guim.co.uk/img/media/e585d63eef25383ab9c379e83dcbdbeee5ec5d04/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6868a551ae5d6358f7175abbac689951",
       "published": "2026-12-24T10:00:15Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 24, #1026",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,026 on Thursday, Dec. 24.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-24-puzzle-1026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-24T10:00:13Z"
     },
     {
       "source": "The Guardian",
@@ -83,6 +119,15 @@
       "published": "2026-12-24T10:00:00Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+      "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main…",
+      "link": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+      "image": "https://image.theregister.com/?imageId=5317370&width=800",
+      "published": "2026-12-24T09:30:00Z"
+    },
+    {
       "source": "Engadget",
       "category": "Security",
       "title": "Tesla makes its first Cybercab delivery to an external customer",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
       "image": "https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg",
       "published": "2026-12-24T07:53:55Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was…",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
-      "published": "2026-12-24T07:00:54Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
-      "summary": "The upgraded AI pendant is clearly aimed at a niche market of wealthy early adopters with money to burn, not the general public.",
-      "link": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Friend-Pendant.jpg",
-      "published": "2026-12-24T00:35:31Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-23T23:54:02Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "In Memoriam: Clint Eastwood",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-      "published": "2026-12-23T23:10:59Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 24, #822",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #822 on Thursday, Dec. 24, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-24-puzzle-822/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-23T22:00:37Z"
     }
   ]
 }
