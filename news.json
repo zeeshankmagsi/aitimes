@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-24T16:01:11Z",
+  "edition": "2026-12-24T17:00:47Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "published": "2026-12-24T16:40:54Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Singapore plans charges against Megaspeed",
+      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "image": "https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg",
+      "published": "2026-12-24T16:13:19Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
       "image": "https://image.theregister.com/?imageId=5318396&width=800",
       "published": "2026-12-24T13:18:16Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The popular tablets that are losing software support in 2027",
-      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
-      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
-      "image": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg",
-      "published": "2026-12-24T13:15:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-24T13:08:03Z"
     }
   ]
 }
