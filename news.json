@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-24T13:00:55Z",
+  "edition": "2026-12-24T14:00:50Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+      "summary": "The carrier didn’t ask for a…",
+      "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "image": "https://image.theregister.com/?imageId=5318327&width=800",
+      "published": "2026-12-24T13:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+      "summary": "New Year's Resolution: I will test more stuff before deploying to…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+      "image": "https://image.theregister.com/?imageId=5318396&width=800",
+      "published": "2026-12-24T13:18:16Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The popular tablets that are losing software support in 2027",
+      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
+      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "image": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg",
+      "published": "2026-12-24T13:15:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-24T13:08:03Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "published": "2026-12-24T13:00:41Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -11,12 +56,21 @@
       "published": "2026-12-24T13:00:00Z"
     },
     {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Tech's biggest losers of 2026",
+      "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
+      "link": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
+      "image": "https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg",
+      "published": "2026-12-24T13:00:00Z"
+    },
+    {
       "source": "BBC News",
       "category": "AI",
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "published": "2026-12-24T12:52:12Z"
     },
     {
@@ -52,7 +106,7 @@
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e46/live/2be357a0-ff97-11f1-9dfe-497ae87e6995.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
       "published": "2026-12-24T12:32:00Z"
     },
     {
@@ -90,60 +144,6 @@
       "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
       "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
       "published": "2026-12-24T11:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and…",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975",
-      "published": "2026-12-24T11:27:03Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "The rules of the internet are made by people who show up. You should show up",
-      "summary": "The governance community is welcoming, engaging, and wants your…",
-      "link": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
-      "image": "https://image.theregister.com/?imageId=252933&width=800",
-      "published": "2026-12-24T11:18:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-      "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
-      "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-      "image": "https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg",
-      "published": "2026-12-24T11:05:54Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
-      "published": "2026-12-24T11:02:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-      "published": "2026-12-24T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-      "published": "2026-12-24T11:00:00Z"
     }
   ]
 }
