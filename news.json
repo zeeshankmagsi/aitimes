@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-24T09:00:52Z",
+  "edition": "2026-12-24T10:00:48Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+      "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main…",
+      "link": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+      "image": "https://image.theregister.com/?imageId=5317370&width=800",
+      "published": "2026-12-24T09:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "image": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
+      "published": "2026-12-24T09:29:46Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
       "published": "2026-12-23T21:00:50Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Ways you can improve your Google search results",
-      "summary": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
-      "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
-      "image": "https://www.engadget.com/img/gallery/ways-you-can-improve-your-google-search-results/l-intro-1797517952.jpg",
-      "published": "2026-12-23T21:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
-      "summary": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
-      "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
-      "published": "2026-12-23T20:14:39Z"
     }
   ]
 }
