@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-23T23:00:47Z",
+  "edition": "2026-12-24T00:00:48Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-23T23:54:02Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "published": "2026-12-23T23:10:59Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken…",
+      "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "image": "https://image.theregister.com/?imageId=5318338&width=800",
+      "published": "2026-12-23T22:18:13Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -36,15 +63,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-23T22:00:11Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-23T21:48:33Z"
     },
     {
       "source": "CNET",
@@ -126,24 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-23T18:47:35Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-      "published": "2026-12-23T18:30:32Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker…",
-      "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "image": "https://image.theregister.com/?imageId=5311670&width=800",
-      "published": "2026-12-23T18:29:19Z"
     }
   ]
 }
