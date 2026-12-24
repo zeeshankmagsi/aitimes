@@ -1,14 +1,86 @@
 {
-  "edition": "2026-12-24T10:00:48Z",
+  "edition": "2026-12-24T10:34:19Z",
   "stories": [
     {
-      "source": "The Register",
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "link": "https://www.wired.com/review/pebble-index-01/",
+      "image": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/master/pass/DSC_0808.jpg",
+      "published": "2026-12-24T10:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 24, #1292",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,292 on Thursday, Dec. 24, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-24T10:00:58Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 2,014 on Thursday, Dec. 24, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-24T10:00:44Z"
+    },
+    {
+      "source": "The Guardian",
       "category": "AI",
-      "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-      "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main…",
-      "link": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
-      "image": "https://image.theregister.com/?imageId=5317370&width=800",
-      "published": "2026-12-24T09:30:00Z"
+      "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
+      "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle , sipping the Christmas whisky and ramping up…",
+      "link": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
+      "image": "https://i.guim.co.uk/img/media/e585d63eef25383ab9c379e83dcbdbeee5ec5d04/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6868a551ae5d6358f7175abbac689951",
+      "published": "2026-12-24T10:00:15Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 24, #1026",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,026 on Thursday, Dec. 24.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-24-puzzle-1026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-24T10:00:13Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "40 video games you may have missed in 2026",
+      "summary": "In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems • More on the best culture of 2026 PC Continue reading...",
+      "link": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
+      "image": "https://i.guim.co.uk/img/media/ea9e709fd79b49f0886aff0cc29aaef030dc4e90/613_0_2697_2160/master/2697.jpg?width=140&quality=85&auto=format&fit=max&s=5d6bfc41707cda333e030fe6c5d792fa",
+      "published": "2026-12-24T10:00:04Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "link": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "image": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "published": "2026-12-24T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "published": "2026-12-24T10:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to watch the 2026 NFL Christmas games without cable",
+      "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
+      "link": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+      "image": "https://www.engadget.com/img/gallery/how-to-watch-the-2026-nfl-christmas-games-without-cable/l-intro-1797869857.jpg",
+      "published": "2026-12-24T10:00:00Z"
     },
     {
       "source": "Engadget",
@@ -65,15 +137,6 @@
       "published": "2026-12-23T23:10:59Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Developers share 3 ways to keep your AI agents from going rogue",
-      "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken…",
-      "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-      "image": "https://image.theregister.com/?imageId=5318338&width=800",
-      "published": "2026-12-23T22:18:13Z"
-    },
-    {
       "source": "CNET",
       "category": "Tech",
       "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 24, #822",
@@ -81,69 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-24-puzzle-822/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
       "published": "2026-12-23T22:00:37Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 24, #1026",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1026 on Thursday, Dec. 24.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-24-puzzle-1026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-23T22:00:12Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2014 on Thursday, Dec. 24, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-23T22:00:11Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 24, #1292",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1292 on Thursday, Dec. 24, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-23T22:00:11Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "California Weighs $2.5M Waymo Fine Over Transporting Minors",
-      "summary": "State regulators say Waymo has run afoul of rules prohibiting robotaxi trips for unaccompanied riders under 18.",
-      "link": "https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ace52b13-e59e-44ee-b68d-dcfa84f01798.png",
-      "published": "2026-12-23T21:41:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the…",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T21:40:44Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its…",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-23T21:09:22Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
-      "published": "2026-12-23T21:00:50Z"
     }
   ]
 }
