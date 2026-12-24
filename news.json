@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-24T17:00:47Z",
+  "edition": "2026-12-24T17:44:59Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the…",
+      "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "image": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=3f3c35de18567bf6594b57ceb89490ad",
+      "published": "2026-12-24T17:00:28Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "summary": "Publicly disclosed, but no known exploitation -…",
+      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "image": "https://image.theregister.com/?imageId=5274310&width=800",
+      "published": "2026-12-24T16:48:25Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
       "image": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg",
       "published": "2026-12-24T13:55:27Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "summary": "The carrier didn’t ask for a…",
-      "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "image": "https://image.theregister.com/?imageId=5318327&width=800",
-      "published": "2026-12-24T13:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "summary": "New Year's Resolution: I will test more stuff before deploying to…",
-      "link": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "image": "https://image.theregister.com/?imageId=5318396&width=800",
-      "published": "2026-12-24T13:18:16Z"
     }
   ]
 }
