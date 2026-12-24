@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-24T14:00:50Z",
+  "edition": "2026-12-24T15:00:46Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Thursday, Dec. 24",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Thursday, Dec.…",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-24T14:42:10Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the…",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+      "published": "2026-12-24T14:01:14Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque…",
+      "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "image": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
+      "published": "2026-12-24T14:00:27Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
+      "summary": "Let’s see how you fared against the nastiest grids of 2026 — and which categories always broke your streak.",
+      "link": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/symbolgridfeb7connections2026.jpeg",
+      "published": "2026-12-24T14:00:03Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile…",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
+      "published": "2026-12-24T14:00:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
+      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "image": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg",
+      "published": "2026-12-24T13:55:27Z"
+    },
     {
       "source": "The Register",
       "category": "Security",
@@ -90,60 +144,6 @@
       "link": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
       "image": "https://image.theregister.com/?imageId=5316892&width=800",
       "published": "2026-12-24T12:39:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR…",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-24T12:34:55Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-24T12:32:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
-      "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
-      "published": "2026-12-24T12:00:22Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
-      "published": "2026-12-24T12:00:10Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in…",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-24T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
-      "published": "2026-12-24T11:30:00Z"
     }
   ]
 }
