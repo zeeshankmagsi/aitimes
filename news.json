@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-24T08:00:46Z",
+  "edition": "2026-12-24T09:00:52Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "image": "https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg",
+      "published": "2026-12-24T07:53:55Z"
+    },
     {
       "source": "The Guardian",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
       "published": "2026-12-23T20:14:39Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "LG is updating the webOS home screen for 2027",
-      "summary": "The new LG webOS Home puts content (and personalized recommendations) first.",
-      "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "image": "https://www.engadget.com/img/gallery/lg-is-updating-the-webos-home-screen-for-2027/l-intro-1798054790.jpg",
-      "published": "2026-12-23T19:40:41Z"
     }
   ]
 }
