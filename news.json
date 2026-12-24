@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-24T18:00:47Z",
+  "edition": "2026-12-24T19:00:44Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's…",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+      "published": "2026-12-24T18:44:38Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
       "image": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
       "published": "2026-12-24T14:00:27Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
-      "summary": "Let’s see how you fared against the nastiest grids of 2026 — and which categories always broke your streak.",
-      "link": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/symbolgridfeb7connections2026.jpeg",
-      "published": "2026-12-24T14:00:03Z"
     }
   ]
 }
