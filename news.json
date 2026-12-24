@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-24T22:00:43Z",
+  "edition": "2026-12-24T22:55:23Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015",
+      "summary": "Get spoiler-free hints for NYT Wordle No. 2,015 on Friday, Dec. 25, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-24T22:00:24Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,027 on Friday, Dec. 25, plus yesterday’s answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-24T22:00:23Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,293 on Friday, Dec. 25, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-24T22:00:23Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
       "published": "2026-12-24T16:40:54Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Singapore plans charges against Megaspeed",
-      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
-      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
-      "image": "https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg",
-      "published": "2026-12-24T16:13:19Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Congress Passes Bill Banning Death and War Bets on Prediction Markets",
-      "summary": "The bill is still waiting for President Donald Trump’s signature.",
-      "link": "https://www.cnet.com/news/politics/congress-passes-bill-banning-death-and-war-bets-on-prediction-markets/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/unnamed_4101e1.webp",
-      "published": "2026-12-24T15:45:36Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
-      "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-      "image": "https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg",
-      "published": "2026-12-24T15:45:00Z"
     }
   ]
 }
