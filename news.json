@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-25T08:00:42Z",
+  "edition": "2026-12-25T09:00:43Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "summary": "God rest ye merry gentlemen. Until…",
+      "link": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "image": "https://image.theregister.com/?imageId=5316966&width=800",
+      "published": "2026-12-25T08:31:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-24T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "4 downsides of using solar thermal energy you should know about",
-      "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
-      "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
-      "image": "https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg",
-      "published": "2026-12-24T17:45:00Z"
     }
   ]
 }
