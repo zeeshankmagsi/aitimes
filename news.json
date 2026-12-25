@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-25T14:00:44Z",
+  "edition": "2026-12-25T15:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "published": "2026-12-25T14:01:20Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
+      "summary": "AI chatbots are useful for almost anything, which makes it easy to share too much. These tips can help.",
+      "link": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/07154784-c326-4d88-9202-92e1f414b89e.jpg",
+      "published": "2026-12-25T14:00:28Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -27,15 +45,6 @@
       "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-25T13:00:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
-      "published": "2026-12-25T12:50:42Z"
     },
     {
       "source": "The Guardian",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
       "image": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
       "published": "2026-12-25T10:00:49Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "This Is What a Quantum Guitar Sounds Like",
-      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-      "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
-      "published": "2026-12-25T10:00:00Z"
     }
   ]
 }
