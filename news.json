@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-25T21:00:47Z",
+  "edition": "2026-12-25T22:00:55Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
+      "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg",
+      "published": "2026-12-25T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
       "published": "2026-12-25T11:00:28Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
-      "published": "2026-12-25T11:00:00Z"
     }
   ]
 }
