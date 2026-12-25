@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-25T06:00:47Z",
+  "edition": "2026-12-25T07:00:42Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled,…",
+      "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+      "published": "2026-12-25T06:00:45Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
       "image": "https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg",
       "published": "2026-12-24T17:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the…",
-      "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-      "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=140&quality=85&auto=format&fit=max&s=2037cf093b61446ddf02ddb4cfad9e98",
-      "published": "2026-12-24T17:00:28Z"
     }
   ]
 }
