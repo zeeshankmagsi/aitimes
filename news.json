@@ -1,14 +1,41 @@
 {
-  "edition": "2026-12-25T10:00:47Z",
+  "edition": "2026-12-25T10:33:38Z",
   "stories": [
     {
-      "source": "The Register",
+      "source": "WIRED",
       "category": "Tech",
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "summary": "God rest ye merry gentlemen. Until…",
-      "link": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "image": "https://image.theregister.com/?imageId=5316966&width=800",
-      "published": "2026-12-25T08:31:00Z"
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "published": "2026-12-25T10:30:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For…",
+      "link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+      "image": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
+      "published": "2026-12-25T10:00:49Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+      "published": "2026-12-25T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.…",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "image": "",
+      "published": "2026-12-25T10:00:00Z"
     },
     {
       "source": "The Guardian",
@@ -83,24 +110,6 @@
       "published": "2026-12-24T21:00:00Z"
     },
     {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do…",
-      "link": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "image": "https://image.theregister.com/?imageId=5284570&width=800",
-      "published": "2026-12-24T19:46:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the…",
-      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "image": "https://image.theregister.com/?imageId=254465&width=800",
-      "published": "2026-12-24T19:24:22Z"
-    },
-    {
       "source": "CNET",
       "category": "AI",
       "title": "You Don’t Need AI to Fix Your Stupid Smart TV",
@@ -126,15 +135,6 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
       "published": "2026-12-24T18:44:38Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "summary": "Oh, you thought this was good news for memory pricing? Check back in three to five…",
-      "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "image": "https://image.theregister.com/?imageId=1685686&width=800",
-      "published": "2026-12-24T18:28:16Z"
     },
     {
       "source": "The Verge",
