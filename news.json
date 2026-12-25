@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-25T11:00:42Z",
+  "edition": "2026-12-25T12:00:49Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th…",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-25T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "published": "2026-12-25T11:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "X's free users can now post long-form articles",
+      "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
+      "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+      "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
+      "published": "2026-12-25T11:02:53Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "published": "2026-12-25T11:00:28Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+      "published": "2026-12-25T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "published": "2026-12-25T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -90,60 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-24T22:00:24Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,027 on Friday, Dec. 25, plus yesterday’s answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-24T22:00:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,293 on Friday, Dec. 25, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-24T22:00:23Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "4 new Tesla models making their debut in 2027",
-      "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
-      "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "image": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg",
-      "published": "2026-12-24T21:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "summary": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do…",
-      "link": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "image": "https://image.theregister.com/?imageId=5284570&width=800",
-      "published": "2026-12-24T19:46:48Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the…",
-      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "image": "https://image.theregister.com/?imageId=254465&width=800",
-      "published": "2026-12-24T19:24:22Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "You Don’t Need AI to Fix Your Stupid Smart TV",
-      "summary": "Features like ads and tracking in TV interfaces are annoying, but AI is not the answer.",
-      "link": "https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Dont-Use-AI-for-Googl-TV-Malte-Mueller-Tfilm.jpg",
-      "published": "2026-12-24T18:58:14Z"
     }
   ]
 }
