@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-25T13:00:44Z",
+  "edition": "2026-12-25T14:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
+      "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "image": "https://www.engadget.com/img/gallery/5-ways-apples-accessibility-features-have-updated-with-ios-27/l-intro-1797282668.jpg",
+      "published": "2026-12-25T13:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "A Foolproof Formula for Air Frying Almost Anything",
+      "summary": "Most oven recipes will work for your air fryer once you adjust the temperature and cooking time.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-adapt-any-recipe-for-the-air-fryer/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/fbbd2748-a52b-41f2-ba05-79adb61f02f5.jpg",
+      "published": "2026-12-25T13:00:21Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
       "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
       "published": "2026-12-25T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio.…",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "image": "",
-      "published": "2026-12-25T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "summary": "God rest ye merry gentlemen. Until…",
-      "link": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "image": "https://image.theregister.com/?imageId=5316966&width=800",
-      "published": "2026-12-25T08:31:00Z"
     }
   ]
 }
