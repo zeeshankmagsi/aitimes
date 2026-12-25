@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-25T05:00:46Z",
+  "edition": "2026-12-25T06:00:47Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about…",
+      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
+      "published": "2026-12-25T05:00:45Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Experience: I turned myself into a human chatbot",
+      "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "image": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=140&quality=85&auto=format&fit=max&s=e1636828c4400f89491cfb9bd9d9b9da",
+      "published": "2026-12-25T05:00:44Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
       "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=140&quality=85&auto=format&fit=max&s=2037cf093b61446ddf02ddb4cfad9e98",
       "published": "2026-12-24T17:00:28Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "summary": "Publicly disclosed, but no known exploitation -…",
-      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "image": "https://image.theregister.com/?imageId=5274310&width=800",
-      "published": "2026-12-24T16:48:25Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "published": "2026-12-24T16:40:54Z"
     }
   ]
 }
