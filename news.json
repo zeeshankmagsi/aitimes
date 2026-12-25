@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-25T15:00:46Z",
+  "edition": "2026-12-25T16:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "image": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg",
+      "published": "2026-12-25T15:45:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in…",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+      "published": "2026-12-25T15:10:36Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
       "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
       "published": "2026-12-25T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
-      "published": "2026-12-25T10:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-      "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year. For…",
-      "link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
-      "image": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
-      "published": "2026-12-25T10:00:49Z"
     }
   ]
 }
