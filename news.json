@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-25T17:46:19Z",
+  "edition": "2026-12-25T18:00:50Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+      "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg",
+      "published": "2026-12-25T17:45:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -134,15 +143,6 @@
       "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
       "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
       "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
-      "published": "2026-12-25T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
       "published": "2026-12-25T11:00:00Z"
     }
   ]
