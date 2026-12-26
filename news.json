@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T01:00:52Z",
+  "edition": "2026-12-26T02:00:42Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 26, #2016",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2016 on Saturday, Dec. 26, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-26-puzzle-2016/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-26T01:19:57Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
       "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
       "published": "2026-12-25T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-      "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
-      "published": "2026-12-25T11:15:00Z"
     }
   ]
 }
