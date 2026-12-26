@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-25T23:00:47Z",
+  "edition": "2026-12-26T00:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
+      "summary": "As the series passes the halfway mark for its final season, what would an ideal future look like for Uncle Clifford?",
+      "link": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/pvalley-season-3-unc-clifford-lil-murda.jpg",
+      "published": "2026-12-25T23:00:14Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
       "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
       "published": "2026-12-25T11:02:53Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary": "This holiday season, give the gift of repairability.",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "published": "2026-12-25T11:00:28Z"
     }
   ]
 }
