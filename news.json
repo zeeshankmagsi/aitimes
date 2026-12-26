@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-26T14:00:53Z",
+  "edition": "2026-12-26T15:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What do your phone's service bars actually mean?",
+      "summary": "Two phones on the same carrier can report very different readings, and a fancy new badge doesn't always deliver what it promises. Here's how to sort it out.",
+      "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+      "image": "https://www.engadget.com/img/gallery/what-do-your-phones-service-bars-actually-mean/l-intro-1797612356.jpg",
+      "published": "2026-12-26T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+      "summary": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances.",
+      "link": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
+      "image": "https://www.engadget.com/img/gallery/8-types-of-home-appliances-you-can-power-with-a-3000-watt-hour-solar-generator/l-intro-1797827794.jpg",
+      "published": "2026-12-26T14:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Think twice before letting your phone or laptop batteries fully discharge",
+      "summary": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
+      "link": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
+      "image": "https://www.engadget.com/img/gallery/think-twice-before-letting-your-phone-or-laptop-batteries-fully-discharge/l-intro-1797844109.jpg",
+      "published": "2026-12-26T14:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
       "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
       "published": "2026-12-26T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-      "published": "2026-12-26T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Prediction Markets Are Ruining Reality TV",
-      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
-      "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-      "image": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
-      "published": "2026-12-26T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-      "published": "2026-12-26T10:30:00Z"
     }
   ]
 }
