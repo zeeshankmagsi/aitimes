@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-26T13:00:45Z",
+  "edition": "2026-12-26T14:00:53Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "6 changes coming to Android phones in 2027",
+      "summary": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.",
+      "link": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+      "image": "https://www.engadget.com/img/gallery/6-changes-coming-to-android-phones-in-2027/l-intro-1797535646.jpg",
+      "published": "2026-12-26T13:45:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+      "summary": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.",
+      "link": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
+      "published": "2026-12-26T13:32:07Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
+      "link": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "image": "",
+      "published": "2026-12-26T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Which smart glasses have the best battery life?",
+      "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
+      "link": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+      "image": "https://www.engadget.com/img/gallery/which-smart-glasses-have-the-best-battery-life/l-intro-1797857564.jpg",
+      "published": "2026-12-26T13:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "6 surprising things you can do with your Ring camera",
+      "summary": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.",
+      "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
+      "image": "https://www.engadget.com/img/gallery/6-surprising-things-you-can-do-with-your-ring-camera/l-intro-1797516511.jpg",
+      "published": "2026-12-26T13:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.…",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
+      "published": "2026-12-26T13:00:23Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
+      "summary": "New phones may be getting pricier, but longer lifespans for your current phones could save you money in a different way.",
+      "link": "https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/a3a3e053-751c-4823-908a-4249649b72c8.jpg",
+      "published": "2026-12-26T13:00:13Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -81,69 +144,6 @@
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
       "published": "2026-12-26T10:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
-      "published": "2026-12-26T10:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 26, #2016",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2016 on Saturday, Dec. 26, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-26-puzzle-2016/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-26T10:03:09Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1028 on Saturday, Dec. 26.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-26-puzzle-1028/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-26T10:01:42Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-      "link": "https://www.wired.com/story/att-vs-tmobile/",
-      "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
-      "published": "2026-12-26T10:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-      "published": "2026-12-26T10:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Saturday, Dec. 26",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Saturday, Dec. 26.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-26T09:54:32Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Saturday, Dec. 26, #1294",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1294 on Saturday, Dec. 26, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-26-puzzle-1294/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-26T09:53:28Z"
     }
   ]
 }
