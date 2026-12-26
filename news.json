@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T22:00:45Z",
+  "edition": "2026-12-26T23:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 things to consider when buying a new Samsung phone",
+      "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
+      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
+      "published": "2026-12-26T22:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
       "image": "https://www.engadget.com/img/gallery/the-one-ui-9-security-settings-you-may-want-to-have-on/l-intro-1796837441.jpg",
       "published": "2026-12-26T18:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-      "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
-      "link": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
-      "image": "https://www.engadget.com/img/gallery/why-doesnt-spacexs-starship-rocket-have-landing-legs/l-intro-1797353302.jpg",
-      "published": "2026-12-26T18:30:00Z"
     }
   ]
 }
