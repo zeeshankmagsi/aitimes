@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T00:00:45Z",
+  "edition": "2026-12-26T01:00:52Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "published": "2026-12-26T00:15:05Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
       "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
       "published": "2026-12-25T11:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "X's free users can now post long-form articles",
-      "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
-      "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-      "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
-      "published": "2026-12-25T11:02:53Z"
     }
   ]
 }
