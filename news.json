@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-26T20:00:46Z",
+  "edition": "2026-12-26T20:54:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is the most powerful handheld PC in 2026?",
+      "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
+      "link": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
+      "image": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg",
+      "published": "2026-12-26T20:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+      "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg",
+      "published": "2026-12-26T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "These older iPad models are less likely to update in 2027",
+      "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+      "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+      "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
+      "published": "2026-12-26T20:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/",
       "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-hdmi-cable-really-matter/l-intro-1797444171.jpg",
       "published": "2026-12-26T17:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "15 weird and rare phones you've probably never heard of",
-      "summary": "Before phone design was so standardized, we saw a lot of crazy devices that had unique features and designs.",
-      "link": "https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/",
-      "image": "https://www.engadget.com/img/gallery/15-weird-and-rare-phones-youve-probably-never-heard-of/l-intro-1797531697.jpg",
-      "published": "2026-12-26T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "How much electricity can a 6kW solar power system produce for your home?",
-      "summary": "You have helpful tools at your disposal to understand the level of output to expect from a 6kW solar array and how much you can actually use.",
-      "link": "https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/",
-      "image": "https://www.engadget.com/img/gallery/how-much-electricity-can-a-6kw-solar-power-system-produce-for-your-home/l-intro-1797374635.jpg",
-      "published": "2026-12-26T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Protect your phone's SIM card in only a few simple steps",
-      "summary": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
-      "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
-      "image": "https://www.engadget.com/img/gallery/protect-your-phones-sim-card-in-only-a-few-simple-steps/l-intro-1797444528.jpg",
-      "published": "2026-12-26T17:00:00Z"
     }
   ]
 }
