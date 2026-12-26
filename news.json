@@ -1,14 +1,59 @@
 {
-  "edition": "2026-12-26T11:00:52Z",
+  "edition": "2026-12-26T12:00:41Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-26T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+      "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+      "image": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
+      "published": "2026-12-26T11:31:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political…",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=21ac8c697509f22ff79f7610c9f98ade",
+      "published": "2026-12-26T11:00:22Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
-      "published": "2026-12-26T10:30:00Z"
+      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+      "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+      "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
+      "published": "2026-12-26T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
+      "published": "2026-12-26T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Prediction Markets Are Ruining Reality TV",
+      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+      "link": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+      "image": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
+      "published": "2026-12-26T11:00:00Z"
     },
     {
       "source": "WIRED",
@@ -17,6 +62,15 @@
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "published": "2026-12-26T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
       "published": "2026-12-26T10:30:00Z"
     },
     {
@@ -83,67 +137,13 @@
       "published": "2026-12-26T09:45:24Z"
     },
     {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
-      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building…",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
-      "published": "2026-12-26T08:08:11Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the…",
-      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
-      "published": "2026-12-26T08:00:16Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-      "published": "2026-12-26T00:15:05Z"
-    },
-    {
-      "source": "CNET",
+      "source": "The Register",
       "category": "Tech",
-      "title": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
-      "summary": "As the series passes the halfway mark for its final season, what would an ideal future look like for Uncle Clifford?",
-      "link": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/pvalley-season-3-unc-clifford-lil-murda.jpg",
-      "published": "2026-12-25T23:00:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
-      "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg",
-      "published": "2026-12-25T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-      "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg",
-      "published": "2026-12-25T17:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on…",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-      "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
-      "published": "2026-12-25T17:30:01Z"
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "image": "https://image.theregister.com/?imageId=5308699&width=800",
+      "published": "2026-12-26T08:32:00Z"
     }
   ]
 }
