@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T12:00:41Z",
+  "edition": "2026-12-26T13:00:45Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-26T13:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -8,6 +17,15 @@
       "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
       "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-26T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+      "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
       "published": "2026-12-26T12:00:00Z"
     },
     {
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-26-puzzle-1294/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-26T09:53:28Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #824 on Saturday, Dec. 26, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-26-puzzle-824/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-26T09:45:24Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "If you must vibe code, here are some projects we'd like to see",
-      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-      "image": "https://image.theregister.com/?imageId=5308699&width=800",
-      "published": "2026-12-26T08:32:00Z"
     }
   ]
 }
