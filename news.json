@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-26T21:00:51Z",
+  "edition": "2026-12-26T22:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Apple will let you customize its products — here's how to do it",
+      "summary": "Which Apple items can you get engraved?",
+      "link": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+      "image": "https://www.engadget.com/img/gallery/apple-will-let-you-customize-its-products-heres-how-to-do-it/l-intro-1797601947.jpg",
+      "published": "2026-12-26T22:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
+      "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg",
+      "published": "2026-12-26T21:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+      "summary": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
+      "link": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg",
+      "published": "2026-12-26T21:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 of the most valuable vintage gadgets ever sold",
+      "summary": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
+      "link": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg",
+      "published": "2026-12-26T21:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
       "image": "https://www.engadget.com/img/gallery/why-doesnt-spacexs-starship-rocket-have-landing-legs/l-intro-1797353302.jpg",
       "published": "2026-12-26T18:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 apps we wish we could use with Android Auto",
-      "summary": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
-      "link": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
-      "image": "https://www.engadget.com/img/gallery/6-apps-we-wish-we-could-use-with-android-auto/l-intro-1797441062.jpg",
-      "published": "2026-12-26T18:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "You can turn your smartphone into a satellite phone — here's how",
-      "summary": "Recent iPhones and some Android devices offer satellite features.",
-      "link": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
-      "image": "",
-      "published": "2026-12-26T18:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Some of our favorite gadgets serve an extra purpose in winter",
-      "summary": "Wear over-ear headphones and break out your styluses this holiday season.",
-      "link": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
-      "image": "https://www.engadget.com/img/gallery/some-of-our-favorite-gadgets-serve-an-extra-purpose-in-winter/l-intro-1797367871.jpg",
-      "published": "2026-12-26T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The simple reason your iPhone's Notification swipe isn't working",
-      "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
-      "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
-      "image": "https://www.engadget.com/img/gallery/the-simple-reason-your-iphones-notification-swipe-isnt-working/l-intro-1797435204.jpg",
-      "published": "2026-12-26T17:45:00Z"
     }
   ]
 }
