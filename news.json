@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-26T16:25:34Z",
+  "edition": "2026-12-26T17:00:50Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The meaning of the briefcase icon on your Android phone",
+      "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
+      "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+      "image": "https://www.engadget.com/img/gallery/the-meaning-of-the-briefcase-icon-on-your-android-phone/l-intro-1796920399.jpg",
+      "published": "2026-12-26T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Avoid this costly mistake when buying an external SSD",
+      "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
+      "link": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+      "image": "https://www.engadget.com/img/gallery/avoid-this-costly-mistake-when-buying-an-external-ssd/l-intro-1796847254.jpg",
+      "published": "2026-12-26T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
+      "summary": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it.",
+      "link": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
+      "image": "https://www.engadget.com/img/gallery/your-wear-os-smartwatch-can-use-your-phone-to-save-battery-when-finding-your-location/l-intro-1797513042.jpg",
+      "published": "2026-12-26T16:15:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
       "image": "https://www.engadget.com/img/gallery/6-changes-coming-to-android-phones-in-2027/l-intro-1797535646.jpg",
       "published": "2026-12-26T13:45:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
-      "summary": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.",
-      "link": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
-      "published": "2026-12-26T13:32:07Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
-      "summary": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
-      "link": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
-      "image": "",
-      "published": "2026-12-26T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Which smart glasses have the best battery life?",
-      "summary": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
-      "link": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
-      "image": "https://www.engadget.com/img/gallery/which-smart-glasses-have-the-best-battery-life/l-intro-1797857564.jpg",
-      "published": "2026-12-26T13:15:00Z"
     }
   ]
 }
