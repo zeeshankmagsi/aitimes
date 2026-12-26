@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-26T08:00:45Z",
+  "edition": "2026-12-26T09:00:48Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "image": "https://image.theregister.com/?imageId=5308699&width=800",
+      "published": "2026-12-26T08:32:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building…",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
+      "published": "2026-12-26T08:08:11Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the…",
+      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
+      "published": "2026-12-26T08:00:16Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -83,6 +110,15 @@
       "published": "2026-12-25T17:45:00Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on…",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+      "published": "2026-12-25T17:30:01Z"
+    },
+    {
       "source": "Engadget",
       "category": "AI",
       "title": "Common reasons your iPhone battery can drain while charging",
@@ -108,42 +144,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "published": "2026-12-25T14:01:20Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
-      "summary": "AI chatbots are useful for almost anything, which makes it easy to share too much. These tips can help.",
-      "link": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/07154784-c326-4d88-9202-92e1f414b89e.jpg",
-      "published": "2026-12-25T14:00:28Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
-      "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "image": "https://www.engadget.com/img/gallery/5-ways-apples-accessibility-features-have-updated-with-ios-27/l-intro-1797282668.jpg",
-      "published": "2026-12-25T13:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "A Foolproof Formula for Air Frying Almost Anything",
-      "summary": "Most oven recipes will work for your air fryer once you adjust the temperature and cooking time.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-adapt-any-recipe-for-the-air-fryer/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/fbbd2748-a52b-41f2-ba05-79adb61f02f5.jpg",
-      "published": "2026-12-25T13:00:21Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\"…",
-      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-25T13:00:00Z"
     }
   ]
 }
