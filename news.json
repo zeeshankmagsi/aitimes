@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-26T17:00:50Z",
+  "edition": "2026-12-26T18:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The simple reason your iPhone's Notification swipe isn't working",
+      "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
+      "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
+      "image": "https://www.engadget.com/img/gallery/the-simple-reason-your-iphones-notification-swipe-isnt-working/l-intro-1797435204.jpg",
+      "published": "2026-12-26T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Does the color of your HDMI cable really matter?",
+      "summary": "Think an HDMI cable's color tells you its speed? It doesn't. Here are the specs, lengths and materials that actually matter when cable shopping.",
+      "link": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/",
+      "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-hdmi-cable-really-matter/l-intro-1797444171.jpg",
+      "published": "2026-12-26T17:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "15 weird and rare phones you've probably never heard of",
+      "summary": "Before phone design was so standardized, we saw a lot of crazy devices that had unique features and designs.",
+      "link": "https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/",
+      "image": "https://www.engadget.com/img/gallery/15-weird-and-rare-phones-youve-probably-never-heard-of/l-intro-1797531697.jpg",
+      "published": "2026-12-26T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "How much electricity can a 6kW solar power system produce for your home?",
+      "summary": "You have helpful tools at your disposal to understand the level of output to expect from a 6kW solar array and how much you can actually use.",
+      "link": "https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/",
+      "image": "https://www.engadget.com/img/gallery/how-much-electricity-can-a-6kw-solar-power-system-produce-for-your-home/l-intro-1797374635.jpg",
+      "published": "2026-12-26T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Protect your phone's SIM card in only a few simple steps",
+      "summary": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
+      "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+      "image": "https://www.engadget.com/img/gallery/protect-your-phones-sim-card-in-only-a-few-simple-steps/l-intro-1797444528.jpg",
+      "published": "2026-12-26T17:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
       "image": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
       "published": "2026-12-26T15:00:24Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your USB ports stop working after your PC wakes from sleep",
-      "summary": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
-      "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
-      "image": "https://www.engadget.com/img/gallery/why-your-usb-ports-stop-working-after-your-pc-wakes-from-sleep/l-intro-1797605259.jpg",
-      "published": "2026-12-26T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What do your phone's service bars actually mean?",
-      "summary": "Two phones on the same carrier can report very different readings, and a fancy new badge doesn't always deliver what it promises. Here's how to sort it out.",
-      "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
-      "image": "https://www.engadget.com/img/gallery/what-do-your-phones-service-bars-actually-mean/l-intro-1797612356.jpg",
-      "published": "2026-12-26T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
-      "summary": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances.",
-      "link": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
-      "image": "https://www.engadget.com/img/gallery/8-types-of-home-appliances-you-can-power-with-a-3000-watt-hour-solar-generator/l-intro-1797827794.jpg",
-      "published": "2026-12-26T14:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Think twice before letting your phone or laptop batteries fully discharge",
-      "summary": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
-      "link": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
-      "image": "https://www.engadget.com/img/gallery/think-twice-before-letting-your-phone-or-laptop-batteries-fully-discharge/l-intro-1797844109.jpg",
-      "published": "2026-12-26T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 changes coming to Android phones in 2027",
-      "summary": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.",
-      "link": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
-      "image": "https://www.engadget.com/img/gallery/6-changes-coming-to-android-phones-in-2027/l-intro-1797535646.jpg",
-      "published": "2026-12-26T13:45:00Z"
     }
   ]
 }
