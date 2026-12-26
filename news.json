@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T20:54:48Z",
+  "edition": "2026-12-26T21:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How Fitbits Have Changed From 2009 Vs 2026",
+      "summary": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
+      "link": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
+      "published": "2026-12-26T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
       "image": "https://www.engadget.com/img/gallery/the-simple-reason-your-iphones-notification-swipe-isnt-working/l-intro-1797435204.jpg",
       "published": "2026-12-26T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Does the color of your HDMI cable really matter?",
-      "summary": "Think an HDMI cable's color tells you its speed? It doesn't. Here are the specs, lengths and materials that actually matter when cable shopping.",
-      "link": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/",
-      "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-hdmi-cable-really-matter/l-intro-1797444171.jpg",
-      "published": "2026-12-26T17:30:00Z"
     }
   ]
 }
