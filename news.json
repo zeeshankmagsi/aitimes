@@ -1,6 +1,69 @@
 {
-  "edition": "2026-12-26T15:00:51Z",
+  "edition": "2026-12-26T16:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
+      "summary": "According to Counterpoint Research, you can expect to see a lot more phones with refurbished memory components next year.",
+      "link": "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/",
+      "image": "https://www.engadget.com/img/gallery/your-2027-phone-may-have-refurbished-parts-thanks-to-a-cost-cutting-trick/l-intro-1798299092.jpg",
+      "published": "2026-12-26T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The pros and cons of using smart heaters to warm up your home",
+      "summary": "Before you invest in one to heat your home, consider what a smart heater can and can't do, and what limitations your home itself may bring to the equation.",
+      "link": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-smart-heaters-to-warm-up-your-home/l-intro-1797548186.jpg",
+      "published": "2026-12-26T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+      "summary": "Firefox is a more private alternative to Chrome, especially once you configure its many options to go beyond the defaults.",
+      "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+      "image": "https://www.engadget.com/img/gallery/firefox-is-more-secure-and-private-than-chrome-with-these-8-tweaks/l-intro-1797448752.jpg",
+      "published": "2026-12-26T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The most helpful updates in Windows 11's December patch",
+      "summary": "Skipping the slow parts of your PC is the goal this time. Here's where the latest Windows 11 patch saves you clicks and seconds, and where it still falls short.",
+      "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+      "image": "https://www.engadget.com/img/gallery/the-most-helpful-updates-in-windows-11s-december-patch/l-intro-1797608583.jpg",
+      "published": "2026-12-26T15:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+      "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV to slob out with…",
+      "link": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+      "image": "https://i.guim.co.uk/img/media/6d9311ca9dc8097a7482a5de1154df86976f0f41/0_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=2666efde7cadd9e76a50a7a47223363d",
+      "published": "2026-12-26T15:00:25Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+      "summary": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their…",
+      "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "image": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
+      "published": "2026-12-26T15:00:24Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your USB ports stop working after your PC wakes from sleep",
+      "summary": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
+      "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
+      "image": "https://www.engadget.com/img/gallery/why-your-usb-ports-stop-working-after-your-pc-wakes-from-sleep/l-intro-1797605259.jpg",
+      "published": "2026-12-26T15:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -81,69 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
       "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
       "published": "2026-12-26T13:00:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
-      "summary": "New phones may be getting pricier, but longer lifespans for your current phones could save you money in a different way.",
-      "link": "https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/a3a3e053-751c-4823-908a-4249649b72c8.jpg",
-      "published": "2026-12-26T13:00:13Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump…",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-26T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.…",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-26T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-      "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-      "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
-      "published": "2026-12-26T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-      "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-      "image": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
-      "published": "2026-12-26T11:31:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political…",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=21ac8c697509f22ff79f7610c9f98ade",
-      "published": "2026-12-26T11:00:22Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
-      "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-      "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
-      "published": "2026-12-26T11:00:00Z"
     }
   ]
 }
