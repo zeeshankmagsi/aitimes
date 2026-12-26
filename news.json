@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-26T19:00:45Z",
+  "edition": "2026-12-26T20:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+      "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
+      "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+      "image": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg",
+      "published": "2026-12-26T20:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The risks of using old lithium-ion batteries you should know about",
+      "summary": "Batteries don't last forever.",
+      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
+      "image": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg",
+      "published": "2026-12-26T19:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Your Roku got some nifty new features in October 2026",
+      "summary": "The update started rolling out widely this fall.",
+      "link": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
+      "image": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg",
+      "published": "2026-12-26T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
+      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+      "image": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg",
+      "published": "2026-12-26T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How Brick is supposed to help stop you from doomscrolling",
+      "summary": "For when those screen time apps just aren't cutting it.",
+      "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
+      "image": "https://www.engadget.com/img/gallery/how-brick-is-supposed-to-help-stop-you-from-doomscrolling/l-intro-1796921594.jpg",
+      "published": "2026-12-26T19:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
       "image": "https://www.engadget.com/img/gallery/protect-your-phones-sim-card-in-only-a-few-simple-steps/l-intro-1797444528.jpg",
       "published": "2026-12-26T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The meaning of the briefcase icon on your Android phone",
-      "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
-      "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
-      "image": "https://www.engadget.com/img/gallery/the-meaning-of-the-briefcase-icon-on-your-android-phone/l-intro-1796920399.jpg",
-      "published": "2026-12-26T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Avoid this costly mistake when buying an external SSD",
-      "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
-      "link": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
-      "image": "https://www.engadget.com/img/gallery/avoid-this-costly-mistake-when-buying-an-external-ssd/l-intro-1796847254.jpg",
-      "published": "2026-12-26T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
-      "summary": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it.",
-      "link": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
-      "image": "https://www.engadget.com/img/gallery/your-wear-os-smartwatch-can-use-your-phone-to-save-battery-when-finding-your-location/l-intro-1797513042.jpg",
-      "published": "2026-12-26T16:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The year the big tech backlash got real",
-      "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were…",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
-      "published": "2026-12-26T16:00:26Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
-      "summary": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.",
-      "link": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
-      "image": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/l-intro-1797518154.jpg",
-      "published": "2026-12-26T16:00:00Z"
     }
   ]
 }
