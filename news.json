@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-27T13:00:45Z",
+  "edition": "2026-12-27T14:00:42Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest…",
+      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+      "published": "2026-12-27T14:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Android XR is more than just headsets and glasses",
+      "summary": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
+      "link": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "image": "https://www.engadget.com/img/gallery/android-xr-is-more-than-just-headsets-and-glasses/l-intro-1797598715.jpg",
+      "published": "2026-12-27T13:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The hidden Android feature for when you're overwhelmed with notifications",
+      "summary": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
+      "link": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
+      "image": "https://www.engadget.com/img/gallery/the-hidden-android-feature-for-when-youre-overwhelmed-with-notifications/l-intro-1797636367.jpg",
+      "published": "2026-12-27T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to wall mount a TV without any wires showing",
+      "summary": "Mounting a TV on the wall is easier with the right bracket, a strong friend and a cable plan. Here's our step-by-step guide to a cleaner setup.",
+      "link": "https://www.engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing/",
+      "image": "https://www.engadget.com/img/gallery/how-to-wall-mount-a-tv-without-any-wires-showing/l-intro-1797414285.jpg",
+      "published": "2026-12-27T13:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Keep getting emails after you've unsubscribed? Here's what to do",
+      "summary": "Marketing lists, scheduled blasts and shady senders all play a part in the extra mail. Get the background on each one, and how to tell them apart quickly.",
+      "link": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do/",
+      "image": "https://www.engadget.com/img/gallery/keep-getting-emails-after-youve-unsubscribed-heres-what-to-do/l-intro-1797601667.jpg",
+      "published": "2026-12-27T13:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "A Tale of Two Backpacks: Peak Design’s New Lineup Eased My Year",
+      "summary": "From casual work events to nearly week-long excursions, two backpacks have defined my year.",
+      "link": "https://www.cnet.com/tech/a-tale-of-two-backpacks-peak-designs-new-lineup-eased-my-year/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Peak-Design-backpack-lede.jpg",
+      "published": "2026-12-27T13:00:03Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -90,60 +144,6 @@
       "link": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
       "image": "https://i.guim.co.uk/img/media/73d50d9c28dc76c3afb6494c104bd3480ee1a8cc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cfdb13c52917d51128dc267e6a4cc06e",
       "published": "2026-12-27T10:00:49Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-      "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or…",
-      "link": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
-      "image": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=0c82469b82ab30be9dbd1cf2d1905345",
-      "published": "2026-12-27T10:00:48Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-      "link": "https://www.wired.com/story/att-vs-verizon/",
-      "image": "https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg",
-      "published": "2026-12-27T10:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-27T03:32:52Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-27T02:57:33Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-27T02:47:21Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2017 on Sunday, Dec. 27, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-27T02:14:09Z"
     }
   ]
 }
