@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-27T21:00:44Z",
+  "edition": "2026-12-27T22:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to format a USB drive on your MacBook",
+      "summary": "You should also consider which file system is best for your needs.",
+      "link": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
+      "image": "https://www.engadget.com/img/gallery/how-to-format-a-usb-drive-on-your-macbook/l-intro-1796918369.jpg",
+      "published": "2026-12-27T21:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Every new iPhone expected in 2027",
+      "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+      "link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+      "image": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
+      "published": "2026-12-27T21:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+      "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
+      "link": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
+      "image": "https://www.engadget.com/img/gallery/what-is-an-equalizer-and-how-is-it-different-from-an-amplifier-for-your-audio-settings/l-intro-1797008402.jpg",
+      "published": "2026-12-27T21:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
       "image": "https://www.engadget.com/img/gallery/got-a-tech-gift-you-dont-want-the-return-deadlines-are-closer-than-you-think/l-intro-1798315078.jpg",
       "published": "2026-12-27T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How much would it cost to build a PC similar to the Steam Deck?",
-      "summary": "If you want to build a PC like the Steam Deck, you have to factor in several costs that make the Steam Deck a better value than you may realize.",
-      "link": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost/",
-      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-build-a-pc-similar-to-the-steam-deck/l-intro-1797954413.jpg",
-      "published": "2026-12-27T17:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
-      "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
-      "link": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
-      "image": "https://www.engadget.com/img/gallery/youtubes-new-messaging-feature-can-doxx-you-if-you-dont-change-this-one-setting/l-intro-1797919760.jpg",
-      "published": "2026-12-27T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
-      "summary": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
-      "link": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
-      "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg",
-      "published": "2026-12-27T17:15:00Z"
     }
   ]
 }
