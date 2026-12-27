@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-27T01:00:42Z",
+  "edition": "2026-12-27T02:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Don't waste your money by making the wrong PC upgrades",
+      "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+      "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
+      "published": "2026-12-27T01:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to block apps from using mobile data on your Android phone",
+      "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+      "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
+      "published": "2026-12-27T01:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
       "image": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg",
       "published": "2026-12-26T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The risks of using old lithium-ion batteries you should know about",
-      "summary": "Batteries don't last forever.",
-      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-      "image": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg",
-      "published": "2026-12-26T19:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Your Roku got some nifty new features in October 2026",
-      "summary": "The update started rolling out widely this fall.",
-      "link": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
-      "image": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg",
-      "published": "2026-12-26T19:30:00Z"
     }
   ]
 }
