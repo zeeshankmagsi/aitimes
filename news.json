@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-27T14:38:41Z",
+  "edition": "2026-12-27T15:00:44Z",
   "stories": [
+    {
+      "source": "Google DeepMind",
+      "category": "AI",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "published": "2026-12-27T14:50:31Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The pros and cons of using Anker headphones",
+      "summary": "Looking for an affordable pair of ANC headphones? Anker's Soundcore products are worth considering, though you do have to make some sacrifices.",
+      "link": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-anker-headphones/l-intro-1797578609.jpg",
+      "published": "2026-12-27T14:45:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
       "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
       "published": "2026-12-27T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/",
-      "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
-      "published": "2026-12-27T11:05:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
-      "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
-      "published": "2026-12-27T11:00:00Z"
     }
   ]
 }
