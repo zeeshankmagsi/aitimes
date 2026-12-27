@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-27T12:00:45Z",
+  "edition": "2026-12-27T13:00:45Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "How China’s EVs became an existential threat to the US",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for…",
+      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-27T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
+      "published": "2026-12-27T12:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-27T02:14:09Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Don't waste your money by making the wrong PC upgrades",
-      "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
-      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-      "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
-      "published": "2026-12-27T01:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to block apps from using mobile data on your Android phone",
-      "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
-      "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-      "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
-      "published": "2026-12-27T01:00:00Z"
     }
   ]
 }
