@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-26T23:00:51Z",
+  "edition": "2026-12-27T00:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+      "link": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+      "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
+      "published": "2026-12-26T23:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
       "image": "https://www.engadget.com/img/gallery/what-is-samsungs-one-ui-home-app-and-do-you-need-it/l-intro-1797194778.jpg",
       "published": "2026-12-26T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The One UI 9 security settings you may want to have on",
-      "summary": "Samsung includes a good number of features that'll help make your phone more secure.",
-      "link": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/",
-      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-security-settings-you-may-want-to-have-on/l-intro-1796837441.jpg",
-      "published": "2026-12-26T18:45:00Z"
     }
   ]
 }
