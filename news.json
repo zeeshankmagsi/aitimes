@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-27T15:00:44Z",
+  "edition": "2026-12-27T16:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why your phone's camera picks up the flicker of LED lights",
+      "summary": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
+      "link": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
+      "image": "https://www.engadget.com/img/gallery/why-your-phones-camera-picks-up-the-flicker-of-led-lights/l-intro-1797521607.jpg",
+      "published": "2026-12-27T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
+      "summary": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
+      "link": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-your-android-from-always-scanning-for-wi-fi-and-bluetooth/l-intro-1797526620.jpg",
+      "published": "2026-12-27T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Science",
+      "title": "What you need to know about selling solar power back to the grid",
+      "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
+      "link": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
+      "image": "https://www.engadget.com/img/gallery/what-you-need-to-know-about-selling-solar-power-back-to-the-grid/l-intro-1797530255.jpg",
+      "published": "2026-12-27T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 iPhone Calendar pro tips to truly organize your life",
+      "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
+      "link": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
+      "image": "https://www.engadget.com/img/gallery/5-iphone-calendar-pro-tips-to-truly-organize-your-life/l-intro-1797001980.jpg",
+      "published": "2026-12-27T15:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-27T15:14:40Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-27T15:11:15Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-27T15:09:18Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "6 iPhone apps for managing your money like a pro",
+      "summary": "If you want to start saving your money or following a budget, these free and paid apps for iPhone make financial management a much simpler job.",
+      "link": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/",
+      "image": "https://www.engadget.com/img/gallery/6-iphone-apps-for-managing-your-money-like-a-pro/l-intro-1797450353.jpg",
+      "published": "2026-12-27T15:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
+      "summary": "If your robot vacuum is sluggish, it probably isn’t broken — it just needs a little maintenance.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1513702422.jpg",
+      "published": "2026-12-27T15:00:00Z"
+    },
     {
       "source": "Google DeepMind",
       "category": "AI",
@@ -63,87 +144,6 @@
       "link": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
       "image": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/l-intro-1797885906.jpg",
       "published": "2026-12-27T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Android XR is more than just headsets and glasses",
-      "summary": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
-      "link": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-      "image": "https://www.engadget.com/img/gallery/android-xr-is-more-than-just-headsets-and-glasses/l-intro-1797598715.jpg",
-      "published": "2026-12-27T13:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The hidden Android feature for when you're overwhelmed with notifications",
-      "summary": "You don't have to cede your focus to the apps vying for your attention. Use this hidden feature to cut the noise without missing out on important messages.",
-      "link": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
-      "image": "https://www.engadget.com/img/gallery/the-hidden-android-feature-for-when-youre-overwhelmed-with-notifications/l-intro-1797636367.jpg",
-      "published": "2026-12-27T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to wall mount a TV without any wires showing",
-      "summary": "Mounting a TV on the wall is easier with the right bracket, a strong friend and a cable plan. Here's our step-by-step guide to a cleaner setup.",
-      "link": "https://www.engadget.com/2352439/how-to-wall-mount-tv-without-wires-showing/",
-      "image": "https://www.engadget.com/img/gallery/how-to-wall-mount-a-tv-without-any-wires-showing/l-intro-1797414285.jpg",
-      "published": "2026-12-27T13:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Keep getting emails after you've unsubscribed? Here's what to do",
-      "summary": "Marketing lists, scheduled blasts and shady senders all play a part in the extra mail. Get the background on each one, and how to tell them apart quickly.",
-      "link": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do/",
-      "image": "https://www.engadget.com/img/gallery/keep-getting-emails-after-youve-unsubscribed-heres-what-to-do/l-intro-1797601667.jpg",
-      "published": "2026-12-27T13:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "A Tale of Two Backpacks: Peak Design’s New Lineup Eased My Year",
-      "summary": "From casual work events to nearly week-long excursions, two backpacks have defined my year.",
-      "link": "https://www.cnet.com/tech/a-tale-of-two-backpacks-peak-designs-new-lineup-eased-my-year/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Peak-Design-backpack-lede.jpg",
-      "published": "2026-12-27T13:00:03Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "How China’s EVs became an existential threat to the US",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for…",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-27T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
-      "published": "2026-12-27T12:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid…",
-      "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "image": "https://image.theregister.com/?imageId=5313346&width=800",
-      "published": "2026-12-27T11:41:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
-      "published": "2026-12-27T11:30:00Z"
     }
   ]
 }
