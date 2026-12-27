@@ -1,14 +1,50 @@
 {
-  "edition": "2026-12-27T11:00:55Z",
+  "edition": "2026-12-27T12:00:45Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid…",
+      "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "image": "https://image.theregister.com/?imageId=5313346&width=800",
+      "published": "2026-12-27T11:41:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
+      "published": "2026-12-27T11:30:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-      "published": "2026-12-27T10:30:00Z"
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "link": "https://www.wired.com/story/best-air-quality-monitors/",
+      "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
+      "published": "2026-12-27T11:05:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
+      "published": "2026-12-27T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+      "published": "2026-12-27T11:00:00Z"
     },
     {
       "source": "WIRED",
@@ -17,6 +53,15 @@
       "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
       "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
       "image": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
+      "published": "2026-12-27T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
       "published": "2026-12-27T10:30:00Z"
     },
     {
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
       "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
       "published": "2026-12-27T01:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Stop using your cheap smart plugs — they could be a security risk",
-      "summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
-      "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg",
-      "published": "2026-12-27T00:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "10 devices that can be powered by an Ethernet cable",
-      "summary": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
-      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-      "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
-      "published": "2026-12-27T00:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Is it safe to leave LED lights on 24/7?",
-      "summary": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
-      "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-      "image": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
-      "published": "2026-12-27T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The QR code iPhone and Android feature most people probably overlook",
-      "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
-      "link": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
-      "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
-      "published": "2026-12-26T23:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 things to consider when buying a new Samsung phone",
-      "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
-      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
-      "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
-      "published": "2026-12-26T22:30:00Z"
     }
   ]
 }
