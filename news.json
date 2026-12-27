@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-27T23:00:43Z",
+  "edition": "2026-12-27T23:55:19Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The pros and cons of using dual SIM instead of two separate phones",
+      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+      "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
+      "published": "2026-12-27T23:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is a SATA drive and how long do they typically last?",
+      "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
+      "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
+      "image": "https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg",
+      "published": "2026-12-27T23:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
+      "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
+      "image": "https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg",
+      "published": "2026-12-27T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
       "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg",
       "published": "2026-12-27T18:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to use your PlayStation 5 controller on a PC (and keep the haptics)",
-      "summary": "It's time to bring haptics to your controller even when you're gaming on a PC.",
-      "link": "https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics/",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-your-playstation-5-controller-on-a-pc-and-keep-the-haptics/l-intro-1797415161.jpg",
-      "published": "2026-12-27T18:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why doesn't LG make phones anymore?",
-      "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
-      "link": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
-      "image": "https://www.engadget.com/img/gallery/why-doesnt-lg-make-phones-anymore/l-intro-1797359476.jpg",
-      "published": "2026-12-27T18:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The important ChatGPT security settings you should be using",
-      "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
-      "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
-      "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg",
-      "published": "2026-12-27T18:15:00Z"
     }
   ]
 }
