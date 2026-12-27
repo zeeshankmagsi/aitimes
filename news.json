@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-27T17:00:48Z",
+  "edition": "2026-12-27T18:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
+      "summary": "Don't procrastinate bringing in those gifts you want to return.",
+      "link": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
+      "image": "https://www.engadget.com/img/gallery/got-a-tech-gift-you-dont-want-the-return-deadlines-are-closer-than-you-think/l-intro-1798315078.jpg",
+      "published": "2026-12-27T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How much would it cost to build a PC similar to the Steam Deck?",
+      "summary": "If you want to build a PC like the Steam Deck, you have to factor in several costs that make the Steam Deck a better value than you may realize.",
+      "link": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost/",
+      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-build-a-pc-similar-to-the-steam-deck/l-intro-1797954413.jpg",
+      "published": "2026-12-27T17:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+      "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
+      "link": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
+      "image": "https://www.engadget.com/img/gallery/youtubes-new-messaging-feature-can-doxx-you-if-you-dont-change-this-one-setting/l-intro-1797919760.jpg",
+      "published": "2026-12-27T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
+      "summary": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
+      "link": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
+      "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg",
+      "published": "2026-12-27T17:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
+      "summary": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
+      "link": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
+      "image": "https://www.engadget.com/img/gallery/5-ios-27-upgrades-for-older-iphones-that-make-updating-worth-it/l-intro-1797889852.jpg",
+      "published": "2026-12-27T17:02:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
       "published": "2026-12-27T15:09:18Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "6 iPhone apps for managing your money like a pro",
-      "summary": "If you want to start saving your money or following a budget, these free and paid apps for iPhone make financial management a much simpler job.",
-      "link": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/",
-      "image": "https://www.engadget.com/img/gallery/6-iphone-apps-for-managing-your-money-like-a-pro/l-intro-1797450353.jpg",
-      "published": "2026-12-27T15:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
-      "summary": "If your robot vacuum is sluggish, it probably isn’t broken — it just needs a little maintenance.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1513702422.jpg",
-      "published": "2026-12-27T15:00:00Z"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "AI",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-      "published": "2026-12-27T14:50:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The pros and cons of using Anker headphones",
-      "summary": "Looking for an affordable pair of ANC headphones? Anker's Soundcore products are worth considering, though you do have to make some sacrifices.",
-      "link": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-anker-headphones/l-intro-1797578609.jpg",
-      "published": "2026-12-27T14:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The effortless way to turn your Google Photos into stickers on Android",
-      "summary": "Everyone loves creating stickers, and thankfully, there are a bunch of ways to make them. Even Google Photos lets you turn photos into stickers. Here's how.",
-      "link": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
-      "image": "https://www.engadget.com/img/gallery/the-effortless-way-to-turn-your-google-photos-into-stickers-on-android/l-intro-1797581892.jpg",
-      "published": "2026-12-27T14:30:00Z"
     }
   ]
 }
