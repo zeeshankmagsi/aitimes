@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-27T14:00:42Z",
+  "edition": "2026-12-27T14:38:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The effortless way to turn your Google Photos into stickers on Android",
+      "summary": "Everyone loves creating stickers, and thankfully, there are a bunch of ways to make them. Even Google Photos lets you turn photos into stickers. Here's how.",
+      "link": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
+      "image": "https://www.engadget.com/img/gallery/the-effortless-way-to-turn-your-google-photos-into-stickers-on-android/l-intro-1797581892.jpg",
+      "published": "2026-12-27T14:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go…",
+      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "image": "https://image.theregister.com/?imageId=254867&width=800",
+      "published": "2026-12-27T14:28:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now…",
+      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+      "published": "2026-12-27T14:00:53Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -8,6 +35,15 @@
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest…",
       "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+      "published": "2026-12-27T14:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Claude Or ChatGPT? Here's why you should actually use both",
+      "summary": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
+      "link": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+      "image": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/l-intro-1797885906.jpg",
       "published": "2026-12-27T14:00:00Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
       "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
       "published": "2026-12-27T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-      "published": "2026-12-27T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-      "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-      "image": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
-      "published": "2026-12-27T10:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-      "published": "2026-12-27T10:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
-      "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession • The best espresso machines for your home, tested Stilosa is Italian for stylish or elegant – so it’s strange that looks are the…",
-      "link": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
-      "image": "https://i.guim.co.uk/img/media/73d50d9c28dc76c3afb6494c104bd3480ee1a8cc/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=cfdb13c52917d51128dc267e6a4cc06e",
-      "published": "2026-12-27T10:00:49Z"
     }
   ]
 }
