@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-27T22:00:45Z",
+  "edition": "2026-12-27T23:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+      "summary": "It all has to do with the type of scanners being used.",
+      "link": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
+      "image": "https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg",
+      "published": "2026-12-27T22:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
+      "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
+      "link": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/l-intro-1796813775.jpg",
+      "published": "2026-12-27T22:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
       "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg",
       "published": "2026-12-27T18:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "3 budget-friendly ways to speed up your old PC",
-      "summary": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
-      "link": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
-      "image": "https://www.engadget.com/img/gallery/3-budget-friendly-ways-to-speed-up-your-old-pc/l-intro-1797909800.jpg",
-      "published": "2026-12-27T18:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
-      "summary": "Don't procrastinate bringing in those gifts you want to return.",
-      "link": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
-      "image": "https://www.engadget.com/img/gallery/got-a-tech-gift-you-dont-want-the-return-deadlines-are-closer-than-you-think/l-intro-1798315078.jpg",
-      "published": "2026-12-27T17:45:00Z"
     }
   ]
 }
