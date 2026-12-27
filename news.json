@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-27T19:00:45Z",
+  "edition": "2026-12-27T19:47:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How long can you expect your EV charger to actually last?",
+      "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+      "link": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
+      "image": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-ev-charger-to-actually-last/l-intro-1797437726.jpg",
+      "published": "2026-12-27T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "3 tips to make your SSD perform better and extend its lifespan",
+      "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+      "link": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+      "image": "https://www.engadget.com/img/gallery/3-tips-to-make-your-ssd-perform-better-and-extend-its-lifespan/l-intro-1797361953.jpg",
+      "published": "2026-12-27T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+      "link": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+      "image": "https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg",
+      "published": "2026-12-27T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This annoying MacBook Pro desktop feature has an easy fix",
+      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
+      "link": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
+      "image": "https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg",
+      "published": "2026-12-27T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
       "image": "https://www.engadget.com/img/gallery/what-is-nas-used-for-and-is-it-worth-having-in-your-home/l-intro-1797442830.jpg",
       "published": "2026-12-27T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-      "summary": "Would you rather have a nice chatbot or an accurate one?",
-      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
-      "image": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
-      "published": "2026-12-27T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "summary": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
-      "link": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
-      "image": "https://www.engadget.com/img/gallery/should-you-update-your-pcs-bios-heres-when-its-worth-the-risk/l-intro-1797484937.jpg",
-      "published": "2026-12-27T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why your phone's camera picks up the flicker of LED lights",
-      "summary": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
-      "link": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-      "image": "https://www.engadget.com/img/gallery/why-your-phones-camera-picks-up-the-flicker-of-led-lights/l-intro-1797521607.jpg",
-      "published": "2026-12-27T15:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-      "summary": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
-      "link": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
-      "image": "https://www.engadget.com/img/gallery/how-to-block-your-android-from-always-scanning-for-wi-fi-and-bluetooth/l-intro-1797526620.jpg",
-      "published": "2026-12-27T15:30:00Z"
     }
   ]
 }
