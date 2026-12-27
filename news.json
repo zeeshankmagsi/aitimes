@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-27T16:00:41Z",
+  "edition": "2026-12-27T17:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
+      "summary": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
+      "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
+      "image": "https://www.engadget.com/img/gallery/can-ios-27-3-accurately-guess-your-age-based-on-your-health-habits/l-intro-1797888974.jpg",
+      "published": "2026-12-27T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is NAS used for and is it worth having in your home?",
+      "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
+      "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+      "image": "https://www.engadget.com/img/gallery/what-is-nas-used-for-and-is-it-worth-having-in-your-home/l-intro-1797442830.jpg",
+      "published": "2026-12-27T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "summary": "Would you rather have a nice chatbot or an accurate one?",
+      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "image": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
+      "published": "2026-12-27T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
+      "summary": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
+      "link": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+      "image": "https://www.engadget.com/img/gallery/should-you-update-your-pcs-bios-heres-when-its-worth-the-risk/l-intro-1797484937.jpg",
+      "published": "2026-12-27T16:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2353339/turn-google-photos-into-stickers-android/",
       "image": "https://www.engadget.com/img/gallery/the-effortless-way-to-turn-your-google-photos-into-stickers-on-android/l-intro-1797581892.jpg",
       "published": "2026-12-27T14:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go…",
-      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "image": "https://image.theregister.com/?imageId=254867&width=800",
-      "published": "2026-12-27T14:28:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now…",
-      "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
-      "published": "2026-12-27T14:00:53Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest…",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "published": "2026-12-27T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Claude Or ChatGPT? Here's why you should actually use both",
-      "summary": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
-      "link": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-      "image": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/l-intro-1797885906.jpg",
-      "published": "2026-12-27T14:00:00Z"
     }
   ]
 }
