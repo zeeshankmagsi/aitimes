@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-27T02:00:47Z",
+  "edition": "2026-12-27T03:00:41Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2017 on Sunday, Dec. 27, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-27T02:14:09Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
       "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
       "published": "2026-12-26T20:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-      "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
-      "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
-      "image": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg",
-      "published": "2026-12-26T20:00:00Z"
     }
   ]
 }
