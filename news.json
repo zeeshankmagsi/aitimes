@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-27T18:00:41Z",
+  "edition": "2026-12-27T19:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
+      "summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
+      "link": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
+      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg",
+      "published": "2026-12-27T18:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to use your PlayStation 5 controller on a PC (and keep the haptics)",
+      "summary": "It's time to bring haptics to your controller even when you're gaming on a PC.",
+      "link": "https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics/",
+      "image": "https://www.engadget.com/img/gallery/how-to-use-your-playstation-5-controller-on-a-pc-and-keep-the-haptics/l-intro-1797415161.jpg",
+      "published": "2026-12-27T18:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why doesn't LG make phones anymore?",
+      "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
+      "link": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
+      "image": "https://www.engadget.com/img/gallery/why-doesnt-lg-make-phones-anymore/l-intro-1797359476.jpg",
+      "published": "2026-12-27T18:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The important ChatGPT security settings you should be using",
+      "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+      "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+      "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg",
+      "published": "2026-12-27T18:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "3 budget-friendly ways to speed up your old PC",
+      "summary": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
+      "link": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
+      "image": "https://www.engadget.com/img/gallery/3-budget-friendly-ways-to-speed-up-your-old-pc/l-intro-1797909800.jpg",
+      "published": "2026-12-27T18:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
       "image": "https://www.engadget.com/img/gallery/how-to-block-your-android-from-always-scanning-for-wi-fi-and-bluetooth/l-intro-1797526620.jpg",
       "published": "2026-12-27T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "What you need to know about selling solar power back to the grid",
-      "summary": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
-      "link": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-you-need-to-know-about-selling-solar-power-back-to-the-grid/l-intro-1797530255.jpg",
-      "published": "2026-12-27T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 iPhone Calendar pro tips to truly organize your life",
-      "summary": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
-      "link": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-      "image": "https://www.engadget.com/img/gallery/5-iphone-calendar-pro-tips-to-truly-organize-your-life/l-intro-1797001980.jpg",
-      "published": "2026-12-27T15:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-27T15:14:40Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-27T15:11:15Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-27T15:09:18Z"
     }
   ]
 }
