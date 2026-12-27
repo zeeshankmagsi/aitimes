@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-27T03:00:41Z",
+  "edition": "2026-12-27T04:00:44Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #825 on Sunday, Dec. 27, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-27T03:32:52Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1029 on Sunday, Dec. 27.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-27T02:57:33Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1295 on Sunday, Dec. 27, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-27T02:47:21Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
       "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
       "published": "2026-12-26T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is the most powerful handheld PC in 2026?",
-      "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
-      "link": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg",
-      "published": "2026-12-26T20:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The 5 coolest new iOS 27 features that came out in 2026",
-      "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-      "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-      "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg",
-      "published": "2026-12-26T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "These older iPad models are less likely to update in 2027",
-      "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
-      "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-      "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
-      "published": "2026-12-26T20:15:00Z"
     }
   ]
 }
