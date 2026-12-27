@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-27T00:00:48Z",
+  "edition": "2026-12-27T00:49:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+      "link": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg",
+      "published": "2026-12-27T00:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "10 devices that can be powered by an Ethernet cable",
+      "summary": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
+      "published": "2026-12-27T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Is it safe to leave LED lights on 24/7?",
+      "summary": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+      "link": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+      "image": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
+      "published": "2026-12-27T00:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2352662/roku-new-features-october-2026/",
       "image": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg",
       "published": "2026-12-26T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
-      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-      "image": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg",
-      "published": "2026-12-26T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How Brick is supposed to help stop you from doomscrolling",
-      "summary": "For when those screen time apps just aren't cutting it.",
-      "link": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/",
-      "image": "https://www.engadget.com/img/gallery/how-brick-is-supposed-to-help-stop-you-from-doomscrolling/l-intro-1796921594.jpg",
-      "published": "2026-12-26T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is Samsung's One UI Home app and do you need it?",
-      "summary": "You may have noticed this app popping up in your battery usage report.",
-      "link": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-is-samsungs-one-ui-home-app-and-do-you-need-it/l-intro-1797194778.jpg",
-      "published": "2026-12-26T19:00:00Z"
     }
   ]
 }
