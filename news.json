@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-27T19:47:41Z",
+  "edition": "2026-12-27T20:00:42Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
+      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
+      "image": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg",
+      "published": "2026-12-27T19:45:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
       "image": "https://www.engadget.com/img/gallery/can-ios-27-3-accurately-guess-your-age-based-on-your-health-habits/l-intro-1797888974.jpg",
       "published": "2026-12-27T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is NAS used for and is it worth having in your home?",
-      "summary": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
-      "link": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
-      "image": "https://www.engadget.com/img/gallery/what-is-nas-used-for-and-is-it-worth-having-in-your-home/l-intro-1797442830.jpg",
-      "published": "2026-12-27T16:30:00Z"
     }
   ]
 }
