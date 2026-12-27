@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-27T20:00:42Z",
+  "edition": "2026-12-27T21:00:44Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 ways to help extend the life of your power banks",
+      "summary": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
+      "link": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-help-extend-the-life-of-your-power-banks/l-intro-1797351305.jpg",
+      "published": "2026-12-27T20:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to access your Galaxy phone notifications by swiping anywhere",
+      "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+      "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
+      "image": "https://www.engadget.com/img/gallery/how-to-access-your-galaxy-phone-notifications-by-swiping-anywhere/l-intro-1797339039.jpg",
+      "published": "2026-12-27T20:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
       "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg",
       "published": "2026-12-27T17:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-      "summary": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
-      "link": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
-      "image": "https://www.engadget.com/img/gallery/5-ios-27-upgrades-for-older-iphones-that-make-updating-worth-it/l-intro-1797889852.jpg",
-      "published": "2026-12-27T17:02:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
-      "summary": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
-      "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
-      "image": "https://www.engadget.com/img/gallery/can-ios-27-3-accurately-guess-your-age-based-on-your-health-habits/l-intro-1797888974.jpg",
-      "published": "2026-12-27T16:45:00Z"
     }
   ]
 }
