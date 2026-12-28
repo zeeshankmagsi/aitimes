@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-28T00:00:54Z",
+  "edition": "2026-12-28T01:00:42Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
+      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+      "image": "https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg",
+      "published": "2026-12-28T00:30:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+      "published": "2026-12-28T00:20:31Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The best small ereaders that aren't a Kindle",
+      "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
+      "link": "https://www.engadget.com/2352447/best-small-ereaders/",
+      "image": "https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg",
+      "published": "2026-12-28T00:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+      "image": "https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg",
+      "published": "2026-12-28T00:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
       "image": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-ev-charger-to-actually-last/l-intro-1797437726.jpg",
       "published": "2026-12-27T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "3 tips to make your SSD perform better and extend its lifespan",
-      "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
-      "link": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
-      "image": "https://www.engadget.com/img/gallery/3-tips-to-make-your-ssd-perform-better-and-extend-its-lifespan/l-intro-1797361953.jpg",
-      "published": "2026-12-27T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
-      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
-      "link": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
-      "image": "https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg",
-      "published": "2026-12-27T19:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This annoying MacBook Pro desktop feature has an easy fix",
-      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
-      "link": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
-      "image": "https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg",
-      "published": "2026-12-27T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
-      "summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
-      "link": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
-      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg",
-      "published": "2026-12-27T18:45:00Z"
     }
   ]
 }
