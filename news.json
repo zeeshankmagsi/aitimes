@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-28T06:00:43Z",
+  "edition": "2026-12-28T06:35:00Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "The 10 most anticipated video games of 2027",
+      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the…",
+      "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+      "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ce31eaef729e57b4d3dff4ffccb1d6f8",
+      "published": "2026-12-28T06:00:12Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
       "image": "https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg",
       "published": "2026-12-27T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
-      "summary": "It all has to do with the type of scanners being used.",
-      "link": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
-      "image": "https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg",
-      "published": "2026-12-27T22:30:00Z"
     }
   ]
 }
