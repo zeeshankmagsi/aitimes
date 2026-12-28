@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T05:00:44Z",
+  "edition": "2026-12-28T06:00:43Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1296 on Monday, Dec. 28, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-28T04:58:15Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Monday, Dec. 28, #826",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #826 on Monday, Dec. 28, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-28-puzzle-826/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-28T04:42:43Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -27,15 +45,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
       "published": "2026-12-28T03:37:58Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1296 on Monday, Dec. 28, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/odays-nyt-connections-hints-answers-december-28-puzzle-1296/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-28T03:11:39Z"
     },
     {
       "source": "Engadget",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
       "image": "https://www.engadget.com/img/gallery/why-some-tsa-checkpoints-make-you-take-your-laptop-out-of-your-bag/l-intro-1796850116.jpg",
       "published": "2026-12-27T22:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
-      "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
-      "link": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/l-intro-1796813775.jpg",
-      "published": "2026-12-27T22:00:00Z"
     }
   ]
 }
