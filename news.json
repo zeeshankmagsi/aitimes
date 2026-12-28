@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-28T15:00:53Z",
+  "edition": "2026-12-28T16:00:58Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday…",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-28T15:46:39Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "7 things you can do with your iPhone while it's locked",
+      "summary": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
+      "link": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "image": "https://www.engadget.com/img/gallery/7-things-you-can-do-with-your-iphone-while-its-locked/l-intro-1797027090.jpg",
+      "published": "2026-12-28T15:45:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-28T15:13:10Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Security",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+      "published": "2026-12-28T15:13:05Z"
+    },
     {
       "source": "IEEE Spectrum",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.cnet.com/tech/winter-storm-cold-weather-phone-smartwatch/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/73847554-95ed-4126-99af-03a4a16f4c74.jpg",
       "published": "2026-12-28T13:00:13Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "In 2026 social media companies really started losing in court",
-      "summary": "\"The floodgates are absolutely…",
-      "link": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
-      "image": "https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg",
-      "published": "2026-12-28T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of…",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T12:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a…",
-      "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=cdf8e952fa69635ec39ecd5215644878",
-      "published": "2026-12-28T12:00:19Z"
     }
   ]
 }
