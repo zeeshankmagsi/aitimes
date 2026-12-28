@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-28T10:00:59Z",
+  "edition": "2026-12-28T11:00:49Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does…",
+      "link": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "image": "https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg",
+      "published": "2026-12-28T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+      "link": "https://www.wired.com/story/best-cheap-phone-plans/",
+      "image": "https://media.wired.com/photos/6b29fd8c783370dd3d5db9de/master/pass/The-Best-Cheap-Cell-Phone-Plans.jpg",
+      "published": "2026-12-28T10:15:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Security",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+      "published": "2026-12-28T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "This invisible light could make indoor air safer",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "image": "",
+      "published": "2026-12-28T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of…",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+      "published": "2026-12-28T10:00:00Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
       "image": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
       "published": "2026-12-28T01:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=140&quality=85&auto=format&fit=max&s=f090b2fe1d0d8cd95ecd49ba1fe5ce09",
-      "published": "2026-12-28T00:39:46Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-      "image": "https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg",
-      "published": "2026-12-28T00:30:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-      "published": "2026-12-28T00:20:31Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The best small ereaders that aren't a Kindle",
-      "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
-      "link": "https://www.engadget.com/2352447/best-small-ereaders/",
-      "image": "https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg",
-      "published": "2026-12-28T00:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "image": "https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg",
-      "published": "2026-12-28T00:00:00Z"
     }
   ]
 }
