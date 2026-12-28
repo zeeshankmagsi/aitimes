@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-28T11:00:49Z",
+  "edition": "2026-12-28T12:00:55Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+      "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board…",
+      "link": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+      "image": "https://image.theregister.com/?imageId=5274151&width=800",
+      "published": "2026-12-28T11:42:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+      "image": "https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg",
+      "published": "2026-12-28T11:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Let AI Create Your New Year’s Eve Travel Plans",
+      "summary": "Avoid expensive holiday flights by hitting the road to ring in the new year.",
+      "link": "https://www.cnet.com/tech/services-and-software/how-to-ai-travel-planner-new-year/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2205815473.jpg",
+      "published": "2026-12-28T11:00:13Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
+      "published": "2026-12-28T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Carbon Removal’s New Hero? Big Oil",
+      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg",
+      "published": "2026-12-28T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
       "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
       "published": "2026-12-28T06:00:34Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "The 10 most anticipated video games of 2027",
-      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the…",
-      "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
-      "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ce31eaef729e57b4d3dff4ffccb1d6f8",
-      "published": "2026-12-28T06:00:12Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-      "published": "2026-12-28T03:37:58Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The purpose of the four colored dots button on your Samsung remote",
-      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
-      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-      "image": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg",
-      "published": "2026-12-28T02:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg",
-      "published": "2026-12-28T01:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The sound system setup mistakes you do not want to make",
-      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-      "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-      "image": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
-      "published": "2026-12-28T01:00:00Z"
     }
   ]
 }
