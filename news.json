@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-28T16:00:58Z",
+  "edition": "2026-12-28T17:00:47Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
+      "published": "2026-12-28T16:53:15Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
+      "summary": "Speed up your RAM without having to shell out for an…",
+      "link": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-enabling-xmp-or-expo-on-your-ram/l-intro-1797281883.jpg",
+      "published": "2026-12-28T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This car gadget might be illegal to use in your state",
+      "summary": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.",
+      "link": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
+      "image": "https://www.engadget.com/img/gallery/this-car-gadget-might-be-illegal-to-use-in-your-state/l-intro-1797270958.jpg",
+      "published": "2026-12-28T16:15:00Z"
+    },
+    {
+      "source": "Google AI Blog",
+      "category": "Tech",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each…",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "published": "2026-12-28T16:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "Security",
@@ -83,6 +119,15 @@
       "published": "2026-12-28T14:15:00Z"
     },
     {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El…",
+      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "image": "https://image.theregister.com/?imageId=5318372&width=800",
+      "published": "2026-12-28T14:01:00Z"
+    },
+    {
       "source": "Ars Technica",
       "category": "Tech",
       "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
@@ -99,51 +144,6 @@
       "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-28T14:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "You don't need a Kindle to read Amazon ebooks",
-      "summary": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
-      "link": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
-      "image": "https://www.engadget.com/img/gallery/you-dont-need-a-kindle-to-read-amazon-ebooks/l-intro-1797263089.jpg",
-      "published": "2026-12-28T13:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for…",
-      "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "image": "https://i.guim.co.uk/img/media/c84a9dbf79be2c6eb6c9862be7de75e668d851cc/0_0_4860_3888/master/4860.jpg?width=140&quality=85&auto=format&fit=max&s=d06dd287877282bcc1fd36018e82cee2",
-      "published": "2026-12-28T13:41:11Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The features that will make you want to keep your older Samsung Galaxy phones",
-      "summary": "Don't trash your old Samsung Galaxy phone. Discover clever ways to reuse legacy handsets as smart home controllers, kitchen displays, or gaming devices.",
-      "link": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
-      "image": "https://www.engadget.com/img/gallery/the-features-that-will-make-you-want-to-keep-your-older-samsung-galaxy-phones/l-intro-1797342440.jpg",
-      "published": "2026-12-28T13:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "published": "2026-12-28T13:00:38Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "You Shouldn’t Use Your Phone or Smartwatch in Extreme Cold (but if You Need to, Here’s How)",
-      "summary": "Not sure if it’s too cold for your device? Here’s what Apple, Samsung and Google say.",
-      "link": "https://www.cnet.com/tech/winter-storm-cold-weather-phone-smartwatch/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/73847554-95ed-4126-99af-03a4a16f4c74.jpg",
-      "published": "2026-12-28T13:00:13Z"
     }
   ]
 }
