@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-28T19:00:46Z",
+  "edition": "2026-12-28T20:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
+      "summary": "Tune in to 12 playlists of music from all over the world on Dec. 31.",
+      "link": "https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/f6119abc-deff-4ff6-bcf4-66720603d4ae.jpg",
+      "published": "2026-12-28T19:40:50Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Scientists turned fish cells into lasers",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+      "published": "2026-12-28T19:35:02Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "summary": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
+      "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "image": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
+      "published": "2026-12-28T19:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
+      "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "image": "https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg",
+      "published": "2026-12-28T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -108,42 +144,6 @@
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
       "published": "2026-12-28T16:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday…",
-      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T15:46:39Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "7 things you can do with your iPhone while it's locked",
-      "summary": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
-      "link": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
-      "image": "https://www.engadget.com/img/gallery/7-things-you-can-do-with-your-iphone-while-its-locked/l-intro-1797027090.jpg",
-      "published": "2026-12-28T15:45:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T15:13:10Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Security",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
-      "published": "2026-12-28T15:13:05Z"
     }
   ]
 }
