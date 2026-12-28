@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-28T21:01:00Z",
+  "edition": "2026-12-28T22:00:47Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+      "published": "2026-12-28T21:06:04Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
+      "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
+      "published": "2026-12-28T21:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "summary": "Researchers gained full control of the device without needing physical…",
+      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "image": "https://image.theregister.com/?imageId=243874&width=800",
+      "published": "2026-12-28T20:40:38Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261223_212726591.jpg",
       "published": "2026-12-28T16:59:42Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Everything We Know About the US Attack on Cuba",
-      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
-      "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
-      "published": "2026-12-28T16:53:15Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
-      "summary": "Speed up your RAM without having to shell out for an…",
-      "link": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-enabling-xmp-or-expo-on-your-ram/l-intro-1797281883.jpg",
-      "published": "2026-12-28T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This car gadget might be illegal to use in your state",
-      "summary": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.",
-      "link": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
-      "image": "https://www.engadget.com/img/gallery/this-car-gadget-might-be-illegal-to-use-in-your-state/l-intro-1797270958.jpg",
-      "published": "2026-12-28T16:15:00Z"
     }
   ]
 }
