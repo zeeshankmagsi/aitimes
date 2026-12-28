@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-28T20:00:45Z",
+  "edition": "2026-12-28T21:01:00Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
+      "published": "2026-12-28T20:11:43Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
       "image": "https://www.engadget.com/img/gallery/this-car-gadget-might-be-illegal-to-use-in-your-state/l-intro-1797270958.jpg",
       "published": "2026-12-28T16:15:00Z"
-    },
-    {
-      "source": "Google AI Blog",
-      "category": "Tech",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each…",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
-      "published": "2026-12-28T16:00:00Z"
     }
   ]
 }
