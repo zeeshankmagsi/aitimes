@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-28T17:00:47Z",
+  "edition": "2026-12-28T17:49:32Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+      "summary": "It's as cool as it is unnecessary.",
+      "link": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+      "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/l-intro-1798478495.jpg",
+      "published": "2026-12-28T17:24:27Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled…",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-28T17:16:06Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to copy text from photos on your iPhone or Android",
+      "summary": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.",
+      "link": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+      "image": "https://www.engadget.com/img/gallery/how-to-copy-text-from-photos-on-your-iphone-or-android/l-intro-1797306319.jpg",
+      "published": "2026-12-28T17:15:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Why zombie-ant corpses linger longer",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
+      "published": "2026-12-28T17:05:07Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
+      "summary": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
+      "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261223_212726591.jpg",
+      "published": "2026-12-28T16:59:42Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
       "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
       "published": "2026-12-28T14:35:19Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of…",
-      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0",
-      "published": "2026-12-28T14:15:21Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to stop the endless spinning wheel on your MacBook Pro",
-      "summary": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
-      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
-      "image": "https://www.engadget.com/img/gallery/how-to-stop-the-endless-spinning-wheel-on-your-macbook-pro/l-intro-1797269312.jpg",
-      "published": "2026-12-28T14:15:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Security",
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El…",
-      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "image": "https://image.theregister.com/?imageId=5318372&width=800",
-      "published": "2026-12-28T14:01:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
-      "published": "2026-12-28T14:00:34Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me…",
-      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T14:00:00Z"
     }
   ]
 }
