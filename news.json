@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-28T03:00:46Z",
+  "edition": "2026-12-28T04:01:03Z",
   "stories": [
     {
       "source": "BBC News",
@@ -7,8 +7,17 @@
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
-      "published": "2026-12-28T02:47:31Z"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "published": "2026-12-28T03:37:58Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1296 on Monday, Dec. 28, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/odays-nyt-connections-hints-answers-december-28-puzzle-1296/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-28T03:11:39Z"
     },
     {
       "source": "Engadget",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
       "image": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
       "published": "2026-12-27T21:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
-      "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
-      "link": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
-      "image": "https://www.engadget.com/img/gallery/what-is-an-equalizer-and-how-is-it-different-from-an-amplifier-for-your-audio-settings/l-intro-1797008402.jpg",
-      "published": "2026-12-27T21:00:00Z"
     }
   ]
 }
