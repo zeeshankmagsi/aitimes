@@ -1,24 +1,6 @@
 {
-  "edition": "2026-12-28T08:00:44Z",
+  "edition": "2026-12-28T09:01:02Z",
   "stories": [
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "The 10 most anticipated video games of 2027",
-      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the…",
-      "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
-      "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ce31eaef729e57b4d3dff4ffccb1d6f8",
-      "published": "2026-12-28T06:00:12Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1296 on Monday, Dec. 28, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-28T04:58:15Z"
-    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -26,16 +8,7 @@
       "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #826 on Monday, Dec. 28, then all four answers.",
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-28-puzzle-826/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-28T04:42:43Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1030 on Monday, Dec. 28.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-28T03:59:26Z"
+      "published": "2026-12-28T08:34:51Z"
     },
     {
       "source": "CNET",
@@ -44,7 +17,43 @@
       "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2018 on Monday, Dec. 28, then the answer, plus yesterday’s word.",
       "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-28T03:45:27Z"
+      "published": "2026-12-28T08:25:43Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1030 on Monday, Dec. 28.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-28T08:24:02Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+      "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+      "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "image": "https://image.theregister.com/?imageId=5316962&width=800",
+      "published": "2026-12-28T08:24:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
+      "summary": "Need a Connections hint today? Get a clue for each color group in NYT Connections #1296 for Monday, Dec. 28, followed by all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-28T08:19:54Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "The 10 most anticipated video games of 2027",
+      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the…",
+      "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+      "image": "https://i.guim.co.uk/img/media/ba5e665c8dd42c9662a0115e5391b8d1df5107f5/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=ce31eaef729e57b4d3dff4ffccb1d6f8",
+      "published": "2026-12-28T06:00:12Z"
     },
     {
       "source": "BBC News",
@@ -134,15 +143,6 @@
       "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
       "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
       "image": "https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg",
-      "published": "2026-12-27T23:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
-      "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
-      "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
-      "image": "https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg",
       "published": "2026-12-27T23:00:00Z"
     }
   ]
