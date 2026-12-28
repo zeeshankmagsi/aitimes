@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-28T17:49:32Z",
+  "edition": "2026-12-28T18:00:59Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The clever trick Costco and other retailers use to sell TVs",
+      "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
+      "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+      "image": "https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg",
+      "published": "2026-12-28T17:45:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
       "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
       "published": "2026-12-28T14:45:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced…",
-      "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-      "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
-      "published": "2026-12-28T14:35:19Z"
     }
   ]
 }
