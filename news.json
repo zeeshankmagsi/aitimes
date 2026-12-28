@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T01:00:42Z",
+  "edition": "2026-12-28T02:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg",
+      "published": "2026-12-28T01:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The sound system setup mistakes you do not want to make",
+      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+      "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "image": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
+      "published": "2026-12-28T01:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
       "image": "https://www.engadget.com/img/gallery/how-to-access-your-galaxy-phone-notifications-by-swiping-anywhere/l-intro-1797339039.jpg",
       "published": "2026-12-27T20:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
-      "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
-      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
-      "image": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg",
-      "published": "2026-12-27T19:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How long can you expect your EV charger to actually last?",
-      "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
-      "link": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
-      "image": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-ev-charger-to-actually-last/l-intro-1797437726.jpg",
-      "published": "2026-12-27T19:30:00Z"
     }
   ]
 }
