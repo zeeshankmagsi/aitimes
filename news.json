@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T18:00:59Z",
+  "edition": "2026-12-28T19:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+      "summary": "Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider.",
+      "link": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
+      "image": "https://www.engadget.com/img/gallery/5-disadvantages-of-using-an-oled-monitor-other-than-burn-in/l-intro-1797002757.jpg",
+      "published": "2026-12-28T18:15:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "The AI Movie ‘Gods Don’t Give Gifts’ Is a Bad Movie and a Fascinating Experiment",
+      "summary": "Zack London’s sci-fi anthology builds a world where you can buy a memory or trade in your body. The trouble starts when it asks you to feel something.",
+      "link": "https://www.cnet.com/culture/entertainment/ai-movie-gods-dont-give-gifts-review/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GDGG-Cyborg.jpg",
+      "published": "2026-12-28T17:45:28Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
       "published": "2026-12-28T15:13:05Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a…",
-      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980",
-      "published": "2026-12-28T15:00:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Common problems with FaceTime and how to fix them",
-      "summary": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
-      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
-      "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
-      "published": "2026-12-28T14:45:00Z"
     }
   ]
 }
