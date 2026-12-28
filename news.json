@@ -1,6 +1,60 @@
 {
-  "edition": "2026-12-28T14:00:50Z",
+  "edition": "2026-12-28T15:00:53Z",
   "stories": [
+    {
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a…",
+      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980",
+      "published": "2026-12-28T15:00:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Common problems with FaceTime and how to fix them",
+      "summary": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
+      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
+      "published": "2026-12-28T14:45:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced…",
+      "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
+      "published": "2026-12-28T14:35:19Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of…",
+      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&quality=85&auto=format&fit=max&s=32921ba349f55deb3e38bd5ea4b4dcd0",
+      "published": "2026-12-28T14:15:21Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to stop the endless spinning wheel on your MacBook Pro",
+      "summary": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
+      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
+      "image": "https://www.engadget.com/img/gallery/how-to-stop-the-endless-spinning-wheel-on-your-macbook-pro/l-intro-1797269312.jpg",
+      "published": "2026-12-28T14:15:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
+      "published": "2026-12-28T14:00:34Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -90,60 +144,6 @@
       "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
       "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=140&quality=85&auto=format&fit=max&s=cdf8e952fa69635ec39ecd5215644878",
       "published": "2026-12-28T12:00:19Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Samsung’s Galaxy Watch Ultra 2 Is Ready for Scuba Diving",
-      "summary": "Nearly five months after launch, Samsung is unlocking advanced dive features on its most rugged smartwatch.",
-      "link": "https://www.cnet.com/tech/mobile/samsungs-galaxy-watch-ultra-2-scuba-diving-mares-availability/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/c61fce5e-f9d5-4934-b985-e23744e62989.jpg",
-      "published": "2026-12-28T12:00:16Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
-      "published": "2026-12-28T12:00:05Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and…",
-      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The 6 Best Laptops for Battery Life",
-      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting…",
-      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
-      "image": "https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg",
-      "published": "2026-12-28T12:00:00Z"
     }
   ]
 }
