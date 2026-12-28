@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T04:01:03Z",
+  "edition": "2026-12-28T05:00:44Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1030 on Monday, Dec. 28.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-28T03:59:26Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2018 on Monday, Dec. 28, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-28T03:45:27Z"
+    },
     {
       "source": "BBC News",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
       "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/l-intro-1796813775.jpg",
       "published": "2026-12-27T22:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to format a USB drive on your MacBook",
-      "summary": "You should also consider which file system is best for your needs.",
-      "link": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
-      "image": "https://www.engadget.com/img/gallery/how-to-format-a-usb-drive-on-your-macbook/l-intro-1796918369.jpg",
-      "published": "2026-12-27T21:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Every new iPhone expected in 2027",
-      "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
-      "link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
-      "image": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
-      "published": "2026-12-27T21:15:00Z"
     }
   ]
 }
