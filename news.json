@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T02:00:45Z",
+  "edition": "2026-12-28T03:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
+      "published": "2026-12-28T02:47:31Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The purpose of the four colored dots button on your Samsung remote",
+      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+      "image": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg",
+      "published": "2026-12-28T02:15:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
       "image": "https://www.engadget.com/img/gallery/what-is-an-equalizer-and-how-is-it-different-from-an-amplifier-for-your-audio-settings/l-intro-1797008402.jpg",
       "published": "2026-12-27T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 ways to help extend the life of your power banks",
-      "summary": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
-      "link": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
-      "image": "https://www.engadget.com/img/gallery/4-ways-to-help-extend-the-life-of-your-power-banks/l-intro-1797351305.jpg",
-      "published": "2026-12-27T20:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to access your Galaxy phone notifications by swiping anywhere",
-      "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
-      "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
-      "image": "https://www.engadget.com/img/gallery/how-to-access-your-galaxy-phone-notifications-by-swiping-anywhere/l-intro-1797339039.jpg",
-      "published": "2026-12-27T20:00:00Z"
     }
   ]
 }
