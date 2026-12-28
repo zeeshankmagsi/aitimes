@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-28T09:01:02Z",
+  "edition": "2026-12-28T10:00:59Z",
   "stories": [
     {
       "source": "CNET",
@@ -48,6 +48,15 @@
     },
     {
       "source": "The Guardian",
+      "category": "AI",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping…",
+      "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=3919e6f02edd7415f4a7338ef8e1b404",
+      "published": "2026-12-28T06:00:34Z"
+    },
+    {
+      "source": "The Guardian",
       "category": "Tech",
       "title": "The 10 most anticipated video games of 2027",
       "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon • More from the 2027 culture preview From the…",
@@ -92,6 +101,15 @@
       "published": "2026-12-28T01:00:00Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=140&quality=85&auto=format&fit=max&s=f090b2fe1d0d8cd95ecd49ba1fe5ce09",
+      "published": "2026-12-28T00:39:46Z"
+    },
+    {
       "source": "Engadget",
       "category": "Tech",
       "title": "5 creative ways to use iOS Shortcuts on your iPhone",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
       "image": "https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg",
       "published": "2026-12-28T00:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The pros and cons of using dual SIM instead of two separate phones",
-      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-      "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
-      "published": "2026-12-27T23:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is a SATA drive and how long do they typically last?",
-      "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
-      "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
-      "image": "https://www.engadget.com/img/gallery/what-is-a-sata-drive-and-how-long-do-they-typically-last/l-intro-1797875786.jpg",
-      "published": "2026-12-27T23:00:00Z"
     }
   ]
 }
