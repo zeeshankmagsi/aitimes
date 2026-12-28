@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-28T22:00:47Z",
+  "edition": "2026-12-28T23:00:47Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’",
+      "summary": "Springer Nature is working with cybersecurity specialists to examine the extent of the damage.",
+      "link": "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1979406539.jpg",
+      "published": "2026-12-28T22:05:08Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2019 on Tuesday, Dec. 29, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-29-puzzle-2019/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-28T22:00:05Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1031 on Tuesday, Dec. 29.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-28T22:00:04Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1297 on Sunday, Dec. 29, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-28T22:00:04Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Science",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
       "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/l-intro-1798478495.jpg",
       "published": "2026-12-28T17:24:27Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled…",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-28T17:16:06Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to copy text from photos on your iPhone or Android",
-      "summary": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.",
-      "link": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
-      "image": "https://www.engadget.com/img/gallery/how-to-copy-text-from-photos-on-your-iphone-or-android/l-intro-1797306319.jpg",
-      "published": "2026-12-28T17:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Why zombie-ant corpses linger longer",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
-      "published": "2026-12-28T17:05:07Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
-      "summary": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
-      "link": "https://www.zdnet.com/tech/android-phone-usb-c-port-many-uses-beyond-charging/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261223_212726591.jpg",
-      "published": "2026-12-28T16:59:42Z"
     }
   ]
 }
