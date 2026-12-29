@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-29T20:00:47Z",
+  "edition": "2026-12-29T21:00:46Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+      "published": "2026-12-29T20:41:40Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Tech Life",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
+      "published": "2026-12-29T20:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "The Official Best of CES 2027 Awards Are Coming. We’ll Be the Judges",
+      "summary": "CNET, PCMag, ZDNET, Mashable and Lifehacker are joining forces again with the CTA to award the best innovations at the huge tech show. Nominations are open now.",
+      "link": "https://www.cnet.com/tech/the-official-best-of-ces-2027-awards-are-coming-well-be-the-judges/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/best-of-ces.png",
+      "published": "2026-12-29T19:52:58Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
       "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
       "published": "2026-12-29T17:00:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Polymega Remix Review: Retro console emulation made easy",
-      "summary": "Polymega's latest system isn't a console, but it makes playing your old games easy, and potentially even legal, if you play by the rules.",
-      "link": "https://www.engadget.com/2358912/polymega-remix-review/",
-      "image": "https://www.engadget.com/img/gallery/polymega-remix-review-retro-console-emulation-made-easy/l-intro-1798560915.jpg",
-      "published": "2026-12-29T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-      "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
-      "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
-      "image": "https://www.engadget.com/img/gallery/heres-the-real-reason-why-apple-carplay-cuts-out-in-some-areas/l-intro-1797977955.jpg",
-      "published": "2026-12-29T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
-      "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "image": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
-      "published": "2026-12-29T16:40:41Z"
     }
   ]
 }
