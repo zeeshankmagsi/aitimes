@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-29T02:00:46Z",
+  "edition": "2026-12-29T03:28:18Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "image": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
+      "published": "2026-12-29T02:51:38Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -18,6 +27,15 @@
       "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
       "image": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg",
       "published": "2026-12-29T01:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "image": "https://image.theregister.com/?imageId=5318539&width=800",
+      "published": "2026-12-29T01:28:51Z"
     },
     {
       "source": "Engadget",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
       "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
       "published": "2026-12-28T21:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "summary": "Researchers gained full control of the device without needing physical…",
-      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "image": "https://image.theregister.com/?imageId=243874&width=800",
-      "published": "2026-12-28T20:40:38Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
-      "published": "2026-12-28T20:11:43Z"
     }
   ]
 }
