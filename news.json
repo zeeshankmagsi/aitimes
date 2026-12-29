@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-29T12:00:51Z",
+  "edition": "2026-12-29T13:00:49Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
+      "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+      "image": "https://image.theregister.com/?imageId=5316219&width=800",
+      "published": "2026-12-29T12:24:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+      "published": "2026-12-29T12:00:15Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but,…",
+      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "image": "https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG",
+      "published": "2026-12-29T12:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "image": "https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg",
+      "published": "2026-12-29T12:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -30,20 +75,20 @@
     },
     {
       "source": "WIRED",
-      "category": "AI",
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
-      "published": "2026-12-29T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
       "category": "Tech",
       "title": "Getting Government Contracts Is the New Government Efficiency",
       "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
       "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+      "published": "2026-12-29T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
       "published": "2026-12-29T11:00:00Z"
     },
     {
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
       "image": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg",
       "published": "2026-12-29T10:06:37Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Security",
-      "title": "The Worst Hacks of 2026",
-      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-      "published": "2026-12-29T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone…",
-      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
-      "published": "2026-12-29T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Security",
-      "title": "Four predictions for cybersecurity in 2027",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November,…",
-      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "image": "",
-      "published": "2026-12-29T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several…",
-      "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-      "image": "https://image.theregister.com/?imageId=5312493&width=800",
-      "published": "2026-12-29T09:28:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Tuesday, Dec. 29",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Tuesday, Dec. 29.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-29-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-29T06:02:36Z"
     }
   ]
 }
