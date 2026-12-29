@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-29T19:00:49Z",
+  "edition": "2026-12-29T20:00:47Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "These 5 MacBook Pro settings can help boost your productivity",
+      "summary": "If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS.",
+      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+      "image": "https://www.engadget.com/img/gallery/these-5-macbook-pro-settings-can-help-boost-your-productivity/l-intro-1798024832.jpg",
+      "published": "2026-12-29T19:00:00Z"
+    },
     {
       "source": "CNET",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
       "image": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
       "published": "2026-12-29T16:40:41Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.",
-      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T16:30:00Z"
     }
   ]
 }
