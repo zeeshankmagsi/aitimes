@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-29T06:00:55Z",
+  "edition": "2026-12-29T07:00:46Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Tuesday, Dec. 29",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Tuesday, Dec. 29.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-29-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-29T06:02:36Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
       "published": "2026-12-28T21:06:04Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
-      "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
-      "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
-      "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
-      "published": "2026-12-28T21:00:00Z"
     }
   ]
 }
