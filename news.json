@@ -1,6 +1,78 @@
 {
-  "edition": "2026-12-29T16:01:06Z",
+  "edition": "2026-12-29T17:00:53Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+      "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.",
+      "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+      "image": "https://www.engadget.com/img/gallery/heres-the-real-reason-why-apple-carplay-cuts-out-in-some-areas/l-intro-1797977955.jpg",
+      "published": "2026-12-29T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+      "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
+      "published": "2026-12-29T16:40:41Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.",
+      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+      "summary": "Babe wake up!",
+      "link": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+      "image": "https://www.engadget.com/img/gallery/lg-just-unveiled-several-gram-pro-laptops-ahead-of-ces-2027/l-intro-1798561103.jpg",
+      "published": "2026-12-29T16:21:06Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "What is the difference between a serial port and a parallel port?",
+      "summary": "Both serial and parallel ports were common in the early days of personal computing, but one of them has since evolved and remains in use today.",
+      "link": "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
+      "image": "https://www.engadget.com/img/gallery/what-is-the-difference-between-a-serial-port-and-a-parallel-port/l-intro-1797974240.jpg",
+      "published": "2026-12-29T16:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+      "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The…",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "image": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
+      "published": "2026-12-29T16:12:23Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "summary": "It's unclear exactly what the attacker obtained.",
+      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "image": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
+      "published": "2026-12-29T16:10:24Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T16:04:50Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -9,6 +81,15 @@
       "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
       "image": "https://www.engadget.com/img/gallery/the-best-airtag-alternative-that-still-uses-apples-find-my-network/l-intro-1797958902.jpg",
       "published": "2026-12-29T15:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+      "image": "https://image.theregister.com/?imageId=5317470&width=800",
+      "published": "2026-12-29T14:47:00Z"
     },
     {
       "source": "Engadget",
@@ -63,87 +144,6 @@
       "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T14:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T13:57:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 smartphone releases you can expect in 2027",
-      "summary": "A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.",
-      "link": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
-      "image": "https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg",
-      "published": "2026-12-29T13:45:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
-      "summary": "Sometimes Google’s new AI agent is great, and sometimes it doesn’t even know what it can do.",
-      "link": "https://www.cnet.com/tech/services-and-software/first-time-using-gemini-agent-google-frustrating-impressive/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-14-at-1.15.37-PM.png",
-      "published": "2026-12-29T13:30:08Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How you can give your old router new life as a guest network access point",
-      "summary": "Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.",
-      "link": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
-      "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg",
-      "published": "2026-12-29T13:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-      "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social…",
-      "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-      "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
-      "published": "2026-12-29T13:00:54Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
-      "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I…",
-      "link": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
-      "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06",
-      "published": "2026-12-29T13:00:52Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
-      "published": "2026-12-29T13:00:18Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "People’s Picks: Our Readers Say These Wearables Are Worth Your Money",
-      "summary": "Do you prioritize battery life, durability, comfort or price? CNET readers weigh in to help you find the right fit.",
-      "link": "https://www.cnet.com/tech/mobile/peoples-picks-2026-wearables/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-34-1.png",
-      "published": "2026-12-29T13:00:15Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T13:00:00Z"
     }
   ]
 }
