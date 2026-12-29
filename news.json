@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-29T21:00:46Z",
+  "edition": "2026-12-29T22:00:47Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
+      "summary": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
+      "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
+      "published": "2026-12-29T21:20:37Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Your PlayStation Data May Be Training Sony’s AI",
+      "summary": "The policy took effect in September, though Sony didn’t notify players until this week.",
+      "link": "https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/004bfb4a-6adf-4a3c-a275-8824378c32a1.jpg",
+      "published": "2026-12-29T21:02:38Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "Security",
+      "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+      "summary": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
+      "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg",
+      "published": "2026-12-29T21:01:49Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+      "summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
+      "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+      "image": "https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg",
+      "published": "2026-12-29T21:00:00Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -18,6 +54,15 @@
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
       "published": "2026-12-29T20:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "AI-free Haiku OS seeing lots of AI-related activity",
+      "summary": "Plus it has a whole new family of LLM-assisted…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+      "image": "https://image.theregister.com/?imageId=5318558&width=800",
+      "published": "2026-12-29T19:58:57Z"
     },
     {
       "source": "CNET",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/computing/laser-weapons-directed-energy-2026/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/locust-x-3-0027-edit__banner.jpg",
       "published": "2026-12-29T17:47:11Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The meaning behind the little arrow icons on your Android phone",
-      "summary": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple…",
-      "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
-      "image": "https://www.engadget.com/img/gallery/the-meaning-behind-the-little-arrow-icons-on-your-android-phone/l-intro-1798046556.jpg",
-      "published": "2026-12-29T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-      "summary": "The company announced FDA approval for the software earlier this year.",
-      "link": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-      "image": "https://www.engadget.com/img/gallery/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/l-intro-1798565248.jpg",
-      "published": "2026-12-29T17:28:22Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
-      "summary": "Regularly backing up your PC is always important. But how to navigate Windows’ confusing array of built-in options? Here’s my best advice.",
-      "link": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-The-many-ways-to-back-up-and-recover-your-Windows-PC-and-which-ones-to-use.jpg",
-      "published": "2026-12-29T17:19:05Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is considered a mid-range CPU?",
-      "summary": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
-      "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
-      "image": "https://www.engadget.com/img/gallery/what-is-considered-a-mid-range-cpu/l-intro-1798037858.jpg",
-      "published": "2026-12-29T17:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-      "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it…",
-      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-      "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
-      "published": "2026-12-29T17:00:03Z"
     }
   ]
 }
