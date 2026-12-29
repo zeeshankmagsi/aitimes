@@ -1,10 +1,64 @@
 {
-  "edition": "2026-12-29T18:01:46Z",
+  "edition": "2026-12-29T19:00:49Z",
   "stories": [
     {
       "source": "CNET",
+      "category": "Security",
+      "title": "Gemini 4 Code Stolen in Christmas Cyberattack",
+      "summary": "The attacker stole copies of two popular Gemini models.",
+      "link": "https://www.cnet.com/tech/services-and-software/gemini-4-code-stolen/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/AdobeStock_1023255193_Editorial_Use_Only.jpeg",
+      "published": "2026-12-29T18:34:30Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "summary": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
+      "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "image": "https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg",
+      "published": "2026-12-29T18:23:59Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "published": "2026-12-29T18:10:01Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why your GoPro Webcam app won't open and how to fix it",
+      "summary": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though.",
+      "link": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
+      "image": "https://www.engadget.com/img/gallery/why-your-gopro-webcam-app-wont-open-and-how-to-fix-it/l-intro-1797522374.jpg",
+      "published": "2026-12-29T18:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Get Your Home Ready for Winter Storms With This Expert-Approved Checklist",
+      "summary": "An expert shares the steps he takes every winter to keep his pipes, chimney and heating system from failing in the cold.",
+      "link": "https://www.cnet.com/home/services/experts-winter-safety-checklist/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/36d0f4d3-85f0-47c1-97c8-e4af6d00a98a.jpg",
+      "published": "2026-12-29T17:52:45Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Security",
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company…",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+      "published": "2026-12-29T17:50:11Z"
+    },
+    {
+      "source": "CNET",
       "category": "Science",
-      "title": "Who Had Laser Weapons on Their 2026 Bingo Card?",
+      "title": "The Year of the Laser Weapon? How a Sci-Fi Concept Became a Lot More Real",
       "summary": "As the threat of deadly drones looms, the US government and defense contractors see an answer in high-energy lasers.",
       "link": "https://www.cnet.com/tech/computing/laser-weapons-directed-energy-2026/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/locust-x-3-0027-edit__banner.jpg",
@@ -90,60 +144,6 @@
       "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
-      "summary": "Babe wake up!",
-      "link": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
-      "image": "https://www.engadget.com/img/gallery/lg-just-unveiled-several-gram-pro-laptops-ahead-of-ces-2027/l-intro-1798561103.jpg",
-      "published": "2026-12-29T16:21:06Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "What is the difference between a serial port and a parallel port?",
-      "summary": "Both serial and parallel ports were common in the early days of personal computing, but one of them has since evolved and remains in use today.",
-      "link": "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-difference-between-a-serial-port-and-a-parallel-port/l-intro-1797974240.jpg",
-      "published": "2026-12-29T16:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-      "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The…",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "image": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
-      "published": "2026-12-29T16:12:23Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Google says a hacker stole code from two of its Gemini AI models",
-      "summary": "It's unclear exactly what the attacker obtained.",
-      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-      "image": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
-      "published": "2026-12-29T16:10:24Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
-      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T16:04:50Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The best AirTag alternative that still uses Apple's Find My network",
-      "summary": "Apple's Find My network now works with various third-party Bluetooth trackers. These are the best AirTag alternatives we recommend to keep tabs on your stuff.",
-      "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
-      "image": "https://www.engadget.com/img/gallery/the-best-airtag-alternative-that-still-uses-apples-find-my-network/l-intro-1797958902.jpg",
-      "published": "2026-12-29T15:45:00Z"
     }
   ]
 }
