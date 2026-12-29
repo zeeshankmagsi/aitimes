@@ -1,6 +1,132 @@
 {
-  "edition": "2026-12-29T13:00:49Z",
+  "edition": "2026-12-29T14:00:49Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't…",
+      "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T14:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "A new app wants to redefine your relationship with phone calls",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the co-founders of Clicks, and it's designed to help you find more time…",
+      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T14:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to…",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T13:57:14Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 smartphone releases you can expect in 2027",
+      "summary": "A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.",
+      "link": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "image": "https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg",
+      "published": "2026-12-29T13:45:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
+      "summary": "Sometimes Google’s new AI agent is great, and sometimes it doesn’t even know what it can do.",
+      "link": "https://www.cnet.com/tech/services-and-software/first-time-using-gemini-agent-google-frustrating-impressive/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-14-at-1.15.37-PM.png",
+      "published": "2026-12-29T13:30:08Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How you can give your old router new life as a guest network access point",
+      "summary": "Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.",
+      "link": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+      "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg",
+      "published": "2026-12-29T13:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social…",
+      "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
+      "published": "2026-12-29T13:00:54Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+      "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I…",
+      "link": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+      "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06",
+      "published": "2026-12-29T13:00:52Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+      "published": "2026-12-29T13:00:18Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Samsung’s Galaxy S26 FE Feels Powerful and Affordable Amid RAMageddon Price Hikes",
+      "summary": "Review: Speedy performance and very fast recharging speed give the $699 Galaxy S26 FE the right quality-of-life improvements.",
+      "link": "https://www.cnet.com/tech/mobile/samsungs-galaxy-s26-fe-review/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Galaxy-S26-FE-1.jpg",
+      "published": "2026-12-29T13:00:16Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "People’s Picks: Our Readers Say These Wearables Are Worth Your Money",
+      "summary": "Do you prioritize battery life, durability, comfort or price? CNET readers weigh in to help you find the right fit.",
+      "link": "https://www.cnet.com/tech/mobile/peoples-picks-2026-wearables/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-34-1.png",
+      "published": "2026-12-29T13:00:15Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T13:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T13:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Dear John Ternus: How to lead Apple in 2027",
+      "summary": "A few tips for Apple's CEO as he enters his first full year at the helm.",
+      "link": "https://www.engadget.com/2358431/dear-john-ternus-how-to-lead-apple-in-2027/",
+      "image": "https://www.engadget.com/img/gallery/dear-john-ternus-how-to-lead-apple-in-2027/l-intro-1798497139.jpg",
+      "published": "2026-12-29T13:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "Tech",
@@ -18,132 +144,6 @@
       "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
       "published": "2026-12-29T12:00:15Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but,…",
-      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
-      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
-      "image": "https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG",
-      "published": "2026-12-29T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
-      "image": "https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg",
-      "published": "2026-12-29T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
-      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
-      "image": "https://media.wired.com/photos/68d4d39bf831ba27b0048ddd/master/pass/Should%20You%20Buy%20a%20Chromebook%20or%20a%20Windows%20Laptop_.png",
-      "published": "2026-12-29T11:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T11:11:29Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
-      "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
-      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
-      "image": "https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg",
-      "published": "2026-12-29T11:01:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-      "published": "2026-12-29T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
-      "published": "2026-12-29T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "AT&T Review: Reliable Service, No Frills",
-      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-      "link": "https://www.wired.com/review/att-wireless/",
-      "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
-      "published": "2026-12-29T10:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2019 on Tuesday, Dec. 29, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-29-puzzle-2019/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-29T10:18:07Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1297 on Tuesday, Dec. 29, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-29T10:16:19Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1031 on Tuesday, Dec. 29.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-29T10:13:44Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s…",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "image": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=140&quality=85&auto=format&fit=max&s=5146ad8fcc0936ce7b0e5a493ee17901",
-      "published": "2026-12-29T10:09:46Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
-      "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
-      "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
-      "image": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg",
-      "published": "2026-12-29T10:06:37Z"
     }
   ]
 }
