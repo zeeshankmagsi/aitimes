@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-29T10:00:46Z",
+  "edition": "2026-12-29T11:00:50Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+      "link": "https://www.wired.com/review/att-wireless/",
+      "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
+      "published": "2026-12-29T10:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2019 on Tuesday, Dec. 29, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-29-puzzle-2019/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-29T10:18:07Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1297 on Tuesday, Dec. 29, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-29T10:16:19Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1031 on Tuesday, Dec. 29.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-29T10:13:44Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s…",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "image": "https://i.guim.co.uk/img/media/7b8001ab28eca8ff15610743007f8390c37a725f/1005_287_1985_1588/master/1985.jpg?width=140&quality=85&auto=format&fit=max&s=6dcb2ad861dd6a60f43b2fb051adc9e8",
+      "published": "2026-12-29T10:09:46Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+      "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
+      "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+      "image": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg",
+      "published": "2026-12-29T10:06:37Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Security",
+      "title": "The Worst Hacks of 2026",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "published": "2026-12-29T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone…",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+      "published": "2026-12-29T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Security",
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November,…",
+      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "image": "",
+      "published": "2026-12-29T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -63,87 +144,6 @@
       "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
       "image": "https://image.theregister.com/?imageId=5318539&width=800",
       "published": "2026-12-29T01:28:51Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What actually happens when an EV runs out of battery power while you're driving?",
-      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
-      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
-      "image": "https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg",
-      "published": "2026-12-29T00:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What causes your phone to get hot while charging and when should you be worried?",
-      "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
-      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
-      "image": "https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg",
-      "published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827",
-      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #827 on Tuesday, Dec. 29, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "published": "2026-12-28T23:52:19Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
-      "summary": "Keep your screen dim when you toss and turn.",
-      "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
-      "image": "https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg",
-      "published": "2026-12-28T23:30:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 28",
-      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Monday, Dec. 28.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-      "published": "2026-12-28T23:14:27Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’",
-      "summary": "Springer Nature is working with cybersecurity specialists to examine the extent of the damage.",
-      "link": "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1979406539.jpg",
-      "published": "2026-12-28T22:05:08Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "summary": "The Claudefather is…",
-      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "image": "https://image.theregister.com/?imageId=5318509&width=800",
-      "published": "2026-12-28T22:03:09Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2019 on Tuesday, Dec. 29, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-29-puzzle-2019/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-28T22:00:05Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 29, #1031",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1031 on Tuesday, Dec. 29.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-28T22:00:04Z"
     }
   ]
 }
