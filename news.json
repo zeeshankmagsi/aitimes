@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-28T23:00:47Z",
+  "edition": "2026-12-29T00:01:05Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "summary": "Keep your screen dim when you toss and turn.",
+      "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "image": "https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg",
+      "published": "2026-12-28T23:30:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 28",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Monday, Dec. 28.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-28T23:14:27Z"
+    },
     {
       "source": "CNET",
       "category": "Security",
@@ -54,15 +72,6 @@
       "link": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
       "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
       "published": "2026-12-28T21:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "summary": "Researchers gained full control of the device without needing physical…",
-      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "image": "https://image.theregister.com/?imageId=243874&width=800",
-      "published": "2026-12-28T20:40:38Z"
     },
     {
       "source": "WIRED",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
       "image": "https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg",
       "published": "2026-12-28T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
-      "summary": "It's as cool as it is unnecessary.",
-      "link": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
-      "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/l-intro-1798478495.jpg",
-      "published": "2026-12-28T17:24:27Z"
     }
   ]
 }
