@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-29T01:00:46Z",
+  "edition": "2026-12-29T01:54:40Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "published": "2026-12-29T01:44:59Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
+      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg",
+      "published": "2026-12-29T01:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
       "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
       "published": "2026-12-28T20:11:43Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
-      "summary": "Tune in to 12 playlists of music from all over the world on Dec. 31.",
-      "link": "https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/f6119abc-deff-4ff6-bcf4-66720603d4ae.jpg",
-      "published": "2026-12-28T19:40:50Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Scientists turned fish cells into lasers",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-      "published": "2026-12-28T19:35:02Z"
     }
   ]
 }
