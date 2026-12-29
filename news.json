@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-29T11:00:50Z",
+  "edition": "2026-12-29T12:00:51Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "image": "https://media.wired.com/photos/68d4d39bf831ba27b0048ddd/master/pass/Should%20You%20Buy%20a%20Chromebook%20or%20a%20Windows%20Laptop_.png",
+      "published": "2026-12-29T11:30:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T11:11:29Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+      "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+      "image": "https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg",
+      "published": "2026-12-29T11:01:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "published": "2026-12-29T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+      "published": "2026-12-29T11:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -43,7 +88,7 @@
       "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
       "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s…",
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "image": "https://i.guim.co.uk/img/media/7b8001ab28eca8ff15610743007f8390c37a725f/1005_287_1985_1588/master/1985.jpg?width=140&quality=85&auto=format&fit=max&s=6dcb2ad861dd6a60f43b2fb051adc9e8",
+      "image": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=140&quality=85&auto=format&fit=max&s=5146ad8fcc0936ce7b0e5a493ee17901",
       "published": "2026-12-29T10:09:46Z"
     },
     {
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-29-2026/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
       "published": "2026-12-29T06:02:36Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected…",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-      "image": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=738d952dd58fb4cfe2036b93eea97198",
-      "published": "2026-12-29T05:00:40Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
-      "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-      "image": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
-      "published": "2026-12-29T02:51:38Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
-      "published": "2026-12-29T01:44:59Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
-      "summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
-      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
-      "image": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg",
-      "published": "2026-12-29T01:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "summary": "How many ineligible services fit on the head of a pin?",
-      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "image": "https://image.theregister.com/?imageId=5318539&width=800",
-      "published": "2026-12-29T01:28:51Z"
     }
   ]
 }
