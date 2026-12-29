@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-29T00:01:05Z",
+  "edition": "2026-12-29T01:00:46Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
+      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+      "image": "https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg",
+      "published": "2026-12-29T00:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+      "image": "https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg",
+      "published": "2026-12-29T00:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #827 on Tuesday, Dec. 29, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-28T23:52:19Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -27,6 +54,15 @@
       "link": "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1979406539.jpg",
       "published": "2026-12-28T22:05:08Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "summary": "The Claudefather is…",
+      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "image": "https://image.theregister.com/?imageId=5318509&width=800",
+      "published": "2026-12-28T22:03:09Z"
     },
     {
       "source": "CNET",
@@ -74,6 +110,15 @@
       "published": "2026-12-28T21:00:00Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "summary": "Researchers gained full control of the device without needing physical…",
+      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "image": "https://image.theregister.com/?imageId=243874&width=800",
+      "published": "2026-12-28T20:40:38Z"
+    },
+    {
       "source": "WIRED",
       "category": "Tech",
       "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
@@ -99,51 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
       "published": "2026-12-28T19:35:02Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "There's a good reason why USBs have decimal point formats",
-      "summary": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
-      "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
-      "image": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
-      "published": "2026-12-28T19:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The simple way to stop videos from automatically playing in any browser",
-      "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
-      "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
-      "image": "https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg",
-      "published": "2026-12-28T19:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
-      "summary": "Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider.",
-      "link": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
-      "image": "https://www.engadget.com/img/gallery/5-disadvantages-of-using-an-oled-monitor-other-than-burn-in/l-intro-1797002757.jpg",
-      "published": "2026-12-28T18:15:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "The AI Movie ‘Gods Don’t Give Gifts’ Is a Bad Movie and a Fascinating Experiment",
-      "summary": "Zack London’s sci-fi anthology builds a world where you can buy a memory or trade in your body. The trouble starts when it asks you to feel something.",
-      "link": "https://www.cnet.com/culture/entertainment/ai-movie-gods-dont-give-gifts-review/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GDGG-Cyborg.jpg",
-      "published": "2026-12-28T17:45:28Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "The clever trick Costco and other retailers use to sell TVs",
-      "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
-      "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
-      "image": "https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg",
-      "published": "2026-12-28T17:45:00Z"
     }
   ]
 }
