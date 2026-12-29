@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-29T23:00:47Z",
+  "edition": "2026-12-29T23:39:05Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Science",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for…",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T23:24:45Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "What Apple's iCloud link checks could mean for your security",
+      "summary": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.",
+      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg",
+      "published": "2026-12-29T23:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -68,7 +86,7 @@
       "source": "The Guardian",
       "category": "Security",
       "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers,…",
+      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers,…",
       "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
       "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
       "published": "2026-12-29T21:57:03Z"
@@ -126,24 +144,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
       "published": "2026-12-29T20:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "summary": "Plus it has a whole new family of LLM-assisted…",
-      "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "image": "https://image.theregister.com/?imageId=5318576&width=800",
-      "published": "2026-12-29T19:58:57Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "The Official Best of CES 2027 Awards Are Coming. We’ll Be the Judges",
-      "summary": "CNET, PCMag, ZDNET, Mashable and Lifehacker are joining forces again with the CTA to award the best innovations at the huge tech show. Nominations are open now.",
-      "link": "https://www.cnet.com/tech/the-official-best-of-ces-2027-awards-are-coming-well-be-the-judges/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/best-of-ces.png",
-      "published": "2026-12-29T19:52:58Z"
     }
   ]
 }
