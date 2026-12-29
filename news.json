@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-29T14:00:49Z",
+  "edition": "2026-12-29T15:00:51Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for…",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+      "image": "https://image.theregister.com/?imageId=5317470&width=800",
+      "published": "2026-12-29T14:47:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Should you back up your security camera to an external drive?",
+      "summary": "Backing up your security camera footage to an external hard drive or SD card comes with costs and tradeoffs that can make cloud backups more appealing.",
+      "link": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/",
+      "image": "https://www.engadget.com/img/gallery/should-you-back-up-your-security-camera-to-an-external-drive/l-intro-1797970745.jpg",
+      "published": "2026-12-29T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Common reasons your CarPlay screen is glitching",
+      "summary": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
+      "link": "https://www.engadget.com/2354543/carplay-screen-glitching-common-reasons/",
+      "image": "https://www.engadget.com/img/gallery/common-reasons-your-carplay-screen-is-glitching/l-intro-1797968760.jpg",
+      "published": "2026-12-29T14:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
+      "summary": "A Guardian investigation over the past year shows that millions of Americans are being squeezed by tricks, traps and overcharges This story was supported and co-published by the journalism non-profit the Economic Hardship Reporting…",
+      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "image": "https://i.guim.co.uk/img/media/2204df87d816a4b71e98ddc3422c947fb985fa75/0_522_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0d9f8b0dc5cbfd67bdb41db4fb47ba36",
+      "published": "2026-12-29T14:00:54Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "The Catch App Wants to Help You Find the Right Time to Call Your Friends and Family",
+      "summary": "If you’re having trouble finding time to catch up with someone, the app will call both of you when it detects each of you are free.",
+      "link": "https://www.cnet.com/tech/mobile/catch-app-helps-find-right-time-to-call-friends-family/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Catch-Status-iPhone-on-Lap.png",
+      "published": "2026-12-29T14:00:02Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -13,8 +58,8 @@
     {
       "source": "The Verge",
       "category": "Tech",
-      "title": "A new app wants to redefine your relationship with phone calls",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the co-founders of Clicks, and it's designed to help you find more time…",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time…",
       "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T14:00:00Z"
@@ -23,7 +68,7 @@
       "source": "The Verge",
       "category": "AI",
       "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to…",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
       "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T13:57:14Z"
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/mobile/peoples-picks-2026-wearables/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-34-1.png",
       "published": "2026-12-29T13:00:15Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-29T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Dear John Ternus: How to lead Apple in 2027",
-      "summary": "A few tips for Apple's CEO as he enters his first full year at the helm.",
-      "link": "https://www.engadget.com/2358431/dear-john-ternus-how-to-lead-apple-in-2027/",
-      "image": "https://www.engadget.com/img/gallery/dear-john-ternus-how-to-lead-apple-in-2027/l-intro-1798497139.jpg",
-      "published": "2026-12-29T13:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
-      "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
-      "image": "https://image.theregister.com/?imageId=5316219&width=800",
-      "published": "2026-12-29T12:24:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
-      "published": "2026-12-29T12:00:15Z"
     }
   ]
 }
