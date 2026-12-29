@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-29T09:00:51Z",
+  "edition": "2026-12-29T09:36:54Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+      "summary": "Supply chains and vendors need plentiful standards and flexible access to several…",
+      "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+      "image": "https://image.theregister.com/?imageId=5312493&width=800",
+      "published": "2026-12-29T09:28:00Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -9,6 +18,15 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-29-2026/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
       "published": "2026-12-29T06:02:36Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected…",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "image": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=738d952dd58fb4cfe2036b93eea97198",
+      "published": "2026-12-29T05:00:40Z"
     },
     {
       "source": "Engadget",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-29-puzzle-1031/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
       "published": "2026-12-28T22:00:04Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 29, #1297",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1297 on Sunday, Dec. 29, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-29-puzzle-1297/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-28T22:00:04Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-      "published": "2026-12-28T21:06:04Z"
     }
   ]
 }
