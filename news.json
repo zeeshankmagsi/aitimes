@@ -1,14 +1,14 @@
 {
-  "edition": "2026-12-29T15:00:51Z",
+  "edition": "2026-12-29T16:01:06Z",
   "stories": [
     {
-      "source": "The Register",
+      "source": "Engadget",
       "category": "AI",
-      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for…",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "image": "https://image.theregister.com/?imageId=5317470&width=800",
-      "published": "2026-12-29T14:47:00Z"
+      "title": "The best AirTag alternative that still uses Apple's Find My network",
+      "summary": "Apple's Find My network now works with various third-party Bluetooth trackers. These are the best AirTag alternatives we recommend to keep tabs on your stuff.",
+      "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+      "image": "https://www.engadget.com/img/gallery/the-best-airtag-alternative-that-still-uses-apples-find-my-network/l-intro-1797958902.jpg",
+      "published": "2026-12-29T15:45:00Z"
     },
     {
       "source": "Engadget",
@@ -130,20 +130,20 @@
     {
       "source": "CNET",
       "category": "Tech",
-      "title": "Samsung’s Galaxy S26 FE Feels Powerful and Affordable Amid RAMageddon Price Hikes",
-      "summary": "Review: Speedy performance and very fast recharging speed give the $699 Galaxy S26 FE the right quality-of-life improvements.",
-      "link": "https://www.cnet.com/tech/mobile/samsungs-galaxy-s26-fe-review/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Galaxy-S26-FE-1.jpg",
-      "published": "2026-12-29T13:00:16Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
       "title": "People’s Picks: Our Readers Say These Wearables Are Worth Your Money",
       "summary": "Do you prioritize battery life, durability, comfort or price? CNET readers weigh in to help you find the right fit.",
       "link": "https://www.cnet.com/tech/mobile/peoples-picks-2026-wearables/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-34-1.png",
       "published": "2026-12-29T13:00:15Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-29T13:00:00Z"
     }
   ]
 }
