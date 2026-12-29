@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-29T18:00:45Z",
+  "edition": "2026-12-29T18:01:46Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "Who Had Laser Weapons on Their 2026 Bingo Card?",
+      "summary": "As the threat of deadly drones looms, the US government and defense contractors see an answer in high-energy lasers.",
+      "link": "https://www.cnet.com/tech/computing/laser-weapons-directed-energy-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/locust-x-3-0027-edit__banner.jpg",
+      "published": "2026-12-29T17:47:11Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
       "image": "https://www.engadget.com/img/gallery/the-best-airtag-alternative-that-still-uses-apples-find-my-network/l-intro-1797958902.jpg",
       "published": "2026-12-29T15:45:00Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "Who Gets the Moon’s Radio Spectrum?",
-      "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the…",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980",
-      "published": "2026-12-29T15:00:03Z"
     }
   ]
 }
