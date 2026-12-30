@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-30T09:00:49Z",
+  "edition": "2026-12-30T10:00:44Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+      "summary": "Take a number and put your name on the list – yes, it'll be a long…",
+      "link": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+      "image": "https://image.theregister.com/?imageId=5313444&width=800",
+      "published": "2026-12-30T09:26:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T22:44:41Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Anthropic Disables System-Scanning Software on Claude Apps",
-      "summary": "The AI company apologized for code it said was meant to test for fraud.",
-      "link": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2261973888.jpeg",
-      "published": "2026-12-29T22:15:22Z"
     }
   ]
 }
