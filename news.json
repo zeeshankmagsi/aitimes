@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-30T05:00:45Z",
+  "edition": "2026-12-30T06:00:59Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A…",
+      "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "image": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=140&quality=85&auto=format&fit=max&s=342417aa46f1d329e59f03092eea7c02",
+      "published": "2026-12-30T05:00:11Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-30-puzzle-2020/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-29T22:00:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 30, #1032",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1032 on Wednesday, Dec. 30.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-30-puzzle-1032/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-29T22:00:02Z"
     }
   ]
 }
