@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-30T00:00:52Z",
+  "edition": "2026-12-30T01:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The reason why some USB ports are white",
+      "summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg",
+      "published": "2026-12-30T00:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
+      "summary": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
+      "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
+      "published": "2026-12-29T23:58:32Z"
+    },
     {
       "source": "The Verge",
       "category": "Science",
@@ -102,15 +120,6 @@
     },
     {
       "source": "CNET",
-      "category": "Tech",
-      "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
-      "summary": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
-      "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
-      "published": "2026-12-29T21:20:37Z"
-    },
-    {
-      "source": "CNET",
       "category": "AI",
       "title": "Your PlayStation Data May Be Training Sony’s AI",
       "summary": "The policy took effect in September, though Sony didn’t notify players until this week.",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
       "image": "https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg",
       "published": "2026-12-29T21:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
-      "published": "2026-12-29T20:41:40Z"
     }
   ]
 }
