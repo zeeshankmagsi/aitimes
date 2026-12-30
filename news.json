@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-30T06:00:59Z",
+  "edition": "2026-12-30T06:28:26Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli…",
+      "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/1300_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=88c88d9ab85239519a320cf045b1217d",
+      "published": "2026-12-30T06:00:13Z"
+    },
     {
       "source": "The Guardian",
       "category": "Tech",
@@ -134,15 +143,6 @@
       "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1298 on Wednesday, Dec. 30, then all four answers.",
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-30-puzzle-1298/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-29T22:00:23Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 30, #2020",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2020 on Wednesday, Dec. 30, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-30-puzzle-2020/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
       "published": "2026-12-29T22:00:23Z"
     }
   ]
