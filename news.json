@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-30T16:00:45Z",
+  "edition": "2026-12-30T17:01:00Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
+      "summary": "While the latest phones are chock full of cool tricks, many of these features have trickled down to older models, too.",
+      "link": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Messenger_creation_A6FE6526-A5FC-4C40-B164-B8418EE55449.jpeg",
+      "published": "2026-12-30T16:26:12Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+      "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that…",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+      "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
+      "published": "2026-12-30T16:00:26Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
       "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
       "published": "2026-12-30T13:51:35Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
-      "summary": "Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what’s coming next?",
-      "link": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Vilo-Vele-Anzellan-seated-1.jpg",
-      "published": "2026-12-30T13:30:08Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Big Tech Got Roasted in 2026. These Were the 7 Most Brutal Takedowns",
-      "summary": "From SNL to Lorde, these pop culture moments dealt with the dark realities of tech.",
-      "link": "https://www.cnet.com/tech/services-and-software/best-anti-ai-pop-culture-2026/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-9-2.png",
-      "published": "2026-12-30T13:30:08Z"
     }
   ]
 }
