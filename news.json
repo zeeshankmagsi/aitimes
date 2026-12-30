@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-30T18:00:51Z",
+  "edition": "2026-12-30T19:00:45Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.…",
+      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T18:25:25Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "published": "2026-12-30T18:02:06Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -18,15 +36,6 @@
       "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
       "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
       "published": "2026-12-30T17:24:54Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "published": "2026-12-30T17:04:41Z"
     },
     {
       "source": "ZDNet",
@@ -110,6 +119,15 @@
       "published": "2026-12-30T15:00:13Z"
     },
     {
+      "source": "IEEE Spectrum",
+      "category": "Science",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its…",
+      "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "image": "https://assets.rbl.ms/68942351/origin.png",
+      "published": "2026-12-30T15:00:03Z"
+    },
+    {
       "source": "The Register",
       "category": "AI",
       "title": "Airport departure board has lost the GPS plot",
@@ -126,24 +144,6 @@
       "link": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
       "image": "https://image.theregister.com/?imageId=1589584&width=800",
       "published": "2026-12-30T14:36:40Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T14:28:47Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Science",
-      "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
-      "summary": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter? Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out…",
-      "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
-      "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
-      "published": "2026-12-30T14:00:26Z"
     }
   ]
 }
