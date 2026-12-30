@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-30T17:01:00Z",
+  "edition": "2026-12-30T18:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+      "summary": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
+      "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
+      "image": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg",
+      "published": "2026-12-30T17:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+      "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
+      "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
+      "published": "2026-12-30T17:24:54Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "published": "2026-12-30T17:04:41Z"
+    },
     {
       "source": "ZDNet",
       "category": "AI",
@@ -76,7 +103,7 @@
     {
       "source": "ZDNet",
       "category": "Tech",
-      "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
       "summary": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
       "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/5f043965-d4e3-40e0-9e3c-0596ff218af0.jpg",
@@ -117,33 +144,6 @@
       "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
       "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
       "published": "2026-12-30T14:00:26Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-      "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=140&quality=85&auto=format&fit=max&s=c6ffffd90ea8ba9566ec56f14c4d5c96",
-      "published": "2026-12-30T14:00:25Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame,…",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T14:00:00Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "title": "Top Tech 2027",
-      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI…",
-      "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
-      "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
-      "published": "2026-12-30T13:51:35Z"
     }
   ]
 }
