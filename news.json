@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-30T03:00:50Z",
+  "edition": "2026-12-30T04:00:46Z",
   "stories": [
     {
       "source": "BBC News",
@@ -8,7 +8,16 @@
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "published": "2026-12-30T02:58:57Z"
+      "published": "2026-12-30T03:43:45Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 30.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "published": "2026-12-30T03:12:35Z"
     },
     {
       "source": "Engadget",
@@ -135,15 +144,6 @@
       "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-30-puzzle-1032/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
       "published": "2026-12-29T22:00:02Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Security",
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers,…",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
-      "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
-      "published": "2026-12-29T21:57:03Z"
     }
   ]
 }
