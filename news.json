@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-30T14:00:45Z",
+  "edition": "2026-12-30T15:00:53Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Airport departure board has lost the GPS plot",
+      "summary": "Chrome wants Windows services while passengers just want to get…",
+      "link": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+      "image": "https://image.theregister.com/?imageId=5318598&width=800",
+      "published": "2026-12-30T14:40:59Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "International Space Station chills out during the holidays",
+      "summary": "Three spacewalks = one restored cooling…",
+      "link": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+      "image": "https://image.theregister.com/?imageId=1589584&width=800",
+      "published": "2026-12-30T14:36:40Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T14:28:47Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Science",
+      "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
+      "summary": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter? Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out…",
+      "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
+      "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5",
+      "published": "2026-12-30T14:00:26Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=140&quality=85&auto=format&fit=max&s=c6ffffd90ea8ba9566ec56f14c4d5c96",
+      "published": "2026-12-30T14:00:25Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +54,15 @@
       "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-30T14:00:00Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "title": "Top Tech 2027",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI…",
+      "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
+      "published": "2026-12-30T13:51:35Z"
     },
     {
       "source": "CNET",
@@ -90,60 +144,6 @@
       "link": "https://www.cnet.com/roadshow/automobiles/self-driving-car-rental-zevo-tensor/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/4133455c-6f9b-4e90-a9c2-f5662b613ebc.jpg",
       "published": "2026-12-30T13:00:06Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
-      "summary": "The GW200's open-back design delivers a rare \"in the room\" feel without wires, as long as you don't mind everyone else hearing it too.",
-      "link": "https://www.engadget.com/2359214/grado-gw200-review/",
-      "image": "https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg",
-      "published": "2026-12-30T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "9 Foods You Should Be Making in the Air Fryer, but Probably Aren’t",
-      "summary": "If your air fryer recipe repertoire is still just wings and fries, we’d like a word.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/9-foods-you-should-be-making-in-the-air-fryer-but-probably-arent/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/98b1a817-3de8-4284-bb10-5dfbad1f02f8.jpg",
-      "published": "2026-12-30T12:09:07Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-      "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4",
-      "published": "2026-12-30T12:00:20Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
-      "published": "2026-12-30T12:00:04Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T12:00:00Z"
     }
   ]
 }
