@@ -1,6 +1,51 @@
 {
-  "edition": "2026-12-30T15:10:52Z",
+  "edition": "2026-12-30T16:00:45Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Why some of your sent emails keep going to spam",
+      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
+      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "image": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg",
+      "published": "2026-12-30T15:45:00Z"
+    },
+    {
+      "source": "BBC News",
+      "category": "AI",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "published": "2026-12-30T15:32:19Z"
+    },
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+      "summary": "From innovative ear cushions to easily replaceable batteries, two pairs of headphones stood out from the dozens we tested this year.",
+      "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Headphones-SERP-feature-image-1.jpg",
+      "published": "2026-12-30T15:29:43Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "SpaceX unveils plans to sling satellites at the the Moon",
+      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the…",
+      "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+      "image": "https://image.theregister.com/?imageId=234630&width=800",
+      "published": "2026-12-30T15:26:56Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on…",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T15:23:46Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/best-anti-ai-pop-culture-2026/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-9-2.png",
       "published": "2026-12-30T13:30:08Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
-      "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
-      "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
-      "image": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
-      "published": "2026-12-30T13:15:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching…",
-      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "image": "https://image.theregister.com/?imageId=1683874&width=800",
-      "published": "2026-12-30T13:11:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
-      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
-      "link": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
-      "image": "https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg",
-      "published": "2026-12-30T13:00:53Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Don’t Bring Your Old Tech Into 2027. Here’s How to Recycle It",
-      "summary": "Retailers such as Best Buy and Staples take most computers and printers at in-store drop-off sites.",
-      "link": "https://www.cnet.com/tech/computing/the-right-way-to-get-rid-of-old-laptops-pcs-and-printers-and-its-free/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/cbcd5942-8195-4883-959e-0b8545b8db2a.jpg",
-      "published": "2026-12-30T13:00:41Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-      "published": "2026-12-30T13:00:27Z"
     }
   ]
 }
