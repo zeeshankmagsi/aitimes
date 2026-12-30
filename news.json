@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-29T23:39:05Z",
+  "edition": "2026-12-30T00:00:52Z",
   "stories": [
     {
       "source": "The Verge",
@@ -9,6 +9,15 @@
       "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-29T23:24:45Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "summary": "The FBI is reportedly on the…",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "image": "https://image.theregister.com/?imageId=5318585&width=800",
+      "published": "2026-12-29T23:24:30Z"
     },
     {
       "source": "Engadget",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
       "published": "2026-12-29T20:41:40Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Tech",
-      "title": "Tech Life",
-      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
-      "published": "2026-12-29T20:30:00Z"
     }
   ]
 }
