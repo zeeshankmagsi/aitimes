@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-30T01:00:45Z",
+  "edition": "2026-12-30T02:01:02Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
+      "published": "2026-12-30T01:21:01Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How to block any website on Chrome",
+      "summary": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
+      "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg",
+      "published": "2026-12-30T01:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #828 on Wednesday, Dec. 30, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "published": "2026-12-30T00:42:22Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
       "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
       "published": "2026-12-29T21:57:03Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Your PlayStation Data May Be Training Sony’s AI",
-      "summary": "The policy took effect in September, though Sony didn’t notify players until this week.",
-      "link": "https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/004bfb4a-6adf-4a3c-a275-8824378c32a1.jpg",
-      "published": "2026-12-29T21:02:38Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Security",
-      "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
-      "summary": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
-      "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg",
-      "published": "2026-12-29T21:01:49Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
-      "summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
-      "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
-      "image": "https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg",
-      "published": "2026-12-29T21:00:00Z"
     }
   ]
 }
