@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-30T19:00:45Z",
+  "edition": "2026-12-30T20:00:58Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+      "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
+      "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/slitazhero.jpg",
+      "published": "2026-12-30T19:00:03Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "summary": "Anthropic has yet to publicly comment on the allegations.",
+      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+      "published": "2026-12-30T18:56:55Z"
+    },
     {
       "source": "The Verge",
       "category": "Tech",
@@ -83,15 +101,6 @@
       "published": "2026-12-30T15:29:43Z"
     },
     {
-      "source": "The Register",
-      "category": "Science",
-      "title": "SpaceX unveils plans to sling satellites at the the Moon",
-      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the…",
-      "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-      "image": "https://image.theregister.com/?imageId=234630&width=800",
-      "published": "2026-12-30T15:26:56Z"
-    },
-    {
       "source": "The Verge",
       "category": "AI",
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -128,22 +137,13 @@
       "published": "2026-12-30T15:00:03Z"
     },
     {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Airport departure board has lost the GPS plot",
-      "summary": "Chrome wants Windows services while passengers just want to get…",
-      "link": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-      "image": "https://image.theregister.com/?imageId=5318598&width=800",
-      "published": "2026-12-30T14:40:59Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "International Space Station chills out during the holidays",
-      "summary": "Three spacewalks = one restored cooling…",
-      "link": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-      "image": "https://image.theregister.com/?imageId=1589584&width=800",
-      "published": "2026-12-30T14:36:40Z"
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T14:28:47Z"
     }
   ]
 }
