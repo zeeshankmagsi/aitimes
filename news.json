@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-30T20:00:58Z",
+  "edition": "2026-12-30T21:00:48Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+      "summary": "For ultrawide fans, the company also has a new 57-inch model.",
+      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+      "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg",
+      "published": "2026-12-30T20:13:55Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Science",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "published": "2026-12-30T20:12:33Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human…",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
+      "published": "2026-12-30T19:53:28Z"
+    },
     {
       "source": "ZDNet",
       "category": "Tech",
@@ -101,6 +128,15 @@
       "published": "2026-12-30T15:29:43Z"
     },
     {
+      "source": "The Register",
+      "category": "Science",
+      "title": "SpaceX unveils plans to sling satellites at the the Moon",
+      "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the…",
+      "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+      "image": "https://image.theregister.com/?imageId=234630&width=800",
+      "published": "2026-12-30T15:26:56Z"
+    },
+    {
       "source": "The Verge",
       "category": "AI",
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-30T15:23:46Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
-      "summary": "​The gaming stories that captured your imagination in 2026 were often as surprising as the games themselves • Don’t get Pushing Buttons delivered to your inbox? Sign up here Happy new year, Pushing Buttons readers! As is tradition, we’re…",
-      "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
-      "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb",
-      "published": "2026-12-30T15:00:24Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
-      "summary": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
-      "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/5f043965-d4e3-40e0-9e3c-0596ff218af0.jpg",
-      "published": "2026-12-30T15:00:13Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Science",
-      "title": "11 Engineering Milestones to Expect in 2027",
-      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its…",
-      "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-      "image": "https://assets.rbl.ms/68942351/origin.png",
-      "published": "2026-12-30T15:00:03Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T14:28:47Z"
     }
   ]
 }
