@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-30T21:24:36Z",
+  "edition": "2026-12-30T22:00:48Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims",
+      "summary": "Dozens of states accused parent company Snap of making the app addictive and dangerous to teens.",
+      "link": "https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/810cfc34-baa8-476d-a557-ebad6f668c40.jpg",
+      "published": "2026-12-30T21:17:04Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
       "image": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg",
       "published": "2026-12-30T15:45:00Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "published": "2026-12-30T15:32:19Z"
     }
   ]
 }
