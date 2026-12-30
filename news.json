@@ -1,6 +1,96 @@
 {
-  "edition": "2026-12-30T13:00:48Z",
+  "edition": "2026-12-30T14:00:45Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame,…",
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T14:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
+      "summary": "Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what’s coming next?",
+      "link": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Vilo-Vele-Anzellan-seated-1.jpg",
+      "published": "2026-12-30T13:30:08Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Big Tech Got Roasted in 2026. These Were the 7 Most Brutal Takedowns",
+      "summary": "From SNL to Lorde, these pop culture moments dealt with the dark realities of tech.",
+      "link": "https://www.cnet.com/tech/services-and-software/best-anti-ai-pop-culture-2026/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/image-9-2.png",
+      "published": "2026-12-30T13:30:08Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+      "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
+      "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+      "image": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
+      "published": "2026-12-30T13:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching…",
+      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "image": "https://image.theregister.com/?imageId=1683874&width=800",
+      "published": "2026-12-30T13:11:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
+      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
+      "link": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "image": "https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg",
+      "published": "2026-12-30T13:00:53Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Don’t Bring Your Old Tech Into 2027. Here’s How to Recycle It",
+      "summary": "Retailers such as Best Buy and Staples take most computers and printers at in-store drop-off sites.",
+      "link": "https://www.cnet.com/tech/computing/the-right-way-to-get-rid-of-old-laptops-pcs-and-printers-and-its-free/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/cbcd5942-8195-4883-959e-0b8545b8db2a.jpg",
+      "published": "2026-12-30T13:00:41Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "published": "2026-12-30T13:00:27Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Bought an iPhone Duo? Change These 7 Settings for the Best Foldable Experience",
+      "summary": "Apple’s first foldable, iPhone Duo is unlike any other iPhone you’ve ever used. It has a slight learning curve, and these tips will help make that transition easier for you.",
+      "link": "https://www.cnet.com/tech/mobile/iphone-duo-change-these-7-settings/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_20261223_143159.jpg",
+      "published": "2026-12-30T13:00:07Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Can You Make Money by Renting Out a Self-Driving Car? This Company Plans to Find Out",
+      "summary": "Exclusive: Car-sharing platform Zevo will buy and operate several autonomous vehicles from Tensor to gather real-world data for would-be buyers.",
+      "link": "https://www.cnet.com/roadshow/automobiles/self-driving-car-rental-zevo-tensor/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/4133455c-6f9b-4e90-a9c2-f5662b613ebc.jpg",
+      "published": "2026-12-30T13:00:06Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -8,6 +98,15 @@
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T13:00:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+      "summary": "The GW200's open-back design delivers a rare \"in the room\" feel without wires, as long as you don't mind everyone else hearing it too.",
+      "link": "https://www.engadget.com/2359214/grado-gw200-review/",
+      "image": "https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg",
       "published": "2026-12-30T13:00:00Z"
     },
     {
@@ -45,105 +144,6 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-30T12:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "summary": "Open source database community takes cues from PostgreSQL as it courts…",
-      "link": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "image": "https://image.theregister.com/?imageId=5317053&width=800",
-      "published": "2026-12-30T11:59:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=140&quality=85&auto=format&fit=max&s=a0bc5c7c531c09a4ca5427a94b101416",
-      "published": "2026-12-30T11:46:55Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
-      "published": "2026-12-30T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-      "published": "2026-12-30T11:30:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed…",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T11:00:48Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
-      "published": "2026-12-30T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-      "published": "2026-12-30T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Year That MAHA Crashed and Burned",
-      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "link": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-      "image": "https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg",
-      "published": "2026-12-30T11:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
-      "summary": "Trump may not be able to sell early access to his Truth Social posts for much longer.",
-      "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
-      "image": "https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg",
-      "published": "2026-12-30T10:49:52Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "Security",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "published": "2026-12-30T10:47:35Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-      "summary": "The vision has changed in the last 27…",
-      "link": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-      "image": "https://image.theregister.com/?imageId=5318592&width=800",
-      "published": "2026-12-30T10:41:00Z"
     }
   ]
 }
