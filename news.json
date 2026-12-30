@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-30T12:00:53Z",
+  "edition": "2026-12-30T13:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T13:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "9 Foods You Should Be Making in the Air Fryer, but Probably Aren’t",
+      "summary": "If your air fryer recipe repertoire is still just wings and fries, we’d like a word.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/9-foods-you-should-be-making-in-the-air-fryer-but-probably-arent/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/98b1a817-3de8-4284-bb10-5dfbad1f02f8.jpg",
+      "published": "2026-12-30T12:09:07Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.…",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4",
+      "published": "2026-12-30T12:00:20Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "published": "2026-12-30T12:00:04Z"
+    },
     {
       "source": "The Verge",
       "category": "Security",
@@ -23,7 +59,7 @@
       "source": "The Guardian",
       "category": "AI",
       "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "summary": "Microsoft AI CEO Mustafa Suleyman predicts a major ‘loss of control’ incident as advanced agents start operating from laptops by July Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of…",
+      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a…",
       "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
       "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=140&quality=85&auto=format&fit=max&s=a0bc5c7c531c09a4ca5427a94b101416",
       "published": "2026-12-30T11:46:55Z"
@@ -57,20 +93,20 @@
     },
     {
       "source": "WIRED",
-      "category": "AI",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-      "published": "2026-12-30T11:00:00Z"
-    },
-    {
-      "source": "WIRED",
       "category": "Tech",
       "title": "Focal Diva Mezza Utopia Review: A Class of One",
       "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
       "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
       "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "published": "2026-12-30T11:00:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
       "published": "2026-12-30T11:00:00Z"
     },
     {
@@ -108,42 +144,6 @@
       "link": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
       "image": "https://image.theregister.com/?imageId=5318592&width=800",
       "published": "2026-12-30T10:41:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-      "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-      "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
-      "published": "2026-12-30T10:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-      "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-      "image": "https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/master/pass/GettyImages-2291885807.jpg",
-      "published": "2026-12-30T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Job titles of the future: Neural implant trainer",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had…",
-      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "image": "",
-      "published": "2026-12-30T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Science",
-      "title": "Here are the climate highs and lows of 2026",
-      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.…",
-      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "image": "",
-      "published": "2026-12-30T10:00:00Z"
     }
   ]
 }
