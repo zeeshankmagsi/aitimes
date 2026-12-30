@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-30T22:00:48Z",
+  "edition": "2026-12-30T23:00:43Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "Tech",
+      "title": "How to use your Android phone one-handed: 6 settings that make it easier",
+      "summary": "Whether it’s out of convenience or necessity, using your phone one-handed is easier than ever. Here’s how to set up your device.",
+      "link": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Messenger_creation_EFA1E538-EABC-4D8B-93FB-14CE9B82235B.jpeg",
+      "published": "2026-12-30T22:00:14Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1033 on Thursday, Dec. 31.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-30T22:00:07Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1299 on Thursday, Dec. 31, followed by all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-30T22:00:06Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2021 on Thursday, Dec. 31, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-30T22:00:06Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
       "image": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg",
       "published": "2026-12-30T17:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
-      "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
-      "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
-      "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
-      "published": "2026-12-30T17:24:54Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
-      "summary": "While the latest phones are chock full of cool tricks, many of these features have trickled down to older models, too.",
-      "link": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Messenger_creation_A6FE6526-A5FC-4C40-B164-B8418EE55449.jpeg",
-      "published": "2026-12-30T16:26:12Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
-      "published": "2026-12-30T16:00:26Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Why some of your sent emails keep going to spam",
-      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
-      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
-      "image": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg",
-      "published": "2026-12-30T15:45:00Z"
     }
   ]
 }
