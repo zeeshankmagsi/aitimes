@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-30T08:00:42Z",
+  "edition": "2026-12-30T09:00:49Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could…",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "image": "https://i.guim.co.uk/img/media/4c1373189f950b6afdd722c2865cbc29fc9ba9bb/529_461_379_303/master/379.png?width=140&quality=85&auto=format&fit=max&s=502a87b75450786ceb3184dc37364edc",
+      "published": "2026-12-30T08:00:16Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+      "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance,…",
+      "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+      "image": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=ced4719ec99144b3b435dd42c406c61f",
+      "published": "2026-12-30T08:00:16Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2261973888.jpeg",
       "published": "2026-12-29T22:15:22Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-      "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
-      "published": "2026-12-29T22:09:49Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 30, #1298",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1298 on Wednesday, Dec. 30, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-30-puzzle-1298/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-29T22:00:23Z"
     }
   ]
 }
