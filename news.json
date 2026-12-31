@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T04:00:45Z",
+  "edition": "2026-12-31T05:00:47Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Tech",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "published": "2026-12-31T04:30:42Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
       "image": "https://image.theregister.com/?imageId=5318640&width=800",
       "published": "2026-12-30T20:01:59Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
-      "published": "2026-12-30T19:53:28Z"
     }
   ]
 }
