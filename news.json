@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T01:00:42Z",
+  "edition": "2026-12-31T02:00:46Z",
   "stories": [
+    {
+      "source": "BBC News",
+      "category": "Security",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "published": "2026-12-31T01:52:39Z"
+    },
     {
       "source": "CNET",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/slitazhero.jpg",
       "published": "2026-12-30T19:00:03Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "summary": "Anthropic has yet to publicly comment on the allegations.",
-      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
-      "published": "2026-12-30T18:56:55Z"
     }
   ]
 }
