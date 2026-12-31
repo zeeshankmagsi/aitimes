@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-31T16:00:45Z",
+  "edition": "2026-12-31T17:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
+      "summary": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
+      "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
+      "published": "2026-12-31T16:35:42Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "ManxOS steps onto the stage to honor the Isle of Man",
+      "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added…",
+      "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+      "image": "https://image.theregister.com/?imageId=5318761&width=800",
+      "published": "2026-12-31T16:30:00Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
       "image": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
       "published": "2026-12-31T12:00:50Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the…",
-      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "image": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=140&quality=85&auto=format&fit=max&s=caea834b3f10edb78a3316ad2aeeb44f",
-      "published": "2026-12-31T12:00:49Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "The best cars Ars Technica drove in 2026",
-      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
-      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
-      "published": "2026-12-31T12:00:03Z"
     }
   ]
 }
