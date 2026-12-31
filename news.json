@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T18:46:28Z",
+  "edition": "2026-12-31T19:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January",
+      "summary": "Check out these titles, as well as a new docu-series hosted by Ronan Farrow, arriving this month.",
+      "link": "https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/noah-wyle.jpg",
+      "published": "2026-12-31T18:30:06Z"
+    },
     {
       "source": "ZDNet",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
       "image": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
       "published": "2026-12-31T13:15:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-      "published": "2026-12-31T13:00:55Z"
     }
   ]
 }
