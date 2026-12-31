@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T02:00:46Z",
+  "edition": "2026-12-31T02:42:41Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
+      "summary": "Whichever viral animal captured your heart this year – be it Punch the monkey or Neil the seal – you could buy the T-shirt, sticker or mug almost instantly Get our weekend culture and lifestyle email In 2026, by the time a viral story…",
+      "link": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
+      "image": "https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9f1e3e7405caeb87e2016e896b476c9c",
+      "published": "2026-12-31T02:25:54Z"
+    },
     {
       "source": "BBC News",
       "category": "Security",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
       "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
       "published": "2026-12-30T19:53:28Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
-      "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
-      "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/slitazhero.jpg",
-      "published": "2026-12-30T19:00:03Z"
     }
   ]
 }
