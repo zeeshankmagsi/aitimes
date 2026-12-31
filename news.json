@@ -1,6 +1,42 @@
 {
-  "edition": "2026-12-31T14:00:44Z",
+  "edition": "2026-12-31T15:00:49Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Ladybird browser flies onto Windows",
+      "summary": "Indie browser hits alpha status and is an alternative to the status…",
+      "link": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "image": "https://image.theregister.com/?imageId=5318735&width=800",
+      "published": "2026-12-31T14:09:47Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Science",
+      "title": "Pushing 50, Voyager 1 returns to science operations",
+      "summary": "Veteran probes get ready for a half century since…",
+      "link": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+      "image": "https://image.theregister.com/?imageId=249462&width=800",
+      "published": "2026-12-31T14:02:31Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Tech",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to…",
+      "link": "https://spectrum.ieee.org/weird-times-in-tech",
+      "image": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+      "published": "2026-12-31T14:00:03Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Acorn A3000 finds new life in a modern desktop companion",
+      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s…",
+      "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
+      "image": "https://image.theregister.com/?imageId=195361&width=800",
+      "published": "2026-12-31T13:44:59Z"
+    },
     {
       "source": "CNET",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-31T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "image": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg",
-      "published": "2026-12-31T12:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-      "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
-      "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-      "image": "https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg",
-      "published": "2026-12-31T11:38:47Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was…",
-      "link": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-      "image": "https://image.theregister.com/?imageId=5313873&width=800",
-      "published": "2026-12-31T11:33:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "image": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-      "published": "2026-12-31T11:30:00Z"
     }
   ]
 }
