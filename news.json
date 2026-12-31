@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-31T21:00:48Z",
+  "edition": "2026-12-31T22:00:40Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
+      "summary": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
+      "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
+      "published": "2026-12-31T21:13:39Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+      "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
+      "published": "2026-12-31T21:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "summary": "Does vinyl still sound better when the music comes from pixels?",
+      "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "image": "https://image.theregister.com/?imageId=5318783&width=800",
+      "published": "2026-12-31T19:42:50Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -74,15 +101,6 @@
       "published": "2026-12-31T16:59:39Z"
     },
     {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
-      "summary": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
-      "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
-      "published": "2026-12-31T16:35:42Z"
-    },
-    {
       "source": "The Register",
       "category": "Tech",
       "title": "ManxOS steps onto the stage to honor the Isle of Man",
@@ -126,24 +144,6 @@
       "link": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
       "image": "https://image.theregister.com/?imageId=249462&width=800",
       "published": "2026-12-31T14:02:31Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "Here’s to a Year of Innovating Interestingly",
-      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to…",
-      "link": "https://spectrum.ieee.org/weird-times-in-tech",
-      "image": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
-      "published": "2026-12-31T14:00:03Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Acorn A3000 finds new life in a modern desktop companion",
-      "summary": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s…",
-      "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-      "image": "https://image.theregister.com/?imageId=195361&width=800",
-      "published": "2026-12-31T13:44:59Z"
     }
   ]
 }
