@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-30T23:00:43Z",
+  "edition": "2026-12-31T00:00:48Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles",
+      "summary": "NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.",
+      "link": "https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/0b1c3af5-e05b-4bbe-8d30-3c15cb6bfce1.jpg",
+      "published": "2026-12-30T23:13:27Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+      "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg",
+      "published": "2026-12-30T23:04:48Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "Tech",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-30T22:59:07Z"
+    },
     {
       "source": "ZDNet",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
       "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
       "published": "2026-12-30T18:56:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.…",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T18:25:25Z"
-    },
-    {
-      "source": "BBC News",
-      "category": "AI",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "published": "2026-12-30T18:02:06Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
-      "summary": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
-      "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
-      "image": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg",
-      "published": "2026-12-30T17:45:00Z"
     }
   ]
 }
