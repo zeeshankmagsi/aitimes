@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T18:00:58Z",
+  "edition": "2026-12-31T18:46:28Z",
   "stories": [
+    {
+      "source": "ZDNet",
+      "category": "AI",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+      "published": "2026-12-31T18:05:08Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -9,6 +18,15 @@
       "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
       "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
       "published": "2026-12-31T17:45:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "summary": "Sorry, security teams: You've got a lot of work to…",
+      "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "image": "https://image.theregister.com/?imageId=228607&width=800",
+      "published": "2026-12-31T17:17:01Z"
     },
     {
       "source": "CNET",
@@ -41,7 +59,7 @@
       "source": "The Guardian",
       "category": "AI",
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising…",
+      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing…",
       "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
       "published": "2026-12-31T15:45:21Z"
@@ -126,24 +144,6 @@
       "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
       "published": "2026-12-31T13:00:55Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "2026: a year in art on The Verge",
-      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed…",
-      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-31T13:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Google picked the wrong year to try premium laptops again",
-      "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
-      "link": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
-      "image": "https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg",
-      "published": "2026-12-31T13:00:00Z"
     }
   ]
 }
