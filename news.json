@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-31T19:00:45Z",
+  "edition": "2026-12-31T20:00:48Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash…",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2026-12-31T19:24:54Z"
+    },
+    {
+      "source": "CNET",
+      "category": "AI",
+      "title": "Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27",
+      "summary": "AI is getting woven throughout the iPhone’s system, but you can still disable some Apple Intelligence features.",
+      "link": "https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/1_1c93bb.png",
+      "published": "2026-12-31T19:00:14Z"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "category": "Science",
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.",
+      "link": "https://spectrum.ieee.org/computer-science-board-game",
+      "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+      "published": "2026-12-31T19:00:02Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
       "image": "https://image.theregister.com/?imageId=195361&width=800",
       "published": "2026-12-31T13:44:59Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show",
-      "summary": "The future of machine-mediated commerce? A very boring internet.",
-      "link": "https://www.cnet.com/tech/bots-buying-from-bots-next-internet-ai-agents/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2291479687.jpg",
-      "published": "2026-12-31T13:43:07Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "What Will AI Break in 2027?",
-      "summary": "Expect more scams, hacks and outages.",
-      "link": "https://www.cnet.com/tech/services-and-software/what-will-ai-break-in-2027/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2281153989.jpg",
-      "published": "2026-12-31T13:15:14Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Every browser has to add this privacy switch in 2027",
-      "summary": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
-      "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
-      "image": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
-      "published": "2026-12-31T13:15:00Z"
     }
   ]
 }
