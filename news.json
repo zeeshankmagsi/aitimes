@@ -1,6 +1,87 @@
 {
-  "edition": "2026-12-31T10:00:56Z",
+  "edition": "2026-12-31T10:56:02Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+      "summary": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
+      "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+      "image": "https://www.engadget.com/img/gallery/us-lists-which-cybersecurity-standards-are-most-at-risk-from-ai-cracking/l-intro-1798713722.jpg",
+      "published": "2026-12-31T10:42:58Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+      "published": "2026-12-31T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "link": "https://www.wired.com/gallery/best-travel-cameras/",
+      "image": "https://media.wired.com/photos/68c1e7369f996c85f0188f7a/master/pass/The%207%20Best%20Travel%20Cameras.png",
+      "published": "2026-12-31T10:15:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+      "link": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+      "image": "https://media.wired.com/photos/6b2b0958deb647a04e7d6006/master/pass/GettyImages-1473875390.jpg",
+      "published": "2026-12-31T10:01:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm.…",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+      "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=71cbf2ee9e0e4ea786aa749eb58340b4",
+      "published": "2026-12-31T10:00:48Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The QR Code Backlash Is Back",
+      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+      "link": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+      "image": "https://media.wired.com/photos/6b29a658556785a753a0f695/master/pass/Security_QRCodeBacklash.gif",
+      "published": "2026-12-31T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Science",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries,…",
+      "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+      "published": "2026-12-31T10:00:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of…",
+      "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+      "image": "https://image.theregister.com/?imageId=5316470&width=800",
+      "published": "2026-12-31T09:15:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "summary": "Be wary when someone asks you to download an update over…",
+      "link": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "image": "https://image.theregister.com/?imageId=5318648&width=800",
+      "published": "2026-12-31T08:30:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -63,87 +144,6 @@
       "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
       "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg",
       "published": "2026-12-30T23:04:48Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Tech",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-30T22:59:07Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "Tech",
-      "title": "How to use your Android phone one-handed: 6 settings that make it easier",
-      "summary": "Whether it’s out of convenience or necessity, using your phone one-handed is easier than ever. Here’s how to set up your device.",
-      "link": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Messenger_creation_EFA1E538-EABC-4D8B-93FB-14CE9B82235B.jpeg",
-      "published": "2026-12-30T22:00:14Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1033 on Thursday, Dec. 31.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-30T22:00:07Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1299 on Thursday, Dec. 31, followed by all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-30T22:00:06Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2021 on Thursday, Dec. 31, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-30T22:00:06Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims",
-      "summary": "Dozens of states accused parent company Snap of making the app addictive and dangerous to teens.",
-      "link": "https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/810cfc34-baa8-476d-a557-ebad6f668c40.jpg",
-      "published": "2026-12-30T21:17:04Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely…",
-      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
-      "published": "2026-12-30T21:07:58Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Science",
-      "title": "Why wind power isn't as practical as solar for home use",
-      "summary": "The environmental conditions need to be just right to make it worthwhile.",
-      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
-      "image": "https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg",
-      "published": "2026-12-30T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
-      "summary": "For ultrawide fans, the company also has a new 57-inch model.",
-      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
-      "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg",
-      "published": "2026-12-30T20:13:55Z"
     }
   ]
 }
