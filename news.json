@@ -1,6 +1,24 @@
 {
-  "edition": "2026-12-31T17:00:45Z",
+  "edition": "2026-12-31T18:00:58Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 free diagnostic apps any PC owner can use",
+      "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+      "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
+      "published": "2026-12-31T17:45:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Security",
+      "title": "NSA Names Vulnerable Cryptographic Algorithms, Reiterates Urgent Advisory",
+      "summary": "The agency says advances in quantum computing and AI greatly increase the risk of cyberattacks.",
+      "link": "https://www.cnet.com/tech/services-and-software/nsa-names-vulnerable-cryptographic-algorithms-reiterates-urgent-advisory/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/b12b6cf2-1b76-4f66-830c-534cd893a7fb.jpg",
+      "published": "2026-12-31T16:59:39Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
       "image": "https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg",
       "published": "2026-12-31T13:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-      "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto…",
-      "link": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
-      "image": "https://image.theregister.com/?imageId=5318662&width=800",
-      "published": "2026-12-31T12:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the…",
-      "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-      "image": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c",
-      "published": "2026-12-31T12:00:50Z"
     }
   ]
 }
