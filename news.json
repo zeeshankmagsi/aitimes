@@ -1,6 +1,33 @@
 {
-  "edition": "2026-12-31T22:00:40Z",
+  "edition": "2026-12-31T23:00:55Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1300 on Friday, Jan. 1, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2026-12-31T22:00:13Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1034 on Friday, Jan. 1.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2026-12-31T22:00:12Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Jan. 1, #2022",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2022 on Friday, Jan. 1, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-1-puzzle-2022/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2026-12-31T22:00:12Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
       "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
       "published": "2026-12-31T15:45:21Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
-      "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
-      "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
-      "image": "https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg",
-      "published": "2026-12-31T15:45:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Ladybird browser flies onto Windows",
-      "summary": "Indie browser hits alpha status and is an alternative to the status…",
-      "link": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-      "image": "https://image.theregister.com/?imageId=5318735&width=800",
-      "published": "2026-12-31T14:09:47Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Science",
-      "title": "Pushing 50, Voyager 1 returns to science operations",
-      "summary": "Veteran probes get ready for a half century since…",
-      "link": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-      "image": "https://image.theregister.com/?imageId=249462&width=800",
-      "published": "2026-12-31T14:02:31Z"
     }
   ]
 }
