@@ -1,14 +1,32 @@
 {
-  "edition": "2026-12-31T05:00:47Z",
+  "edition": "2026-12-31T06:00:45Z",
   "stories": [
     {
       "source": "BBC News",
       "category": "Tech",
       "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-      "published": "2026-12-31T04:30:42Z"
+      "published": "2026-12-31T05:26:06Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+      "summary": "The The Death Bets Act has been signed into law.",
+      "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg",
+      "published": "2026-12-31T05:06:20Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people…",
+      "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5",
+      "published": "2026-12-31T05:00:44Z"
     },
     {
       "source": "The Guardian",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
       "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg",
       "published": "2026-12-30T20:13:55Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Science",
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "summary": "The administration's approach to science is even more confused than it needs to be.",
-      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
-      "published": "2026-12-30T20:12:33Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Bringing old OSes back to life on modern hardware",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "link": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "image": "https://image.theregister.com/?imageId=5318640&width=800",
-      "published": "2026-12-30T20:01:59Z"
     }
   ]
 }
