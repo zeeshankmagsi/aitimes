@@ -1,6 +1,15 @@
 {
-  "edition": "2026-12-31T08:00:44Z",
+  "edition": "2026-12-31T09:00:49Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Security",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "summary": "Be wary when someone asks you to download an update over…",
+      "link": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "image": "https://image.theregister.com/?imageId=5318648&width=800",
+      "published": "2026-12-31T08:30:00Z"
+    },
     {
       "source": "BBC News",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
       "image": "https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg",
       "published": "2026-12-30T21:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
-      "summary": "For ultrawide fans, the company also has a new 57-inch model.",
-      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
-      "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg",
-      "published": "2026-12-30T20:13:55Z"
     }
   ]
 }
