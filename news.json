@@ -1,6 +1,24 @@
 {
-  "edition": "2027-01-01T22:00:42Z",
+  "edition": "2027-01-01T23:00:51Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "published": "2027-01-01T22:36:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023",
+      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2023 on Saturday, Jan. 2, then the answer, plus yesterday’s word.",
+      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "published": "2027-01-01T22:00:14Z"
+    },
     {
       "source": "The Verge",
       "category": "Security",
@@ -126,24 +144,6 @@
       "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
       "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1",
       "published": "2027-01-01T14:00:20Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings…",
-      "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T14:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Meet the new tech laws of 2027",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
-      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T13:00:00Z"
     }
   ]
 }
