@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T13:00:42Z",
+  "edition": "2027-01-01T14:00:40Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings…",
+      "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T14:00:00Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -17,6 +26,15 @@
       "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best…",
       "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T13:00:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
       "published": "2027-01-01T13:00:00Z"
     },
     {
@@ -126,24 +144,6 @@
       "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
       "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=3bcde5132664a15b3c944df2bda83dec",
       "published": "2027-01-01T06:00:11Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-      "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI…",
-      "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-      "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
-      "published": "2027-01-01T05:00:10Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and…",
-      "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "image": "https://image.theregister.com/?imageId=5318758&width=800",
-      "published": "2027-01-01T03:55:00Z"
     }
   ]
 }
