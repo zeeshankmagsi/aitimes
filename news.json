@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-01T12:00:40Z",
+  "edition": "2027-01-01T13:00:42Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T13:00:00Z"
+    },
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "What to expect at CES 2027",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best…",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T13:00:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "This Countertop Appliance Is the Cleanest, Fastest Way to Make Bacon (It’s Not the Microwave)",
+      "summary": "I made bacon three ways to find the fastest, easiest way to get crispy strips on the table.",
+      "link": "https://www.cnet.com/home/kitchen-and-household/the-fastest-cleanest-way-to-make-bacon/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/840e3300-76bd-4efb-b464-ee4613d489a5.jpg",
+      "published": "2027-01-01T12:08:03Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "published": "2027-01-01T12:00:59Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "link": "https://www.wired.com/review/hyte-y50/",
+      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
+      "published": "2027-01-01T12:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "AI",
@@ -99,51 +144,6 @@
       "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
       "image": "https://image.theregister.com/?imageId=5318758&width=800",
       "published": "2027-01-01T03:55:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "FCC grants second approval for an orbital AI data center",
-      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
-      "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
-      "published": "2027-01-01T03:39:33Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1300 on Friday, Jan. 1, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2026-12-31T22:00:13Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1034 on Friday, Jan. 1.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2026-12-31T22:00:12Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Jan. 1, #2022",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2022 on Friday, Jan. 1, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-1-puzzle-2022/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2026-12-31T22:00:12Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
-      "summary": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
-      "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
-      "published": "2026-12-31T21:13:39Z"
     }
   ]
 }
