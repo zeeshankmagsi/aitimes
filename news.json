@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T19:00:41Z",
+  "edition": "2027-01-01T20:00:57Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "published": "2027-01-01T19:01:50Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -36,15 +45,6 @@
       "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
       "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
       "published": "2027-01-01T16:50:29Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
-      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
-      "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-      "image": "https://image.theregister.com/?imageId=5318780&width=800",
-      "published": "2027-01-01T16:30:00Z"
     },
     {
       "source": "Ars Technica",
