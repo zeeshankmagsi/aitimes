@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T23:00:51Z",
+  "edition": "2027-01-01T23:38:41Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301",
+      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1301 on Saturday, Jan. 2, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "published": "2027-01-01T23:27:58Z"
+    },
     {
       "source": "Engadget",
       "category": "AI",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
       "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
       "published": "2027-01-01T14:00:22Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use…",
-      "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
-      "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1",
-      "published": "2027-01-01T14:00:20Z"
     }
   ]
 }
