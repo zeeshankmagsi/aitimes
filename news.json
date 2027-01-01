@@ -1,6 +1,24 @@
 {
-  "edition": "2027-01-01T03:00:42Z",
+  "edition": "2027-01-01T04:00:42Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and…",
+      "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+      "image": "https://image.theregister.com/?imageId=5318758&width=800",
+      "published": "2027-01-01T03:55:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+      "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "published": "2027-01-01T03:39:33Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/services-and-software/nsa-names-vulnerable-cryptographic-algorithms-reiterates-urgent-advisory/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/b12b6cf2-1b76-4f66-830c-534cd893a7fb.jpg",
       "published": "2026-12-31T16:59:39Z"
-    },
-    {
-      "source": "The Register",
-      "category": "Tech",
-      "title": "ManxOS steps onto the stage to honor the Isle of Man",
-      "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added…",
-      "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-      "image": "https://image.theregister.com/?imageId=5318761&width=800",
-      "published": "2026-12-31T16:30:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing…",
-      "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
-      "published": "2026-12-31T15:45:21Z"
     }
   ]
 }
