@@ -1,6 +1,24 @@
 {
-  "edition": "2027-01-01T09:00:39Z",
+  "edition": "2027-01-01T10:00:46Z",
   "stories": [
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "The rise of the alt AI accelerators",
+      "summary": "Nothing like a GPU shortage to focus minds and open…",
+      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "image": "https://image.theregister.com/?imageId=5313334&width=800",
+      "published": "2027-01-01T09:14:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "The iPhone is turning 20: share your memories",
+      "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold…",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+      "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e",
+      "published": "2027-01-01T09:00:16Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/noah-wyle.jpg",
       "published": "2026-12-31T18:30:06Z"
-    },
-    {
-      "source": "ZDNet",
-      "category": "AI",
-      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
-      "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
-      "published": "2026-12-31T18:05:08Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 free diagnostic apps any PC owner can use",
-      "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
-      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
-      "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
-      "published": "2026-12-31T17:45:00Z"
     }
   ]
 }
