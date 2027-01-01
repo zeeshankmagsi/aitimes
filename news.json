@@ -1,5 +1,5 @@
 {
-  "edition": "2027-01-01T15:00:40Z",
+  "edition": "2027-01-01T16:00:45Z",
   "stories": [
     {
       "source": "The Guardian",
@@ -92,6 +92,15 @@
       "published": "2027-01-01T12:00:59Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using…",
+      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+      "published": "2027-01-01T12:00:19Z"
+    },
+    {
       "source": "WIRED",
       "category": "Tech",
       "title": "Hyte Y50 Review: A PC Case With Endless Aura",
@@ -135,15 +144,6 @@
       "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
       "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
       "published": "2027-01-01T10:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "How to Start (and Keep) a Healthy Habit (2027)",
-      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
-      "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-      "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
-      "published": "2027-01-01T10:00:00Z"
     }
   ]
 }
