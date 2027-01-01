@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-01T16:00:45Z",
+  "edition": "2027-01-01T17:00:40Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T16:56:47Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "image": "https://image.theregister.com/?imageId=5318780&width=800",
+      "published": "2027-01-01T16:30:00Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and…",
+      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "published": "2027-01-01T16:21:15Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are…",
+      "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
+      "published": "2027-01-01T15:00:23Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Inside the lobbying war over the US AI laws",
+      "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom.",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
+      "published": "2027-01-01T15:00:22Z"
+    },
     {
       "source": "The Guardian",
       "category": "AI",
@@ -92,15 +137,6 @@
       "published": "2027-01-01T12:00:59Z"
     },
     {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "US school group that educates children using AI prepares to open London branch",
-      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using…",
-      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-      "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
-      "published": "2027-01-01T12:00:19Z"
-    },
-    {
       "source": "WIRED",
       "category": "Tech",
       "title": "Hyte Y50 Review: A PC Case With Endless Aura",
@@ -108,42 +144,6 @@
       "link": "https://www.wired.com/review/hyte-y50/",
       "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
       "published": "2027-01-01T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "Best Humidifier for Home, Travel & More (2026)",
-      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
-      "link": "https://www.wired.com/story/best-humidifiers/",
-      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
-      "published": "2027-01-01T11:34:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Science",
-      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
-      "link": "https://www.wired.com/story/best-portable-blenders-2027/",
-      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
-      "published": "2027-01-01T11:09:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other…",
-      "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-      "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a",
-      "published": "2027-01-01T11:00:17Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The 17 Best EVs Coming in 2027",
-      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
-      "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
-      "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
-      "published": "2027-01-01T10:30:00Z"
     }
   ]
 }
