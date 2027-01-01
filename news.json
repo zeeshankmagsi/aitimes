@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T21:00:43Z",
+  "edition": "2027-01-01T22:00:42Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "Security",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T21:08:31Z"
+    },
     {
       "source": "Ars Technica",
       "category": "AI",
@@ -134,15 +143,6 @@
       "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
       "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T13:00:00Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "What to expect at CES 2027",
-      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best…",
-      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2027-01-01T13:00:00Z"
     }
   ]
