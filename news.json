@@ -1,6 +1,33 @@
 {
-  "edition": "2027-01-01T10:00:46Z",
+  "edition": "2027-01-01T11:00:41Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The 17 Best EVs Coming in 2027",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "link": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
+      "published": "2027-01-01T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
+      "published": "2027-01-01T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "title": "Until breathing feels good",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter…",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "image": "",
+      "published": "2027-01-01T10:00:00Z"
+    },
     {
       "source": "The Register",
       "category": "AI",
@@ -117,33 +144,6 @@
       "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2026-12-31T19:24:54Z"
-    },
-    {
-      "source": "CNET",
-      "category": "AI",
-      "title": "Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27",
-      "summary": "AI is getting woven throughout the iPhone’s system, but you can still disable some Apple Intelligence features.",
-      "link": "https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/1_1c93bb.png",
-      "published": "2026-12-31T19:00:14Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Science",
-      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.",
-      "link": "https://spectrum.ieee.org/computer-science-board-game",
-      "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
-      "published": "2026-12-31T19:00:02Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January",
-      "summary": "Check out these titles, as well as a new docu-series hosted by Ronan Farrow, arriving this month.",
-      "link": "https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/noah-wyle.jpg",
-      "published": "2026-12-31T18:30:06Z"
     }
   ]
 }
