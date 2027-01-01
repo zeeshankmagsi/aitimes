@@ -1,5 +1,5 @@
 {
-  "edition": "2027-01-01T07:00:50Z",
+  "edition": "2027-01-01T08:00:47Z",
   "stories": [
     {
       "source": "The Guardian",
@@ -18,6 +18,15 @@
       "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
       "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
       "published": "2027-01-01T05:00:10Z"
+    },
+    {
+      "source": "The Register",
+      "category": "Tech",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and…",
+      "link": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+      "image": "https://image.theregister.com/?imageId=5318758&width=800",
+      "published": "2027-01-01T03:55:00Z"
     },
     {
       "source": "Engadget",
@@ -74,6 +83,15 @@
       "published": "2026-12-31T21:00:00Z"
     },
     {
+      "source": "The Register",
+      "category": "AI",
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "summary": "Does vinyl still sound better when the music comes from pixels?",
+      "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "image": "https://image.theregister.com/?imageId=5318783&width=800",
+      "published": "2026-12-31T19:42:50Z"
+    },
+    {
       "source": "The Verge",
       "category": "AI",
       "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
       "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
       "published": "2026-12-31T17:45:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Security",
-      "title": "NSA Names Vulnerable Cryptographic Algorithms, Reiterates Urgent Advisory",
-      "summary": "The agency says advances in quantum computing and AI greatly increase the risk of cyberattacks.",
-      "link": "https://www.cnet.com/tech/services-and-software/nsa-names-vulnerable-cryptographic-algorithms-reiterates-urgent-advisory/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/b12b6cf2-1b76-4f66-830c-534cd893a7fb.jpg",
-      "published": "2026-12-31T16:59:39Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing…",
-      "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
-      "published": "2026-12-31T15:45:21Z"
     }
   ]
 }
