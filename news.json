@@ -1,6 +1,42 @@
 {
-  "edition": "2027-01-01T14:00:40Z",
+  "edition": "2027-01-01T15:00:40Z",
   "stories": [
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape…",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
+      "published": "2027-01-01T14:11:33Z"
+    },
+    {
+      "source": "Ars Technica",
+      "category": "AI",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark…",
+      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "published": "2027-01-01T14:11:07Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the…",
+      "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
+      "published": "2027-01-01T14:00:22Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+      "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use…",
+      "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+      "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1",
+      "published": "2027-01-01T14:00:20Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -108,42 +144,6 @@
       "link": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
       "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
       "published": "2027-01-01T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "title": "Until breathing feels good",
-      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter…",
-      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
-      "image": "",
-      "published": "2027-01-01T10:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "The rise of the alt AI accelerators",
-      "summary": "Nothing like a GPU shortage to focus minds and open…",
-      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "image": "https://image.theregister.com/?imageId=5313334&width=800",
-      "published": "2027-01-01T09:14:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Tech",
-      "title": "The iPhone is turning 20: share your memories",
-      "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold…",
-      "link": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-      "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e",
-      "published": "2027-01-01T09:00:16Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large…",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-      "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=3bcde5132664a15b3c944df2bda83dec",
-      "published": "2027-01-01T06:00:11Z"
     }
   ]
 }
