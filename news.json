@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T18:00:42Z",
+  "edition": "2027-01-01T19:00:41Z",
   "stories": [
+    {
+      "source": "The Verge",
+      "category": "AI",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base…",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "published": "2027-01-01T18:03:32Z"
+    },
     {
       "source": "Ars Technica",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
       "published": "2027-01-01T13:00:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "This Countertop Appliance Is the Cleanest, Fastest Way to Make Bacon (It’s Not the Microwave)",
-      "summary": "I made bacon three ways to find the fastest, easiest way to get crispy strips on the table.",
-      "link": "https://www.cnet.com/home/kitchen-and-household/the-fastest-cleanest-way-to-make-bacon/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/840e3300-76bd-4efb-b464-ee4613d489a5.jpg",
-      "published": "2027-01-01T12:08:03Z"
     }
   ]
 }
