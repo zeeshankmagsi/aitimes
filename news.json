@@ -1,5 +1,5 @@
 {
-  "edition": "2027-01-01T20:00:57Z",
+  "edition": "2027-01-01T21:00:43Z",
   "stories": [
     {
       "source": "Ars Technica",
@@ -45,6 +45,15 @@
       "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
       "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
       "published": "2027-01-01T16:50:29Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "image": "https://image.theregister.com/?imageId=5318780&width=800",
+      "published": "2027-01-01T16:30:00Z"
     },
     {
       "source": "Ars Technica",
@@ -134,15 +143,6 @@
       "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best…",
       "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T13:00:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
-      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
       "published": "2027-01-01T13:00:00Z"
     }
   ]
