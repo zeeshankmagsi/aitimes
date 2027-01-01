@@ -1,6 +1,33 @@
 {
-  "edition": "2027-01-01T11:00:41Z",
+  "edition": "2027-01-01T12:00:40Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "link": "https://www.wired.com/story/best-humidifiers/",
+      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
+      "published": "2027-01-01T11:34:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Science",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "link": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
+      "published": "2027-01-01T11:09:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "Tech",
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other…",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a",
+      "published": "2027-01-01T11:00:17Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
       "published": "2026-12-31T21:13:39Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
-      "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
-      "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
-      "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
-      "published": "2026-12-31T21:00:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "summary": "Does vinyl still sound better when the music comes from pixels?",
-      "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "image": "https://image.theregister.com/?imageId=5318783&width=800",
-      "published": "2026-12-31T19:42:50Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash…",
-      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2026-12-31T19:24:54Z"
     }
   ]
 }
