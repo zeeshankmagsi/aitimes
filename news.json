@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T17:00:40Z",
+  "edition": "2027-01-01T17:25:22Z",
   "stories": [
+    {
+      "source": "Ars Technica",
+      "category": "Tech",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "published": "2027-01-01T17:01:02Z"
+    },
     {
       "source": "The Verge",
       "category": "AI",
@@ -9,6 +18,15 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2027-01-01T16:56:47Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "summary": "The breach was discovered on December 15.",
+      "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+      "published": "2027-01-01T16:50:29Z"
     },
     {
       "source": "The Register",
@@ -126,24 +144,6 @@
       "link": "https://www.cnet.com/home/kitchen-and-household/the-fastest-cleanest-way-to-make-bacon/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/840e3300-76bd-4efb-b464-ee4613d489a5.jpg",
       "published": "2027-01-01T12:08:03Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "published": "2027-01-01T12:00:59Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
-      "link": "https://www.wired.com/review/hyte-y50/",
-      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
-      "published": "2027-01-01T12:00:00Z"
     }
   ]
 }
