@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-02T01:00:40Z",
+  "edition": "2027-01-02T02:00:37Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "published": "2027-01-02T01:39:00Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
       "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
       "published": "2027-01-01T14:11:33Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "summary": "\"I had a vision. I saw gods, wars, and the dark…",
-      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "published": "2027-01-01T14:11:07Z"
     }
   ]
 }
