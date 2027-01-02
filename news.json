@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-02T16:00:40Z",
+  "edition": "2027-01-02T17:00:43Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Does the color of your Ethernet cable really matter?",
+      "summary": "You can get Ethernet cables in a bunch of colors, and not all cables are created the same. But does color have anything to do with performance?",
+      "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
+      "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-ethernet-cable-really-matter/l-intro-1797365518.jpg",
+      "published": "2027-01-02T16:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "Why you should never save passwords and personal info in your iPhone's Notes app",
+      "summary": "You can lock Apple Notes that store your passwords, but even there are far safer options for keeping track of your logins.",
+      "link": "https://www.engadget.com/2357728/why-you-should-never-save-passwords-personal-info-iphone-notes-app/",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-save-passwords-and-personal-info-in-your-iphones-notes-app/l-intro-1797362621.jpg",
+      "published": "2027-01-02T16:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "4 accessories for adding extra USB ports to your PC",
+      "summary": "Your PC ran out of USB ports? Before you buy another accessory, see how USB hubs, docking stations and PCIe cards compare on price, speed and power.",
+      "link": "https://www.engadget.com/2359142/add-extra-usb-ports-pc-accessories/",
+      "image": "https://www.engadget.com/img/gallery/4-accessories-for-adding-extra-usb-ports-to-your-pc/l-intro-1797976081.jpg",
+      "published": "2027-01-02T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "How much does it cost to replace your Kindle's battery?",
+      "summary": "Whether it's worth replacing your old Kindle's dead battery depends on the model. Some are cheap and easy, but others are a bit more complicated.",
+      "link": "https://www.engadget.com/2357726/kindle-battery-replacement-cost/",
+      "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-your-kindles-battery/l-intro-1797971983.jpg",
+      "published": "2027-01-02T16:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
+      "summary": "A full Fire TV Stick can freeze apps and block updates. Here's what to do when your streaming device runs out of room and starts acting up on you.",
+      "link": "https://www.engadget.com/2357700/amazon-fire-tv-stick-storage-full-what-to-do/",
+      "image": "https://www.engadget.com/img/gallery/is-your-amazon-fire-tv-stick-running-out-of-storage-heres-what-you-should-do/l-intro-1797365719.jpg",
+      "published": "2027-01-02T16:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.cnet.com/science/space/space-missions-2027/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/Blue-Ghost-Lunar-Lander.jpg",
       "published": "2027-01-02T13:35:16Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The meaning of the leaf and lightning bolt symbol on your PlayStation 5",
-      "summary": "The symbol indicates that the game can be set to consume less power. Here's how it will affect gameplay and whether it even matters.",
-      "link": "https://www.engadget.com/2357573/meaning-of-playstation-5-leaf-lightning-bolt-symbols/",
-      "image": "https://www.engadget.com/img/gallery/the-meaning-of-the-leaf-and-lightning-bolt-symbol-on-your-playstation-5/l-intro-1798471684.jpg",
-      "published": "2027-01-02T13:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 of the best smartphones we reviewed in 2026",
-      "summary": "Six phones defined 2026, and one of them outscored its own Pro sibling. See how our editors scored the year's best smartphones, drawbacks and all.",
-      "link": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/",
-      "image": "https://www.engadget.com/img/gallery/5-of-the-best-smartphones-we-reviewed-in-2026/l-intro-1798057007.jpg",
-      "published": "2027-01-02T13:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "4 unique Claude AI features you should be using",
-      "summary": "Claude's latest update adds custom phone widgets, desktop apps built from Artifacts, a new voice mode and Quick Write dictation. Here's the rundown.",
-      "link": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
-      "image": "https://www.engadget.com/img/gallery/4-unique-claude-ai-features-you-should-be-using/l-intro-1798466863.jpg",
-      "published": "2027-01-02T13:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
-      "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them.…",
-      "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
-      "image": "https://i.guim.co.uk/img/media/a87ab3156bd497e07bae4a65e5b3494ba28e884c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6a98df9abf3de628adedd1cae7e5c5f6",
-      "published": "2027-01-02T13:00:49Z"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "category": "Tech",
-      "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
-      "summary": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a single pixel, how slowly the…",
-      "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
-      "image": "https://spectrum.ieee.org/media-library/hand-reaching-toward-glowing-stars-and-colorful-squares-on-a-dark-cosmic-background.jpg?id=68925291&width=980",
-      "published": "2027-01-02T13:00:02Z"
     }
   ]
 }
