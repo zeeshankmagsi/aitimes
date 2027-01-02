@@ -1,6 +1,33 @@
 {
-  "edition": "2027-01-02T19:00:41Z",
+  "edition": "2027-01-02T19:28:12Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 things you should never do on a public computer",
+      "summary": "Public computers are convenient, but there are precautions to take when you're using a computer that's open to everyone else.",
+      "link": "https://www.engadget.com/2357217/things-not-to-do-on-public-computer/",
+      "image": "https://www.engadget.com/img/gallery/5-things-you-should-never-do-on-a-public-computer/l-intro-1796934419.jpg",
+      "published": "2027-01-02T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Security",
+      "title": "The hidden keyboard feature on Android and iPhones that makes typing easier",
+      "summary": "After all these years with iPhones and Androids, there are typing hacks you might not know about. Give your thumbs a break with these easy tricks.",
+      "link": "https://www.engadget.com/2347331/hidden-keyboard-feature-android-iphone-makes-typing-easier/",
+      "image": "https://www.engadget.com/img/gallery/the-hidden-keyboard-feature-on-android-and-iphones-that-makes-typing-easier/l-intro-1797006796.jpg",
+      "published": "2027-01-02T19:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How much would it cost to subscribe to the whole Apple ecosystem?",
+      "summary": "Going all in on Apple means more than buying a few gadgets. See how much the services and coverage cost each month and how that compares to the gear itself.",
+      "link": "https://www.engadget.com/2357764/how-much-it-would-cost-subscribe-whole-apple-ecosystem/",
+      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-subscribe-to-the-whole-apple-ecosystem/l-intro-1797370368.jpg",
+      "published": "2027-01-02T19:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.engadget.com/2357728/why-you-should-never-save-passwords-personal-info-iphone-notes-app/",
       "image": "https://www.engadget.com/img/gallery/why-you-should-never-save-passwords-and-personal-info-in-your-iphones-notes-app/l-intro-1797362621.jpg",
       "published": "2027-01-02T16:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "4 accessories for adding extra USB ports to your PC",
-      "summary": "Your PC ran out of USB ports? Before you buy another accessory, see how USB hubs, docking stations and PCIe cards compare on price, speed and power.",
-      "link": "https://www.engadget.com/2359142/add-extra-usb-ports-pc-accessories/",
-      "image": "https://www.engadget.com/img/gallery/4-accessories-for-adding-extra-usb-ports-to-your-pc/l-intro-1797976081.jpg",
-      "published": "2027-01-02T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "How much does it cost to replace your Kindle's battery?",
-      "summary": "Whether it's worth replacing your old Kindle's dead battery depends on the model. Some are cheap and easy, but others are a bit more complicated.",
-      "link": "https://www.engadget.com/2357726/kindle-battery-replacement-cost/",
-      "image": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-your-kindles-battery/l-intro-1797971983.jpg",
-      "published": "2027-01-02T16:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Is your Amazon Fire TV Stick running out of storage? Here's what you should do",
-      "summary": "A full Fire TV Stick can freeze apps and block updates. Here's what to do when your streaming device runs out of room and starts acting up on you.",
-      "link": "https://www.engadget.com/2357700/amazon-fire-tv-stick-storage-full-what-to-do/",
-      "image": "https://www.engadget.com/img/gallery/is-your-amazon-fire-tv-stick-running-out-of-storage-heres-what-you-should-do/l-intro-1797365719.jpg",
-      "published": "2027-01-02T16:00:00Z"
     }
   ]
 }
