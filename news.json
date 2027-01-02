@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-02T15:00:42Z",
+  "edition": "2027-01-02T16:00:40Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The snowflake icon on your CarPlay screen doesn't mean what you might think",
+      "summary": "Many modern cars have a little snowflake light that tells you when it's cold outside and the roads may be icy. The snowflake in Apple CarPlay isn't that.",
+      "link": "https://www.engadget.com/2357697/carplay-snowflake-icon-meaning/",
+      "image": "https://www.engadget.com/img/gallery/the-snowflake-icon-on-your-carplay-screen-doesnt-mean-what-you-might-think/l-intro-1797362549.jpg",
+      "published": "2027-01-02T15:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The benefits of e-bikes that come with Bluetooth connectivity",
+      "summary": "From error codes to anti-theft tracking, Bluetooth is showing up on more e-bikes. Here's how to tell which features matter and which are just for show.",
+      "link": "https://www.engadget.com/2357692/ebike-bluetooth-connectivity-benefits/",
+      "image": "https://www.engadget.com/img/gallery/the-benefits-of-e-bikes-that-come-with-bluetooth-connectivity/l-intro-1797362131.jpg",
+      "published": "2027-01-02T15:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 cool smart home gadgets worth looking into in 2027",
+      "summary": "There are many more smart devices than the usual categories that come to mind, and some of them are more helpful than you might think.",
+      "link": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027/",
+      "image": "https://www.engadget.com/img/gallery/5-cool-smart-home-gadgets-worth-looking-into-in-2027/l-intro-1798555300.jpg",
+      "published": "2027-01-02T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+      "summary": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
+      "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
+      "image": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/l-intro-1797360830.jpg",
+      "published": "2027-01-02T15:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to turn on Safari's new vertical tabs in iOS 27.3",
+      "summary": "If you get overwhelmed with your open tabs, they might be more manageable when you enable the vertical tab bar in Safari, a feature that debuted in iOS 27.3.",
+      "link": "https://www.engadget.com/2357655/ios-27-how-to-turn-on-safari-vertical-tabs/",
+      "image": "https://www.engadget.com/img/gallery/how-to-turn-on-safaris-new-vertical-tabs-in-ios-27-3/l-intro-1798473599.jpg",
+      "published": "2027-01-02T15:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
       "image": "https://spectrum.ieee.org/media-library/hand-reaching-toward-glowing-stars-and-colorful-squares-on-a-dark-cosmic-background.jpg?id=68925291&width=980",
       "published": "2027-01-02T13:00:02Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
-      "summary": "Vertical Aerospace is seeking a big investor to help it bring its electric aircraft into commercial service as competition intensifies Plane nerds love Cotswold airport. The bones of old passenger jets loom at the end of bucolic country…",
-      "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
-      "image": "https://i.guim.co.uk/img/media/5830ad6b300a7da9139dfdf470a229a960ad1193/500_0_3760_3008/master/3760.jpg?width=140&quality=85&auto=format&fit=max&s=095e5793d1513f53249faba9ce099c0a",
-      "published": "2027-01-02T12:00:48Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
-      "summary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
-      "link": "https://www.wired.com/story/best-gaming-monitors/",
-      "image": "https://media.wired.com/photos/6b2b289d63d1ee8addbf44a4/master/pass/The-Best-Gaming-Monitors-to-Buy-Right-Now.jpg",
-      "published": "2027-01-02T12:00:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Exoskeletons Are Coming for Your Knees",
-      "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
-      "link": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
-      "image": "https://media.wired.com/photos/6b169e2a800cc7e8616ba3ef/master/pass/vastnaut_04.jpg",
-      "published": "2027-01-02T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
-      "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
-      "link": "https://www.wired.com/story/best-handheld-vacuums/",
-      "image": "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg",
-      "published": "2027-01-02T11:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
-      "summary": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
-      "link": "https://www.wired.com/gallery/the-best-juicer-2027/",
-      "image": "https://media.wired.com/photos/6b29e913bd83223339231958/master/pass/The-7-Best-Juicers-of-2027.jpg",
-      "published": "2027-01-02T11:03:00Z"
     }
   ]
 }
