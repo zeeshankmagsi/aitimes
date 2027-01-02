@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-02T13:52:36Z",
+  "edition": "2027-01-02T14:00:38Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can watch over 1,000 free live channels on your Roku TV — here's how",
+      "summary": "Just by doing this, you can avoid keeping your cable or satellite subscription but still watch live TV while also streaming with a Roku device.",
+      "link": "https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
+      "image": "https://www.engadget.com/img/gallery/you-can-watch-over-1000-free-live-channels-on-your-roku-tv-heres-how/l-intro-1798469603.jpg",
+      "published": "2027-01-02T13:45:00Z"
+    },
     {
       "source": "CNET",
       "category": "Science",
@@ -135,15 +144,6 @@
       "link": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
       "image": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/master/pass/GettyImages-1485963354.jpg",
       "published": "2027-01-02T10:00:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
-      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant…",
-      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
-      "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
-      "published": "2027-01-02T06:00:43Z"
     }
   ]
 }
