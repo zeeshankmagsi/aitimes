@@ -1,6 +1,15 @@
 {
-  "edition": "2027-01-01T23:38:41Z",
+  "edition": "2027-01-02T00:00:45Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
+      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "published": "2027-01-01T23:34:32Z"
+    },
     {
       "source": "CNET",
       "category": "Tech",
@@ -135,15 +144,6 @@
       "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
       "published": "2027-01-01T14:11:07Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Black Box: The Chatbots | The Line | Episode 5",
-      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the…",
-      "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
-      "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
-      "published": "2027-01-01T14:00:22Z"
     }
   ]
 }
