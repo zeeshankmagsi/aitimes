@@ -1,6 +1,42 @@
 {
-  "edition": "2027-01-02T14:00:38Z",
+  "edition": "2027-01-02T15:00:42Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Everything we know so far about Sony's PlayStation 6",
+      "summary": "Sony's prospective PS6 might be upon us sooner than you think.",
+      "link": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
+      "image": "https://www.engadget.com/img/gallery/everything-we-know-so-far-about-sonys-playstation-6/l-intro-1797198737.jpg",
+      "published": "2027-01-02T14:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "You can boost YouTube TV's audio quality with just a few setting changes",
+      "summary": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV. Here's what to look at before you blame the streaming service.",
+      "link": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
+      "image": "https://www.engadget.com/img/gallery/you-can-boost-youtube-tvs-audio-quality-with-just-a-few-setting-changes/l-intro-1797438176.jpg",
+      "published": "2027-01-02T14:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "How to turn off Siri on your Apple Watch",
+      "summary": "Siri is helpful on the Apple Watch, but if it chimes in when you don't need it, you can make it less invasive.",
+      "link": "https://www.engadget.com/2357670/how-to-turn-off-siri-on-apple-watch/",
+      "image": "https://www.engadget.com/img/gallery/how-to-turn-off-siri-on-your-apple-watch/l-intro-1798474008.jpg",
+      "published": "2027-01-02T14:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The zero-RPM mode on your graphics card is nothing to worry about",
+      "summary": "A graphics card's zero-RPM mode will stop the fans from spinning when the card is idle. That may seem alarming, but it's how they're supposed to work.",
+      "link": "https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
+      "image": "https://www.engadget.com/img/gallery/the-zero-rpm-mode-on-your-graphics-card-is-nothing-to-worry-about/l-intro-1798429494.jpg",
+      "published": "2027-01-02T14:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -65,6 +101,15 @@
       "published": "2027-01-02T13:00:02Z"
     },
     {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+      "summary": "Vertical Aerospace is seeking a big investor to help it bring its electric aircraft into commercial service as competition intensifies Plane nerds love Cotswold airport. The bones of old passenger jets loom at the end of bucolic country…",
+      "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+      "image": "https://i.guim.co.uk/img/media/5830ad6b300a7da9139dfdf470a229a960ad1193/500_0_3760_3008/master/3760.jpg?width=140&quality=85&auto=format&fit=max&s=095e5793d1513f53249faba9ce099c0a",
+      "published": "2027-01-02T12:00:48Z"
+    },
+    {
       "source": "WIRED",
       "category": "AI",
       "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
@@ -99,51 +144,6 @@
       "link": "https://www.wired.com/gallery/the-best-juicer-2027/",
       "image": "https://media.wired.com/photos/6b29e913bd83223339231958/master/pass/The-7-Best-Juicers-of-2027.jpg",
       "published": "2027-01-02T11:03:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
-      "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
-      "link": "https://www.wired.com/story/best-laptops/",
-      "image": "https://media.wired.com/photos/6b30b6681544e39f1878cbc2/master/pass/macbook-neo-08.jpg",
-      "published": "2027-01-02T10:30:00Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "Tech",
-      "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
-      "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
-      "link": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
-      "image": "https://media.wired.com/photos/6b1ac02c219cec4e676efcac/master/pass/header-wildlife-hospital-legal-action.jpg",
-      "published": "2027-01-02T10:30:00Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
-      "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed…",
-      "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
-      "image": "https://image.theregister.com/?imageId=5317747&width=800",
-      "published": "2027-01-02T10:15:00Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "Science",
-      "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
-      "summary": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in region In the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the…",
-      "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
-      "image": "https://i.guim.co.uk/img/media/b9fffb672ff42c030cb16250434d7f8c4eb26064/1042_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=50da18375044cec31946d7d34e7762fe",
-      "published": "2027-01-02T10:00:46Z"
-    },
-    {
-      "source": "WIRED",
-      "category": "AI",
-      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
-      "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
-      "link": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
-      "image": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/master/pass/GettyImages-1485963354.jpg",
-      "published": "2027-01-02T10:00:00Z"
     }
   ]
 }
