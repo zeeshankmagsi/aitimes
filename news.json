@@ -1,6 +1,60 @@
 {
-  "edition": "2027-01-02T18:00:38Z",
+  "edition": "2027-01-02T19:00:41Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "This household item can be a last-minute replacement for 3D printing filament",
+      "summary": "It is surprisingly strong too.",
+      "link": "https://www.engadget.com/2345331/3d-printer-filament-weed-eater-line/",
+      "image": "https://www.engadget.com/img/gallery/this-household-item-can-be-a-last-minute-replacement-for-3d-printing-filament/l-intro-1796916351.jpg",
+      "published": "2027-01-02T18:45:00Z"
+    },
+    {
+      "source": "CNET",
+      "category": "Tech",
+      "title": "We Broke Apple’s Precious iPhone Duo After More Than 1.4 Million Folds",
+      "summary": "Apple’s first foldable phone lasted for the equivalent of more than 40 years of heavy folding use in our lab test.",
+      "link": "https://www.cnet.com/tech/mobile/we-broke-the-iphone-duo/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/2547.jpeg",
+      "published": "2027-01-02T18:35:20Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "The EV feature more drivers should be using to protect the battery",
+      "summary": "Extreme temperatures can slow charging and strain your EV battery. Find out what to do before you plug in to protect your range and your trade-in value.",
+      "link": "https://www.engadget.com/2345223/ev-feature-drivers-should-use-battery-preconditioning/",
+      "image": "https://www.engadget.com/img/gallery/the-ev-feature-more-drivers-should-be-using-to-protect-the-battery/l-intro-1796940689.jpg",
+      "published": "2027-01-02T18:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "Buying a PC at Costco has a few perks nobody talks about",
+      "summary": "You can buy a gaming PC from dedicated retailers like Micro Center, but you could also grab one from Costco - and the latter may just be the better choice.",
+      "link": "https://www.engadget.com/2345244/buying-pc-costco-perks-nobody-talks-about/",
+      "image": "https://www.engadget.com/img/gallery/buying-a-pc-at-costco-has-a-few-perks-nobody-talks-about/l-intro-1796974064.jpg",
+      "published": "2027-01-02T18:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Are there any downsides to switching from an Xbox to a PS5?",
+      "summary": "The PS5 has a lot to offer, but you should know what you're giving up before you jump ship from your Xbox.",
+      "link": "https://www.engadget.com/2357215/switching-from-xbox-to-ps5-downsides/",
+      "image": "https://www.engadget.com/img/gallery/are-there-any-downsides-to-switching-from-an-xbox-to-a-ps5/l-intro-1797620567.jpg",
+      "published": "2027-01-02T18:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Here's what happens when you delay your PS5 updates",
+      "summary": "Like the ones for your phone, software updates for the PlayStation 5 often add security fixes and sometimes new features. It's best not to skip them.",
+      "link": "https://www.engadget.com/2345282/ps5-delay-updates-what-happens/",
+      "image": "https://www.engadget.com/img/gallery/heres-what-happens-when-you-delay-your-ps5-updates/l-intro-1797020429.jpg",
+      "published": "2027-01-02T18:00:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -90,60 +144,6 @@
       "link": "https://www.engadget.com/2357700/amazon-fire-tv-stick-storage-full-what-to-do/",
       "image": "https://www.engadget.com/img/gallery/is-your-amazon-fire-tv-stick-running-out-of-storage-heres-what-you-should-do/l-intro-1797365719.jpg",
       "published": "2027-01-02T16:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The snowflake icon on your CarPlay screen doesn't mean what you might think",
-      "summary": "Many modern cars have a little snowflake light that tells you when it's cold outside and the roads may be icy. The snowflake in Apple CarPlay isn't that.",
-      "link": "https://www.engadget.com/2357697/carplay-snowflake-icon-meaning/",
-      "image": "https://www.engadget.com/img/gallery/the-snowflake-icon-on-your-carplay-screen-doesnt-mean-what-you-might-think/l-intro-1797362549.jpg",
-      "published": "2027-01-02T15:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "The benefits of e-bikes that come with Bluetooth connectivity",
-      "summary": "From error codes to anti-theft tracking, Bluetooth is showing up on more e-bikes. Here's how to tell which features matter and which are just for show.",
-      "link": "https://www.engadget.com/2357692/ebike-bluetooth-connectivity-benefits/",
-      "image": "https://www.engadget.com/img/gallery/the-benefits-of-e-bikes-that-come-with-bluetooth-connectivity/l-intro-1797362131.jpg",
-      "published": "2027-01-02T15:30:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "5 cool smart home gadgets worth looking into in 2027",
-      "summary": "There are many more smart devices than the usual categories that come to mind, and some of them are more helpful than you might think.",
-      "link": "https://www.engadget.com/2358776/cool-smart-home-gadgets-worth-looking-into-2027/",
-      "image": "https://www.engadget.com/img/gallery/5-cool-smart-home-gadgets-worth-looking-into-in-2027/l-intro-1798555300.jpg",
-      "published": "2027-01-02T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
-      "summary": "Is ChatGPT changing how your brain works? A preliminary MIT study offers some clues, plus a few simple ways to keep your thinking skills sharp.",
-      "link": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain/",
-      "image": "https://www.engadget.com/img/gallery/chatgpt-could-negatively-affect-your-brain-groundbreaking-mit-study-suggests/l-intro-1797360830.jpg",
-      "published": "2027-01-02T15:15:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "How to turn on Safari's new vertical tabs in iOS 27.3",
-      "summary": "If you get overwhelmed with your open tabs, they might be more manageable when you enable the vertical tab bar in Safari, a feature that debuted in iOS 27.3.",
-      "link": "https://www.engadget.com/2357655/ios-27-how-to-turn-on-safari-vertical-tabs/",
-      "image": "https://www.engadget.com/img/gallery/how-to-turn-on-safaris-new-vertical-tabs-in-ios-27-3/l-intro-1798473599.jpg",
-      "published": "2027-01-02T15:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Everything we know so far about Sony's PlayStation 6",
-      "summary": "Sony's prospective PS6 might be upon us sooner than you think.",
-      "link": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
-      "image": "https://www.engadget.com/img/gallery/everything-we-know-so-far-about-sonys-playstation-6/l-intro-1797198737.jpg",
-      "published": "2027-01-02T14:45:00Z"
     }
   ]
 }
