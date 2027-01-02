@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-02T10:00:40Z",
+  "edition": "2027-01-02T11:00:43Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+      "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
+      "link": "https://www.wired.com/story/best-laptops/",
+      "image": "https://media.wired.com/photos/6b30b6681544e39f1878cbc2/master/pass/macbook-neo-08.jpg",
+      "published": "2027-01-02T10:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+      "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
+      "link": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+      "image": "https://media.wired.com/photos/6b1ac02c219cec4e676efcac/master/pass/header-wildlife-hospital-legal-action.jpg",
+      "published": "2027-01-02T10:30:00Z"
+    },
+    {
+      "source": "The Register",
+      "category": "AI",
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed…",
+      "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "image": "https://image.theregister.com/?imageId=5317747&width=800",
+      "published": "2027-01-02T10:15:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+      "link": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "image": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/master/pass/GettyImages-1485963354.jpg",
+      "published": "2027-01-02T10:00:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant…",
+      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
+      "published": "2027-01-02T06:00:43Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -99,51 +144,6 @@
       "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
       "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
       "published": "2027-01-01T16:50:29Z"
-    },
-    {
-      "source": "The Register",
-      "category": "AI",
-      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
-      "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
-      "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-      "image": "https://image.theregister.com/?imageId=5318780&width=800",
-      "published": "2027-01-01T16:30:00Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and…",
-      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
-      "published": "2027-01-01T16:21:15Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
-      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are…",
-      "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-      "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
-      "published": "2027-01-01T15:00:23Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "Inside the lobbying war over the US AI laws",
-      "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom.",
-      "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
-      "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
-      "published": "2027-01-01T15:00:22Z"
-    },
-    {
-      "source": "The Guardian",
-      "category": "AI",
-      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape…",
-      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
-      "published": "2027-01-01T14:11:33Z"
     }
   ]
 }
