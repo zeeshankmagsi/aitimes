@@ -1,6 +1,33 @@
 {
-  "edition": "2027-01-02T11:00:43Z",
+  "edition": "2027-01-02T12:00:41Z",
   "stories": [
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "Exoskeletons Are Coming for Your Knees",
+      "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
+      "link": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+      "image": "https://media.wired.com/photos/6b169e2a800cc7e8616ba3ef/master/pass/vastnaut_04.jpg",
+      "published": "2027-01-02T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+      "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
+      "link": "https://www.wired.com/story/best-handheld-vacuums/",
+      "image": "https://media.wired.com/photos/6b23759038cdba2e77f9dcef/master/pass/Do-You-Need-a-Handheld-Vacuum-.jpg",
+      "published": "2027-01-02T11:30:00Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "Tech",
+      "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+      "summary": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
+      "link": "https://www.wired.com/gallery/the-best-juicer-2027/",
+      "image": "https://media.wired.com/photos/6b29e913bd83223339231958/master/pass/The-7-Best-Juicers-of-2027.jpg",
+      "published": "2027-01-02T11:03:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -117,33 +144,6 @@
       "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2027-01-01T18:03:32Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "Tech",
-      "title": "Bacterial debris can reset cells' internal clocks",
-      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
-      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
-      "published": "2027-01-01T17:01:02Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T16:56:47Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
-      "summary": "The breach was discovered on December 15.",
-      "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
-      "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
-      "published": "2027-01-01T16:50:29Z"
     }
   ]
 }
