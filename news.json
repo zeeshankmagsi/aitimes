@@ -1,6 +1,24 @@
 {
-  "edition": "2027-01-02T12:00:41Z",
+  "edition": "2027-01-02T13:00:39Z",
   "stories": [
+    {
+      "source": "IEEE Spectrum",
+      "category": "Tech",
+      "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+      "summary": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a single pixel, how slowly the…",
+      "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+      "image": "https://spectrum.ieee.org/media-library/hand-reaching-toward-glowing-stars-and-colorful-squares-on-a-dark-cosmic-background.jpg?id=68925291&width=980",
+      "published": "2027-01-02T13:00:02Z"
+    },
+    {
+      "source": "WIRED",
+      "category": "AI",
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "summary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
+      "link": "https://www.wired.com/story/best-gaming-monitors/",
+      "image": "https://media.wired.com/photos/6b2b289d63d1ee8addbf44a4/master/pass/The-Best-Gaming-Monitors-to-Buy-Right-Now.jpg",
+      "published": "2027-01-02T12:00:00Z"
+    },
     {
       "source": "WIRED",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "published": "2027-01-01T21:08:31Z"
-    },
-    {
-      "source": "Ars Technica",
-      "category": "AI",
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
-      "published": "2027-01-01T19:01:50Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "AI",
-      "title": "Google raises Pixel 11 prices by up to $350",
-      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base…",
-      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T18:03:32Z"
     }
   ]
 }
