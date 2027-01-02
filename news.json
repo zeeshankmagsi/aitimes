@@ -1,6 +1,51 @@
 {
-  "edition": "2027-01-02T13:00:39Z",
+  "edition": "2027-01-02T13:52:36Z",
   "stories": [
+    {
+      "source": "CNET",
+      "category": "Science",
+      "title": "The Biggest Space Missions to Watch for in 2027",
+      "summary": "Artemis III is the crown jewel but space agencies are doing other cool things, too.",
+      "link": "https://www.cnet.com/science/space/space-missions-2027/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Blue-Ghost-Lunar-Lander.jpg",
+      "published": "2027-01-02T13:35:16Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "The meaning of the leaf and lightning bolt symbol on your PlayStation 5",
+      "summary": "The symbol indicates that the game can be set to consume less power. Here's how it will affect gameplay and whether it even matters.",
+      "link": "https://www.engadget.com/2357573/meaning-of-playstation-5-leaf-lightning-bolt-symbols/",
+      "image": "https://www.engadget.com/img/gallery/the-meaning-of-the-leaf-and-lightning-bolt-symbol-on-your-playstation-5/l-intro-1798471684.jpg",
+      "published": "2027-01-02T13:30:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "5 of the best smartphones we reviewed in 2026",
+      "summary": "Six phones defined 2026, and one of them outscored its own Pro sibling. See how our editors scored the year's best smartphones, drawbacks and all.",
+      "link": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-best-smartphones-we-reviewed-in-2026/l-intro-1798057007.jpg",
+      "published": "2027-01-02T13:15:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "4 unique Claude AI features you should be using",
+      "summary": "Claude's latest update adds custom phone widgets, desktop apps built from Artifacts, a new voice mode and Quick Write dictation. Here's the rundown.",
+      "link": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+      "image": "https://www.engadget.com/img/gallery/4-unique-claude-ai-features-you-should-be-using/l-intro-1798466863.jpg",
+      "published": "2027-01-02T13:15:00Z"
+    },
+    {
+      "source": "The Guardian",
+      "category": "AI",
+      "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+      "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them.…",
+      "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+      "image": "https://i.guim.co.uk/img/media/a87ab3156bd497e07bae4a65e5b3494ba28e884c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6a98df9abf3de628adedd1cae7e5c5f6",
+      "published": "2027-01-02T13:00:49Z"
+    },
     {
       "source": "IEEE Spectrum",
       "category": "Tech",
@@ -74,6 +119,15 @@
       "published": "2027-01-02T10:15:00Z"
     },
     {
+      "source": "The Guardian",
+      "category": "Science",
+      "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+      "summary": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in region In the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the…",
+      "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+      "image": "https://i.guim.co.uk/img/media/b9fffb672ff42c030cb16250434d7f8c4eb26064/1042_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=50da18375044cec31946d7d34e7762fe",
+      "published": "2027-01-02T10:00:46Z"
+    },
+    {
       "source": "WIRED",
       "category": "AI",
       "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
@@ -90,60 +144,6 @@
       "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
       "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
       "published": "2027-01-02T06:00:43Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Snap's $350 million settlement includes increased protections from online predators",
-      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
-      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
-      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
-      "published": "2027-01-02T01:39:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
-      "summary": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "published": "2027-01-01T23:34:32Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301",
-      "summary": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1301 on Saturday, Jan. 2, then all four answers.",
-      "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "published": "2027-01-01T23:27:58Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "AI",
-      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
-      "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
-      "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
-      "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
-      "published": "2027-01-01T22:36:00Z"
-    },
-    {
-      "source": "CNET",
-      "category": "Tech",
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023",
-      "summary": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2023 on Saturday, Jan. 2, then the answer, plus yesterday’s word.",
-      "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "published": "2027-01-01T22:00:14Z"
-    },
-    {
-      "source": "The Verge",
-      "category": "Security",
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
-      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "published": "2027-01-01T21:08:31Z"
     }
   ]
 }
