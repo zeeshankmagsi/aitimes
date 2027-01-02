@@ -1,6 +1,24 @@
 {
-  "edition": "2027-01-02T19:28:12Z",
+  "edition": "2027-01-02T20:00:40Z",
   "stories": [
+    {
+      "source": "Engadget",
+      "category": "Tech",
+      "title": "Stop using SMS for two-factor authentication — do this instead",
+      "summary": "SMS authentication has some weaknesses you may not be aware of. Here's what to look out for and what to use instead.",
+      "link": "https://www.engadget.com/2345297/stop-using-sms-two-factor-authentication-do-this-instead/",
+      "image": "https://www.engadget.com/img/gallery/stop-using-sms-for-two-factor-authentication-do-this-instead/l-intro-1796833283.jpg",
+      "published": "2027-01-02T19:45:00Z"
+    },
+    {
+      "source": "Engadget",
+      "category": "AI",
+      "title": "These 3 tweaks can make your LG TV run faster",
+      "summary": "If your LG TV is running a bit slow, there are a few settings you can fiddle with to make it feel new again. One of them also makes your TV less of a snoop.",
+      "link": "https://www.engadget.com/2345325/make-lg-tv-run-faster-with-these-tweaks/",
+      "image": "https://www.engadget.com/img/gallery/these-3-tweaks-can-make-your-lg-tv-run-faster/l-intro-1796837983.jpg",
+      "published": "2027-01-02T19:30:00Z"
+    },
     {
       "source": "Engadget",
       "category": "Tech",
@@ -126,24 +144,6 @@
       "link": "https://www.engadget.com/2357742/how-to-delete-personal-data-internet-guide/",
       "image": "https://www.engadget.com/img/gallery/you-can-delete-your-personal-data-from-the-internet-heres-how/l-intro-1796757785.jpg",
       "published": "2027-01-02T17:00:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Tech",
-      "title": "Does the color of your Ethernet cable really matter?",
-      "summary": "You can get Ethernet cables in a bunch of colors, and not all cables are created the same. But does color have anything to do with performance?",
-      "link": "https://www.engadget.com/2357740/does-ethernet-cable-color-matter/",
-      "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-ethernet-cable-really-matter/l-intro-1797365518.jpg",
-      "published": "2027-01-02T16:45:00Z"
-    },
-    {
-      "source": "Engadget",
-      "category": "Security",
-      "title": "Why you should never save passwords and personal info in your iPhone's Notes app",
-      "summary": "You can lock Apple Notes that store your passwords, but even there are far safer options for keeping track of your logins.",
-      "link": "https://www.engadget.com/2357728/why-you-should-never-save-passwords-personal-info-iphone-notes-app/",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-save-passwords-and-personal-info-in-your-iphones-notes-app/l-intro-1797362621.jpg",
-      "published": "2027-01-02T16:30:00Z"
     }
   ]
 }
